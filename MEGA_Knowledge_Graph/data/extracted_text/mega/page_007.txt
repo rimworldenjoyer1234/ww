@@ -1,0 +1,16 @@
+        CCN-STIC-2110        Random Generators Evaluation Methodology v1.0 (MEGA)
+
+
+
+
+                                                   INDEX OF FIGURES
+         Figure 1. CCN-PTRNG Design Scheme ............................................................................ 26
+         Figure 2. CCN-HPTRNG Design Scheme .......................................................................... 66
+         Figure 3. CCN-NPTRNG Design Scheme .......................................................................... 77
+         Figure 4. CCN-DRNG Design Scheme .............................................................................. 97
+         Figure 5. CCN-EDRNG Design Scheme .......................................................................... 116
+
+
+
+
+Centro Criptológico Nacional                                                                                                  7

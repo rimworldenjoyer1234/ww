@@ -1,0 +1,53 @@
+        CCN-STIC-2110       Random Generators Evaluation Methodology v1.0 (MEGA)
+
+
+
+
+                    CCN-NPTRNG-DESIGN/DRNG                                                        Inputs
+
+                    Perform an evaluation in accordance with the present
+                    methodology to confirm that the DRNG post-processing
+                    component implemented by the TOE belongs to the CCN-                      I_VQ_DRNG
+                    DRNG functionality class.
+                                                                                                  I_90A
+                    Additionally, verify, in the context of DRNG evaluation, that
+                                                                                              I_IMP_DRNG
+                    the TOE inputs its intermediate random numbers into the
+                    DRNG post-processing component by its reseeding
+                    procedure or as additional input and that the TOE complies
+                    with the specific note listed in Table 24.
+
+         4.4.1.2         ENTROPY ESTIMATION
+
+           259. This topic defines the evaluation tests required to fulfill the CCN-NPTRNG-
+                ENTROPY evaluation task.
+
+         4.4.1.2.1 Heuristic Analysis
+            •      The TOE shall [NPTRNG.04] rely on non-physical noise sources whose behavior
+                   shall be described by heuristic analysis that supports a conservative min-entropy
+                                                              ℎ𝑒𝑒𝑒𝑒𝑒𝑒𝑒𝑒𝑒𝑒𝑒𝑒𝑒𝑒𝑒𝑒
+                   estimates per raw random number bit, ℎ𝑟𝑟𝑟𝑟𝑟𝑟                 , and which follows the specific
+                   notes listed in the table below:
+
+                                                      Heuristic Analysis
+                                          CCN Class                         Notes
+                                                                           Note 57
+                                        CCN-NPTRNG                         Note 58
+                                                                           Note 59
+
+                                            Table 25. Heuristic Analysis – Notes
+
+                    Note 57 [Unpredictability Justification]
+
+                    Heuristic analysis of the noise sources shall be substantiated with system-level
+                    or architectural reasoning that explains why the output is unpredictable. This
+                    justification shall:
+                            Define the operational conditions and configuration parameters under
+                             which the noise source is expected to function as intended.
+                            Clearly identify the origin of randomness exploited by the non-physical
+                             noise source.
+
+
+
+
+Centro Criptológico Nacional                                                                                       87

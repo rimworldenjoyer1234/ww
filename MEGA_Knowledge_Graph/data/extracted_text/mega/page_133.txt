@@ -1,0 +1,35 @@
+        CCN-STIC-2110   Random Generators Evaluation Methodology v1.0 (MEGA)
+
+
+
+
+                                   Summary of CCN-PTRNG Evaluation Tasks
+                   Evaluation Task                       Evaluation Test Code
+                                       Note 35 [Immediate Detection]
+                                       Note 36 [Failure Modes]
+                                       Note 37 [Implementation]
+                                       CCN-PTRNG-HEALTH/StartUp
+                                       Notes
+                                       Note 38 [Warm-Up]
+                                       Note 39 [Detection Objective]
+                                       Note 40 [Known Answer Test]
+                                       CCN-PTRNG-HEALTH/Alarms
+                                       Notes
+                                       Note 41 [Health Testing Alarms]
+                                       CCN-PTRNG-BLACKBOX/AIS31
+                                       Notes
+                                       Note 42 [Validation Conditions]
+                                       Note 43 [AIS-31 Test Suite]
+                    CCN-PTRNG-         Note 44 [Evaluation Rules]
+                     BLACKBOX          CCN-PTRNG-BLACKBOX/90B
+                                       Notes
+                                       Note 42 [Validation Conditions]
+                                       Note 45 [Block Assessment]
+                                       Note 46 [Restart Assessment]
+
+                               Table 56. Summary of CCN-PTRNG Evaluation Tasks
+
+
+
+
+Centro Criptológico Nacional                                                     13

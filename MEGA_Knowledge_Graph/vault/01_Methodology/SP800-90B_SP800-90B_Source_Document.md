@@ -1,0 +1,363 @@
+---
+id: document-sp80090b-pdf
+title: SP 800-90B Source Document
+type: document
+source_document: SP 800-90B
+source_file: NIST.SP.800-90B.pdf
+page_start: 1
+page_end: 84
+section_refs: []
+requirement_ids: []
+task_ids: []
+test_ids: []
+note_ids: []
+aliases:
+  - NIST SP 800-90B
+  - NIST.SP.800-90B.pdf
+  - Recommendation for the Entropy Sources Used for Random Bit Generation
+tags:
+  - sp80090b
+  - document
+status: grounded
+needs_review: false
+explicit_relations_verified: true
+extraction_confidence: high
+---
+
+# SP 800-90B Source Document
+
+## Definition
+Recommendation for the Entropy Sources Used for Random Bit Generation.
+
+## Role in Source Document
+This document is grounded in SP 800-90B.
+
+## Relations
+- Parent: None recorded.
+- Children: [[SP800-90B_1_Introduction|1 Introduction]], [[SP800-90B_2_General_Discussion|2 General Discussion]], [[SP800-90B_3_Null_Null_Null_0_0_0_1_Null_3_0_0_0_0|3 (Null, Null, Null)   (0, 0, 0)          1                  Null              3        0            (0, 0, 0)]], [[SP800-90B_3_Entropy_Source_Validation|3 Entropy Source Validation]], [[SP800-90B_4_Null_Null_Null_0_0_0_1_Null_2_0_0_0_0|4 (Null, Null, Null)   (0, 0, 0)          1                  Null              2        0            (0, 0, 0)]], [[SP800-90B_4_Health_Tests|4 Health Tests]], [[SP800-90B_5_1_Null_Null_0_0_0_1_1_1_1_1_0_0|5 (1, Null, Null)      (0, 0, 0)          1                  1                 1        1            (1, 0, 0)]], [[SP800-90B_6_3_3_Null_1_0_0_1_3_3_1_2_1_0|6 (3, 3, Null)         (1, 0, 0)          1                  3                 3        1            (2, 1, 0)]], [[SP800-90B_6_Estimating_Min-Entropy|6 Estimating Min-Entropy]], [[SP800-90B_8_3_Null_Null_2_1_0_1_3_3_1_3_1_0|8 (3, Null, Null)      (2, 1, 0)          1                  3                 3        1            (3, 1, 0)]], [[SP800-90B_Acronyms|Acronyms]], [[SP800-90B_CBC-MAC_Specification|CBC-MAC Specification]], [[SP800-90B_Glossary|Glossary]], [[SP800-90B_References|References]], [[SP800-90B_The_Narrowest_Internal_Width|The Narrowest Internal Width]], [[EV_sp80090b_p001_consuming_application_for_an_rbg_001]], [[EV_sp80090b_p001_deterministic_random_bit_generator_drbg_001]], [[EV_sp80090b_p001_non_deterministic_random_bit_generator_nrbg_001]], [[EV_sp80090b_p001_sp_800_90b_source_document_001]], [[EV_sp80090b_p001_table_3_plocal_values_for_different_r_values_when_l_1_000_000_001]], [[EV_sp80090b_p005_3_1_5_entropy_estimation_for_entropy_sources_using_a_conditioning_001]], [[EV_sp80090b_p008_adaptive_proportion_test_001]], [[EV_sp80090b_p008_conditioning_component_001]], [[EV_sp80090b_p008_entropy_001]], [[EV_sp80090b_p008_entropy_source_001]], [[EV_sp80090b_p008_figure_1_entropy_source_model_001]], [[EV_sp80090b_p008_figure_2_entropy_estimation_strategy_001]], [[EV_sp80090b_p008_figure_3_entropy_of_the_conditioning_component_001]], [[EV_sp80090b_p008_figure_4_generic_structure_for_permutation_testing_001]], [[EV_sp80090b_p008_figure_5_pseudo_code_of_the_fisher_yates_shuffle_001]], [[EV_sp80090b_p008_list_001]], [[EV_sp80090b_p008_narrowest_internal_width_001]], [[EV_sp80090b_p008_table_1_the_narrowest_internal_width_and_output_lengths_of_the_vetted_conditioning_functions_001]], [[EV_sp80090b_p008_table_2_example_cutoff_values_of_the_adaptive_proportion_test_001]], [[EV_sp80090b_p009_1_1_scope_001]], [[EV_sp80090b_p009_1_introduction_001]], [[EV_sp80090b_p009_algorithm_001]], [[EV_sp80090b_p009_approved_001]], [[EV_sp80090b_p009_bitstring_001]], [[EV_sp80090b_p009_developer_001]], [[EV_sp80090b_p009_drbg_mechanism_001]], [[EV_sp80090b_p009_pseudorandom_001]], [[EV_sp80090b_p009_sequence_001]], [[EV_sp80090b_p009_should_001]], [[EV_sp80090b_p009_submitter_001]], [[EV_sp80090b_p010_1_2_organization_001]], [[EV_sp80090b_p010_1_3_symbols_001]], [[EV_sp80090b_p010_alphabet_001]], [[EV_sp80090b_p010_data_collection_001]], [[EV_sp80090b_p010_dataset_001]], [[EV_sp80090b_p010_estimate_001]], [[EV_sp80090b_p010_health_tests_001]], [[EV_sp80090b_p010_independent_001]], [[EV_sp80090b_p010_min_entropy_001]], [[EV_sp80090b_p010_noise_source_001]], [[EV_sp80090b_p010_symbol_001]], [[EV_sp80090b_p010_validation_process_001]], [[EV_sp80090b_p011_type_i_error_001]], [[EV_sp80090b_p012_2_1_min_entropy_001]], [[EV_sp80090b_p012_2_general_discussion_001]], [[EV_sp80090b_p012_probability_distribution_001]], [[EV_sp80090b_p013_2_2_1_noise_source_001]], [[EV_sp80090b_p013_digitization_001]], [[EV_sp80090b_p013_health_testing_001]], [[EV_sp80090b_p013_raw_data_001]], [[EV_sp80090b_p014_2_2_2_conditioning_component_001]], [[EV_sp80090b_p014_2_2_3_health_tests_001]], [[EV_sp80090b_p014_2_3_1_getentropy_an_interface_to_the_entropy_source_001]], [[EV_sp80090b_p014_2_3_conceptual_interfaces_001]], [[EV_sp80090b_p014_continuous_test_001]], [[EV_sp80090b_p014_entropy_rate_001]], [[EV_sp80090b_p014_entropy_source_output_001]], [[EV_sp80090b_p014_getentropy_001]], [[EV_sp80090b_p014_getnoise_001]], [[EV_sp80090b_p014_healthtest_001]], [[EV_sp80090b_p014_on_demand_test_001]], [[EV_sp80090b_p015_2_3_2_getnoise_an_interface_to_the_noise_source_001]], [[EV_sp80090b_p015_2_3_3_healthtest_an_interface_to_the_entropy_source_001]], [[EV_sp80090b_p017_3_1_1_data_collection_001]], [[EV_sp80090b_p017_3_1_validation_process_001]], [[EV_sp80090b_p017_3_entropy_source_validation_001]], [[EV_sp80090b_p017_biased_001]], [[EV_sp80090b_p018_iid_track_001]], [[EV_sp80090b_p018_non_iid_track_001]], [[EV_sp80090b_p018_restart_tests_001]], [[EV_sp80090b_p019_3_1_2_determining_the_track_iid_track_vs_non_iid_track_001]], [[EV_sp80090b_p019_shall_001]], [[EV_sp80090b_p020_3_1_3_initial_entropy_estimate_001]], [[EV_sp80090b_p020_3_1_4_restart_tests_001]], [[EV_sp80090b_p020_alphabet_size_001]], [[EV_sp80090b_p021_3_1_4_1_constructing_restart_data_001]], [[EV_sp80090b_p021_3_1_4_2_validation_testing_001]], [[EV_sp80090b_p021_3_1_4_3_sanity_check_most_common_value_in_the_rows_and_columns_001]], [[EV_sp80090b_p022_3_1_5_entropy_estimation_for_entropy_sources_using_a_conditioning_component_001]], [[EV_sp80090b_p023_3_1_5_1_1_list_of_vetted_conditioning_components_001]], [[EV_sp80090b_p023_3_1_5_1_using_vetted_conditioning_components_001]], [[EV_sp80090b_p023_vetted_conditioning_component_001]], [[EV_sp80090b_p024_3_1_5_1_2_entropy_assessment_using_vetted_conditioning_components_001]], [[EV_sp80090b_p024_output_entropy_001]], [[EV_sp80090b_p025_3_1_5_2_using_non_vetted_conditioning_components_001]], [[EV_sp80090b_p025_3_1_6_additional_noise_sources_001]], [[EV_sp80090b_p025_non_vetted_conditioning_component_001]], [[EV_sp80090b_p026_3_2_1_requirements_on_the_entropy_source_001]], [[EV_sp80090b_p026_3_2_2_requirements_on_the_noise_source_001]], [[EV_sp80090b_p026_3_2_requirements_for_validation_testing_001]], [[EV_sp80090b_p026_security_boundary_001]], [[EV_sp80090b_p027_3_2_3_requirements_on_the_conditioning_component_001]], [[EV_sp80090b_p027_output_space_001]], [[EV_sp80090b_p027_stochastic_model_001]], [[EV_sp80090b_p027_unbiased_001]], [[EV_sp80090b_p028_3_2_4_requirements_on_data_collection_001]], [[EV_sp80090b_p030_4_1_health_test_overview_001]], [[EV_sp80090b_p030_4_2_types_of_health_tests_001]], [[EV_sp80090b_p030_4_health_tests_001]], [[EV_sp80090b_p030_false_positive_001]], [[EV_sp80090b_p031_4_3_requirements_for_health_tests_001]], [[EV_sp80090b_p033_4_4_1_repetition_count_test_001]], [[EV_sp80090b_p033_4_4_approved_continuous_health_tests_001]], [[EV_sp80090b_p033_repetition_count_test_001]], [[EV_sp80090b_p034_4_4_2_adaptive_proportion_test_001]], [[EV_sp80090b_p036_4_5_developer_defined_alternatives_to_the_continuous_health_tests_001]], [[EV_sp80090b_p037_5_1_permutation_testing_001]], [[EV_sp80090b_p037_independent_and_identically_distributed_iid_001]], [[EV_sp80090b_p039_5_1_1_excursion_test_statistic_001]], [[EV_sp80090b_p039_5_1_2_number_of_directional_runs_001]], [[EV_sp80090b_p039_5_1_3_length_of_directional_runs_001]], [[EV_sp80090b_p040_5_1_4_number_of_increases_and_decreases_001]], [[EV_sp80090b_p040_5_1_5_number_of_runs_based_on_the_median_001]], [[EV_sp80090b_p041_5_1_6_length_of_runs_based_on_median_001]], [[EV_sp80090b_p041_5_1_7_average_collision_test_statistic_001]], [[EV_sp80090b_p041_collision_001]], [[EV_sp80090b_p042_5_1_8_maximum_collision_test_statistic_001]], [[EV_sp80090b_p042_5_1_9_periodicity_test_statistic_001]], [[EV_sp80090b_p043_5_1_10_covariance_test_statistic_001]], [[EV_sp80090b_p043_5_1_11_compression_test_statistic_001]], [[EV_sp80090b_p043_5_2_1_testing_independence_for_non_binary_data_001]], [[EV_sp80090b_p043_5_2_additional_chi_square_statistical_tests_001]], [[EV_sp80090b_p045_5_2_2_testing_goodness_of_fit_for_non_binary_data_001]], [[EV_sp80090b_p045_5_2_3_testing_independence_for_binary_data_001]], [[EV_sp80090b_p046_5_2_4_testing_goodness_of_fit_for_binary_data_001]], [[EV_sp80090b_p047_5_2_5_length_of_the_longest_repeated_substring_test_001]], [[EV_sp80090b_p048_6_1_iid_track_entropy_estimation_for_iid_data_001]], [[EV_sp80090b_p048_6_2_non_iid_track_entropy_estimation_for_non_iid_data_001]], [[EV_sp80090b_p048_6_estimating_min_entropy_001]], [[EV_sp80090b_p048_estimator_001]], [[EV_sp80090b_p049_6_3_estimators_001]], [[EV_sp80090b_p049_confidence_interval_001]], [[EV_sp80090b_p053_dictionary_001]], [[EV_sp80090b_p056_6_3_6_longest_repeated_substring_lrs_estimate_001]], [[EV_sp80090b_p057_6_3_7_multi_most_common_in_window_prediction_estimate_001]], [[EV_sp80090b_p057_predictor_001]], [[EV_sp80090b_p062_3_null_null_null_0_0_0_1_null_3_0_0_0_0_001]], [[EV_sp80090b_p062_4_null_null_null_0_0_0_1_null_2_0_0_0_0_001]], [[EV_sp80090b_p062_5_1_null_null_0_0_0_1_1_1_1_1_0_0_001]], [[EV_sp80090b_p062_6_3_3_null_1_0_0_1_3_3_1_2_1_0_001]], [[EV_sp80090b_p062_8_3_null_null_2_1_0_1_3_3_1_3_1_0_001]], [[EV_sp80090b_p066_6_4_reducing_the_symbol_space_001]], [[EV_sp80090b_p068_acronyms_001]], [[EV_sp80090b_p069_glossary_001]], [[EV_sp80090b_p071_for_a_predictor_the_length_of_the_longest_run_of_correct_predictions_001]], [[EV_sp80090b_p072_p_value_001]], [[EV_sp80090b_p072_probability_model_001]], [[EV_sp80090b_p073_a_sequence_of_identical_values_001]], [[EV_sp80090b_p073_start_up_testing_001]], [[EV_sp80090b_p074_testing_laboratory_001]], [[EV_sp80090b_p075_references_001]], [[EV_sp80090b_p076_random_bit_generator_rbg_001]], [[EV_sp80090b_p080_the_narrowest_internal_width_001]], [[EV_sp80090b_p081_cbc_mac_specification_001]]
+- Related concepts: [[SP_800-90B|SP 800-90B]]
+- Required by: None recorded.
+- Inputs: None recorded.
+- Tasks: None recorded.
+- Tests: None recorded.
+- Standards: [[SP_800-90B|SP 800-90B]]
+- Evidence: [[EV_sp80090b_p001_sp_800_90b_source_document_001]]
+
+## Evidence
+- Pages 1 to 84: Recommendation for the Entropy Sources Used for Random Bit Generation.
+- Evidence notes: [[EV_sp80090b_p001_sp_800_90b_source_document_001]]
+
+## Notes
+- Status: `grounded`
+- Needs review: `false`
+- Explicit relations verified: `true`
+
+## Outgoing edges
+- `defines` -> [[SP800-90B_Conditioning_Component|Conditioning Component]]
+- `defines` -> [[SP800-90B_Entropy_source|Entropy source]]
+- `defines` -> [[SP800-90B_Health_Tests|Health Tests]]
+- `defines` -> [[SP800-90B_Noise_source|Noise source]]
+- `evidenced_by` -> [[EV_sp80090b_p001_sp_800_90b_source_document_001]]
+- `has_glossary_term` -> [[SP800-90B_A_sequence_of_identical_values.|A sequence of identical values.]]
+- `has_glossary_term` -> [[SP800-90B_Algorithm|Algorithm]]
+- `has_glossary_term` -> [[SP800-90B_Alphabet|Alphabet]]
+- `has_glossary_term` -> [[SP800-90B_Alphabet_size|Alphabet size]]
+- `has_glossary_term` -> [[SP800-90B_Approved|Approved]]
+- `has_glossary_term` -> [[SP800-90B_Biased|Biased]]
+- `has_glossary_term` -> [[SP800-90B_Bitstring|Bitstring]]
+- `has_glossary_term` -> [[SP800-90B_Collision|Collision]]
+- `has_glossary_term` -> [[SP800-90B_Confidence_interval|Confidence interval]]
+- `has_glossary_term` -> [[SP800-90B_Consuming_application_for_an_RBG|Consuming application (for an RBG)]]
+- `has_glossary_term` -> [[SP800-90B_Continuous_test|Continuous test]]
+- `has_glossary_term` -> [[SP800-90B_DRBG_mechanism|DRBG mechanism]]
+- `has_glossary_term` -> [[SP800-90B_Dataset|Dataset]]
+- `has_glossary_term` -> [[SP800-90B_Deterministic_Random_Bit_Generator_DRBG|Deterministic Random Bit Generator (DRBG)]]
+- `has_glossary_term` -> [[SP800-90B_Developer|Developer]]
+- `has_glossary_term` -> [[SP800-90B_Dictionary|Dictionary]]
+- `has_glossary_term` -> [[SP800-90B_Digitization|Digitization]]
+- `has_glossary_term` -> [[SP800-90B_Entropy|Entropy]]
+- `has_glossary_term` -> [[SP800-90B_Entropy_rate|Entropy rate]]
+- `has_glossary_term` -> [[SP800-90B_Entropy_source|Entropy source]]
+- `has_glossary_term` -> [[SP800-90B_Estimate|Estimate]]
+- `has_glossary_term` -> [[SP800-90B_Estimator|Estimator]]
+- `has_glossary_term` -> [[SP800-90B_False_positive|False positive]]
+- `has_glossary_term` -> [[SP800-90B_For_a_predictor_the_length_of_the_longest_run_of_correct_predictions|For a predictor, the length of the longest run of correct predictions]]
+- `has_glossary_term` -> [[SP800-90B_Health_testing|Health testing]]
+- `has_glossary_term` -> [[SP800-90B_Independent|Independent]]
+- `has_glossary_term` -> [[SP800-90B_Independent_and_Identically_Distributed_IID|Independent and Identically Distributed (IID)]]
+- `has_glossary_term` -> [[SP800-90B_List|List]]
+- `has_glossary_term` -> [[SP800-90B_Min-entropy|Min-entropy]]
+- `has_glossary_term` -> [[SP800-90B_Noise_source|Noise source]]
+- `has_glossary_term` -> [[SP800-90B_Non-deterministic_Random_Bit_Generator_NRBG|Non-deterministic Random Bit Generator (NRBG)]]
+- `has_glossary_term` -> [[SP800-90B_On-demand_test|On-demand test]]
+- `has_glossary_term` -> [[SP800-90B_Output_space|Output space]]
+- `has_glossary_term` -> [[SP800-90B_P-value|P-value]]
+- `has_glossary_term` -> [[SP800-90B_Predictor|Predictor]]
+- `has_glossary_term` -> [[SP800-90B_Probability_distribution|Probability distribution]]
+- `has_glossary_term` -> [[SP800-90B_Probability_model|Probability model]]
+- `has_glossary_term` -> [[SP800-90B_Pseudorandom|Pseudorandom]]
+- `has_glossary_term` -> [[SP800-90B_Random_Bit_Generator_RBG|Random Bit Generator (RBG)]]
+- `has_glossary_term` -> [[SP800-90B_Raw_data|Raw data]]
+- `has_glossary_term` -> [[SP800-90B_Security_boundary|Security boundary]]
+- `has_glossary_term` -> [[SP800-90B_Sequence|Sequence]]
+- `has_glossary_term` -> [[SP800-90B_Shall|Shall]]
+- `has_glossary_term` -> [[SP800-90B_Should|Should]]
+- `has_glossary_term` -> [[SP800-90B_Start-up_testing|Start-up testing]]
+- `has_glossary_term` -> [[SP800-90B_Stochastic_model|Stochastic model]]
+- `has_glossary_term` -> [[SP800-90B_Submitter|Submitter]]
+- `has_glossary_term` -> [[SP800-90B_Symbol|Symbol]]
+- `has_glossary_term` -> [[SP800-90B_Testing_laboratory|Testing laboratory]]
+- `has_glossary_term` -> [[SP800-90B_Type_I_error|Type I error]]
+- `has_glossary_term` -> [[SP800-90B_Unbiased|Unbiased]]
+- `has_section` -> [[SP800-90B_1_Introduction|1 Introduction]]
+- `has_section` -> [[SP800-90B_2_General_Discussion|2 General Discussion]]
+- `has_section` -> [[SP800-90B_3_Null_Null_Null_0_0_0_1_Null_3_0_0_0_0|3 (Null, Null, Null)   (0, 0, 0)          1                  Null              3        0            (0, 0, 0)]]
+- `has_section` -> [[SP800-90B_3_Entropy_Source_Validation|3 Entropy Source Validation]]
+- `has_section` -> [[SP800-90B_4_Null_Null_Null_0_0_0_1_Null_2_0_0_0_0|4 (Null, Null, Null)   (0, 0, 0)          1                  Null              2        0            (0, 0, 0)]]
+- `has_section` -> [[SP800-90B_4_Health_Tests|4 Health Tests]]
+- `has_section` -> [[SP800-90B_5_1_Null_Null_0_0_0_1_1_1_1_1_0_0|5 (1, Null, Null)      (0, 0, 0)          1                  1                 1        1            (1, 0, 0)]]
+- `has_section` -> [[SP800-90B_6_3_3_Null_1_0_0_1_3_3_1_2_1_0|6 (3, 3, Null)         (1, 0, 0)          1                  3                 3        1            (2, 1, 0)]]
+- `has_section` -> [[SP800-90B_6_Estimating_Min-Entropy|6 Estimating Min-Entropy]]
+- `has_section` -> [[SP800-90B_8_3_Null_Null_2_1_0_1_3_3_1_3_1_0|8 (3, Null, Null)      (2, 1, 0)          1                  3                 3        1            (3, 1, 0)]]
+- `has_section` -> [[SP800-90B_Acronyms|Acronyms]]
+- `has_section` -> [[SP800-90B_CBC-MAC_Specification|CBC-MAC Specification]]
+- `has_section` -> [[SP800-90B_Glossary|Glossary]]
+- `has_section` -> [[SP800-90B_References|References]]
+- `has_section` -> [[SP800-90B_The_Narrowest_Internal_Width|The Narrowest Internal Width]]
+- `includes` -> [[EV_sp80090b_p001_consuming_application_for_an_rbg_001]]
+- `includes` -> [[EV_sp80090b_p001_deterministic_random_bit_generator_drbg_001]]
+- `includes` -> [[EV_sp80090b_p001_non_deterministic_random_bit_generator_nrbg_001]]
+- `includes` -> [[EV_sp80090b_p001_sp_800_90b_source_document_001]]
+- `includes` -> [[EV_sp80090b_p001_table_3_plocal_values_for_different_r_values_when_l_1_000_000_001]]
+- `includes` -> [[EV_sp80090b_p005_3_1_5_entropy_estimation_for_entropy_sources_using_a_conditioning_001]]
+- `includes` -> [[EV_sp80090b_p008_adaptive_proportion_test_001]]
+- `includes` -> [[EV_sp80090b_p008_conditioning_component_001]]
+- `includes` -> [[EV_sp80090b_p008_entropy_001]]
+- `includes` -> [[EV_sp80090b_p008_entropy_source_001]]
+- `includes` -> [[EV_sp80090b_p008_figure_1_entropy_source_model_001]]
+- `includes` -> [[EV_sp80090b_p008_figure_2_entropy_estimation_strategy_001]]
+- `includes` -> [[EV_sp80090b_p008_figure_3_entropy_of_the_conditioning_component_001]]
+- `includes` -> [[EV_sp80090b_p008_figure_4_generic_structure_for_permutation_testing_001]]
+- `includes` -> [[EV_sp80090b_p008_figure_5_pseudo_code_of_the_fisher_yates_shuffle_001]]
+- `includes` -> [[EV_sp80090b_p008_list_001]]
+- `includes` -> [[EV_sp80090b_p008_narrowest_internal_width_001]]
+- `includes` -> [[EV_sp80090b_p008_table_1_the_narrowest_internal_width_and_output_lengths_of_the_vetted_conditioning_functions_001]]
+- `includes` -> [[EV_sp80090b_p008_table_2_example_cutoff_values_of_the_adaptive_proportion_test_001]]
+- `includes` -> [[EV_sp80090b_p009_1_1_scope_001]]
+- `includes` -> [[EV_sp80090b_p009_1_introduction_001]]
+- `includes` -> [[EV_sp80090b_p009_algorithm_001]]
+- `includes` -> [[EV_sp80090b_p009_approved_001]]
+- `includes` -> [[EV_sp80090b_p009_bitstring_001]]
+- `includes` -> [[EV_sp80090b_p009_developer_001]]
+- `includes` -> [[EV_sp80090b_p009_drbg_mechanism_001]]
+- `includes` -> [[EV_sp80090b_p009_pseudorandom_001]]
+- `includes` -> [[EV_sp80090b_p009_sequence_001]]
+- `includes` -> [[EV_sp80090b_p009_should_001]]
+- `includes` -> [[EV_sp80090b_p009_submitter_001]]
+- `includes` -> [[EV_sp80090b_p010_1_2_organization_001]]
+- `includes` -> [[EV_sp80090b_p010_1_3_symbols_001]]
+- `includes` -> [[EV_sp80090b_p010_alphabet_001]]
+- `includes` -> [[EV_sp80090b_p010_data_collection_001]]
+- `includes` -> [[EV_sp80090b_p010_dataset_001]]
+- `includes` -> [[EV_sp80090b_p010_estimate_001]]
+- `includes` -> [[EV_sp80090b_p010_health_tests_001]]
+- `includes` -> [[EV_sp80090b_p010_independent_001]]
+- `includes` -> [[EV_sp80090b_p010_min_entropy_001]]
+- `includes` -> [[EV_sp80090b_p010_noise_source_001]]
+- `includes` -> [[EV_sp80090b_p010_symbol_001]]
+- `includes` -> [[EV_sp80090b_p010_validation_process_001]]
+- `includes` -> [[EV_sp80090b_p011_type_i_error_001]]
+- `includes` -> [[EV_sp80090b_p012_2_1_min_entropy_001]]
+- `includes` -> [[EV_sp80090b_p012_2_general_discussion_001]]
+- `includes` -> [[EV_sp80090b_p012_probability_distribution_001]]
+- `includes` -> [[EV_sp80090b_p013_2_2_1_noise_source_001]]
+- `includes` -> [[EV_sp80090b_p013_digitization_001]]
+- `includes` -> [[EV_sp80090b_p013_health_testing_001]]
+- `includes` -> [[EV_sp80090b_p013_raw_data_001]]
+- `includes` -> [[EV_sp80090b_p014_2_2_2_conditioning_component_001]]
+- `includes` -> [[EV_sp80090b_p014_2_2_3_health_tests_001]]
+- `includes` -> [[EV_sp80090b_p014_2_3_1_getentropy_an_interface_to_the_entropy_source_001]]
+- `includes` -> [[EV_sp80090b_p014_2_3_conceptual_interfaces_001]]
+- `includes` -> [[EV_sp80090b_p014_continuous_test_001]]
+- `includes` -> [[EV_sp80090b_p014_entropy_rate_001]]
+- `includes` -> [[EV_sp80090b_p014_entropy_source_output_001]]
+- `includes` -> [[EV_sp80090b_p014_getentropy_001]]
+- `includes` -> [[EV_sp80090b_p014_getnoise_001]]
+- `includes` -> [[EV_sp80090b_p014_healthtest_001]]
+- `includes` -> [[EV_sp80090b_p014_on_demand_test_001]]
+- `includes` -> [[EV_sp80090b_p015_2_3_2_getnoise_an_interface_to_the_noise_source_001]]
+- `includes` -> [[EV_sp80090b_p015_2_3_3_healthtest_an_interface_to_the_entropy_source_001]]
+- `includes` -> [[EV_sp80090b_p017_3_1_1_data_collection_001]]
+- `includes` -> [[EV_sp80090b_p017_3_1_validation_process_001]]
+- `includes` -> [[EV_sp80090b_p017_3_entropy_source_validation_001]]
+- `includes` -> [[EV_sp80090b_p017_biased_001]]
+- `includes` -> [[EV_sp80090b_p018_iid_track_001]]
+- `includes` -> [[EV_sp80090b_p018_non_iid_track_001]]
+- `includes` -> [[EV_sp80090b_p018_restart_tests_001]]
+- `includes` -> [[EV_sp80090b_p019_3_1_2_determining_the_track_iid_track_vs_non_iid_track_001]]
+- `includes` -> [[EV_sp80090b_p019_shall_001]]
+- `includes` -> [[EV_sp80090b_p020_3_1_3_initial_entropy_estimate_001]]
+- `includes` -> [[EV_sp80090b_p020_3_1_4_restart_tests_001]]
+- `includes` -> [[EV_sp80090b_p020_alphabet_size_001]]
+- `includes` -> [[EV_sp80090b_p021_3_1_4_1_constructing_restart_data_001]]
+- `includes` -> [[EV_sp80090b_p021_3_1_4_2_validation_testing_001]]
+- `includes` -> [[EV_sp80090b_p021_3_1_4_3_sanity_check_most_common_value_in_the_rows_and_columns_001]]
+- `includes` -> [[EV_sp80090b_p022_3_1_5_entropy_estimation_for_entropy_sources_using_a_conditioning_component_001]]
+- `includes` -> [[EV_sp80090b_p023_3_1_5_1_1_list_of_vetted_conditioning_components_001]]
+- `includes` -> [[EV_sp80090b_p023_3_1_5_1_using_vetted_conditioning_components_001]]
+- `includes` -> [[EV_sp80090b_p023_vetted_conditioning_component_001]]
+- `includes` -> [[EV_sp80090b_p024_3_1_5_1_2_entropy_assessment_using_vetted_conditioning_components_001]]
+- `includes` -> [[EV_sp80090b_p024_output_entropy_001]]
+- `includes` -> [[EV_sp80090b_p025_3_1_5_2_using_non_vetted_conditioning_components_001]]
+- `includes` -> [[EV_sp80090b_p025_3_1_6_additional_noise_sources_001]]
+- `includes` -> [[EV_sp80090b_p025_non_vetted_conditioning_component_001]]
+- `includes` -> [[EV_sp80090b_p026_3_2_1_requirements_on_the_entropy_source_001]]
+- `includes` -> [[EV_sp80090b_p026_3_2_2_requirements_on_the_noise_source_001]]
+- `includes` -> [[EV_sp80090b_p026_3_2_requirements_for_validation_testing_001]]
+- `includes` -> [[EV_sp80090b_p026_security_boundary_001]]
+- `includes` -> [[EV_sp80090b_p027_3_2_3_requirements_on_the_conditioning_component_001]]
+- `includes` -> [[EV_sp80090b_p027_output_space_001]]
+- `includes` -> [[EV_sp80090b_p027_stochastic_model_001]]
+- `includes` -> [[EV_sp80090b_p027_unbiased_001]]
+- `includes` -> [[EV_sp80090b_p028_3_2_4_requirements_on_data_collection_001]]
+- `includes` -> [[EV_sp80090b_p030_4_1_health_test_overview_001]]
+- `includes` -> [[EV_sp80090b_p030_4_2_types_of_health_tests_001]]
+- `includes` -> [[EV_sp80090b_p030_4_health_tests_001]]
+- `includes` -> [[EV_sp80090b_p030_false_positive_001]]
+- `includes` -> [[EV_sp80090b_p031_4_3_requirements_for_health_tests_001]]
+- `includes` -> [[EV_sp80090b_p033_4_4_1_repetition_count_test_001]]
+- `includes` -> [[EV_sp80090b_p033_4_4_approved_continuous_health_tests_001]]
+- `includes` -> [[EV_sp80090b_p033_repetition_count_test_001]]
+- `includes` -> [[EV_sp80090b_p034_4_4_2_adaptive_proportion_test_001]]
+- `includes` -> [[EV_sp80090b_p036_4_5_developer_defined_alternatives_to_the_continuous_health_tests_001]]
+- `includes` -> [[EV_sp80090b_p037_5_1_permutation_testing_001]]
+- `includes` -> [[EV_sp80090b_p037_independent_and_identically_distributed_iid_001]]
+- `includes` -> [[EV_sp80090b_p039_5_1_1_excursion_test_statistic_001]]
+- `includes` -> [[EV_sp80090b_p039_5_1_2_number_of_directional_runs_001]]
+- `includes` -> [[EV_sp80090b_p039_5_1_3_length_of_directional_runs_001]]
+- `includes` -> [[EV_sp80090b_p040_5_1_4_number_of_increases_and_decreases_001]]
+- `includes` -> [[EV_sp80090b_p040_5_1_5_number_of_runs_based_on_the_median_001]]
+- `includes` -> [[EV_sp80090b_p041_5_1_6_length_of_runs_based_on_median_001]]
+- `includes` -> [[EV_sp80090b_p041_5_1_7_average_collision_test_statistic_001]]
+- `includes` -> [[EV_sp80090b_p041_collision_001]]
+- `includes` -> [[EV_sp80090b_p042_5_1_8_maximum_collision_test_statistic_001]]
+- `includes` -> [[EV_sp80090b_p042_5_1_9_periodicity_test_statistic_001]]
+- `includes` -> [[EV_sp80090b_p043_5_1_10_covariance_test_statistic_001]]
+- `includes` -> [[EV_sp80090b_p043_5_1_11_compression_test_statistic_001]]
+- `includes` -> [[EV_sp80090b_p043_5_2_1_testing_independence_for_non_binary_data_001]]
+- `includes` -> [[EV_sp80090b_p043_5_2_additional_chi_square_statistical_tests_001]]
+- `includes` -> [[EV_sp80090b_p045_5_2_2_testing_goodness_of_fit_for_non_binary_data_001]]
+- `includes` -> [[EV_sp80090b_p045_5_2_3_testing_independence_for_binary_data_001]]
+- `includes` -> [[EV_sp80090b_p046_5_2_4_testing_goodness_of_fit_for_binary_data_001]]
+- `includes` -> [[EV_sp80090b_p047_5_2_5_length_of_the_longest_repeated_substring_test_001]]
+- `includes` -> [[EV_sp80090b_p048_6_1_iid_track_entropy_estimation_for_iid_data_001]]
+- `includes` -> [[EV_sp80090b_p048_6_2_non_iid_track_entropy_estimation_for_non_iid_data_001]]
+- `includes` -> [[EV_sp80090b_p048_6_estimating_min_entropy_001]]
+- `includes` -> [[EV_sp80090b_p048_estimator_001]]
+- `includes` -> [[EV_sp80090b_p049_6_3_estimators_001]]
+- `includes` -> [[EV_sp80090b_p049_confidence_interval_001]]
+- `includes` -> [[EV_sp80090b_p053_dictionary_001]]
+- `includes` -> [[EV_sp80090b_p056_6_3_6_longest_repeated_substring_lrs_estimate_001]]
+- `includes` -> [[EV_sp80090b_p057_6_3_7_multi_most_common_in_window_prediction_estimate_001]]
+- `includes` -> [[EV_sp80090b_p057_predictor_001]]
+- `includes` -> [[EV_sp80090b_p062_3_null_null_null_0_0_0_1_null_3_0_0_0_0_001]]
+- `includes` -> [[EV_sp80090b_p062_4_null_null_null_0_0_0_1_null_2_0_0_0_0_001]]
+- `includes` -> [[EV_sp80090b_p062_5_1_null_null_0_0_0_1_1_1_1_1_0_0_001]]
+- `includes` -> [[EV_sp80090b_p062_6_3_3_null_1_0_0_1_3_3_1_2_1_0_001]]
+- `includes` -> [[EV_sp80090b_p062_8_3_null_null_2_1_0_1_3_3_1_3_1_0_001]]
+- `includes` -> [[EV_sp80090b_p066_6_4_reducing_the_symbol_space_001]]
+- `includes` -> [[EV_sp80090b_p068_acronyms_001]]
+- `includes` -> [[EV_sp80090b_p069_glossary_001]]
+- `includes` -> [[EV_sp80090b_p071_for_a_predictor_the_length_of_the_longest_run_of_correct_predictions_001]]
+- `includes` -> [[EV_sp80090b_p072_p_value_001]]
+- `includes` -> [[EV_sp80090b_p072_probability_model_001]]
+- `includes` -> [[EV_sp80090b_p073_a_sequence_of_identical_values_001]]
+- `includes` -> [[EV_sp80090b_p073_start_up_testing_001]]
+- `includes` -> [[EV_sp80090b_p074_testing_laboratory_001]]
+- `includes` -> [[EV_sp80090b_p075_references_001]]
+- `includes` -> [[EV_sp80090b_p076_random_bit_generator_rbg_001]]
+- `includes` -> [[EV_sp80090b_p080_the_narrowest_internal_width_001]]
+- `includes` -> [[EV_sp80090b_p081_cbc_mac_specification_001]]
+- `references` -> [[SP_800-90B|SP 800-90B]]
+
+## Incoming edges
+- [[SP800-90B_1_Introduction|1 Introduction]] -> `described_in`
+- [[SP800-90B_1.1_Scope|1.1 Scope]] -> `described_in`
+- [[SP800-90B_1.2_Organization|1.2 Organization]] -> `described_in`
+- [[SP800-90B_1.3_Symbols|1.3 Symbols]] -> `described_in`
+- [[SP800-90B_2_General_Discussion|2 General Discussion]] -> `described_in`
+- [[SP800-90B_2.1_Min-Entropy|2.1 Min-Entropy]] -> `described_in`
+- [[SP800-90B_2.2.1_Noise_Source|2.2.1 Noise Source]] -> `described_in`
+- [[SP800-90B_2.2.2_Conditioning_Component|2.2.2 Conditioning Component]] -> `described_in`
+- [[SP800-90B_2.2.3_Health_Tests|2.2.3 Health Tests]] -> `described_in`
+- [[SP800-90B_2.3_Conceptual_Interfaces|2.3 Conceptual Interfaces]] -> `described_in`
+- [[SP800-90B_2.3.1_GetEntropy_An_Interface_to_the_Entropy_Source|2.3.1 GetEntropy: An Interface to the Entropy Source]] -> `described_in`
+- [[SP800-90B_2.3.2_GetNoise_An_Interface_to_the_Noise_Source|2.3.2 GetNoise: An Interface to the Noise Source]] -> `described_in`
+- [[SP800-90B_2.3.3_HealthTest_An_Interface_to_the_Entropy_Source|2.3.3 HealthTest: An Interface to the Entropy Source]] -> `described_in`
+- [[SP800-90B_3_Null_Null_Null_0_0_0_1_Null_3_0_0_0_0|3 (Null, Null, Null)   (0, 0, 0)          1                  Null              3        0            (0, 0, 0)]] -> `described_in`
+- [[SP800-90B_3_Entropy_Source_Validation|3 Entropy Source Validation]] -> `described_in`
+- [[SP800-90B_3.1_Validation_Process|3.1 Validation Process]] -> `described_in`
+- [[SP800-90B_3.1.1_Data_Collection|3.1.1 Data Collection]] -> `described_in`
+- [[SP800-90B_3.1.2_Determining_the_track_IID_track_vs._non-IID_track|3.1.2 Determining the track: IID track vs. non-IID track]] -> `described_in`
+- [[SP800-90B_3.1.3_Initial_Entropy_Estimate|3.1.3 Initial Entropy Estimate]] -> `described_in`
+- [[SP800-90B_3.1.4_Restart_Tests|3.1.4 Restart Tests]] -> `described_in`
+- [[SP800-90B_3.1.4.1_Constructing_Restart_Data|3.1.4.1 Constructing Restart Data]] -> `described_in`
+- [[SP800-90B_3.1.4.2_Validation_Testing|3.1.4.2 Validation Testing]] -> `described_in`
+- [[SP800-90B_3.1.4.3_Sanity_Check_-_Most_Common_Value_in_the_Rows_and_Columns|3.1.4.3 Sanity Check - Most Common Value in the Rows and Columns]] -> `described_in`
+- [[SP800-90B_3.1.5_Entropy_Estimation_for_Entropy_Sources_Using_a_Conditioning|3.1.5 Entropy Estimation for Entropy Sources Using a Conditioning]] -> `described_in`
+- [[SP800-90B_3.1.5_Entropy_Estimation_for_Entropy_Sources_Using_a_Conditioning_Component|3.1.5 Entropy Estimation for Entropy Sources Using a Conditioning Component]] -> `described_in`
+- [[SP800-90B_3.1.5.1_Using_Vetted_Conditioning_Components|3.1.5.1 Using Vetted Conditioning Components]] -> `described_in`
+- [[SP800-90B_3.1.5.1.1_List_of_Vetted_Conditioning_Components|3.1.5.1.1 List of Vetted Conditioning Components]] -> `described_in`
+- [[SP800-90B_3.1.5.1.2_Entropy_Assessment_using_Vetted_Conditioning_Components|3.1.5.1.2 Entropy Assessment using Vetted Conditioning Components]] -> `described_in`
+- [[SP800-90B_3.1.5.2_Using_Non-vetted_Conditioning_Components|3.1.5.2 Using Non-vetted Conditioning Components]] -> `described_in`
+- [[SP800-90B_3.1.6_Additional_Noise_Sources|3.1.6 Additional Noise Sources]] -> `described_in`
+- [[SP800-90B_3.2_Requirements_for_Validation_Testing|3.2 Requirements for Validation Testing]] -> `described_in`
+- [[SP800-90B_3.2.1_Requirements_on_the_Entropy_Source|3.2.1 Requirements on the Entropy Source]] -> `described_in`
+- [[SP800-90B_3.2.2_Requirements_on_the_Noise_Source|3.2.2 Requirements on the Noise Source]] -> `described_in`
+- [[SP800-90B_3.2.3_Requirements_on_the_Conditioning_Component|3.2.3 Requirements on the Conditioning Component]] -> `described_in`
+- [[SP800-90B_3.2.4_Requirements_on_Data_Collection|3.2.4 Requirements on Data Collection]] -> `described_in`
+- [[SP800-90B_4_Null_Null_Null_0_0_0_1_Null_2_0_0_0_0|4 (Null, Null, Null)   (0, 0, 0)          1                  Null              2        0            (0, 0, 0)]] -> `described_in`
+- [[SP800-90B_4_Health_Tests|4 Health Tests]] -> `described_in`
+- [[SP800-90B_4.1_Health_Test_Overview|4.1 Health Test Overview]] -> `described_in`
+- [[SP800-90B_4.2_Types_of_Health_Tests|4.2 Types of Health Tests]] -> `described_in`
+- [[SP800-90B_4.3_Requirements_for_Health_Tests|4.3 Requirements for Health Tests]] -> `described_in`
+- [[SP800-90B_4.4_Approved_Continuous_Health_Tests|4.4 Approved Continuous Health Tests]] -> `described_in`
+- [[SP800-90B_4.4.1_Repetition_Count_Test|4.4.1 Repetition Count Test]] -> `described_in`
+- [[SP800-90B_4.4.2_Adaptive_Proportion_Test|4.4.2 Adaptive Proportion Test]] -> `described_in`
+- [[SP800-90B_4.5_Developer-Defined_Alternatives_to_the_Continuous_Health_Tests|4.5 Developer-Defined Alternatives to the Continuous Health Tests]] -> `described_in`
+- [[SP800-90B_5_1_Null_Null_0_0_0_1_1_1_1_1_0_0|5 (1, Null, Null)      (0, 0, 0)          1                  1                 1        1            (1, 0, 0)]] -> `described_in`
+- [[SP800-90B_5.1_Permutation_Testing|5.1 Permutation Testing]] -> `described_in`
+- [[SP800-90B_5.1.1_Excursion_Test_Statistic|5.1.1 Excursion Test Statistic]] -> `described_in`
+- [[SP800-90B_5.1.10_Covariance_Test_Statistic|5.1.10 Covariance Test Statistic]] -> `described_in`
+- [[SP800-90B_5.1.11_Compression_Test_Statistic|5.1.11 Compression Test Statistic]] -> `described_in`
+- [[SP800-90B_5.1.2_Number_of_Directional_Runs|5.1.2 Number of Directional Runs]] -> `described_in`
+- [[SP800-90B_5.1.3_Length_of_Directional_Runs|5.1.3 Length of Directional Runs]] -> `described_in`
+- [[SP800-90B_5.1.4_Number_of_Increases_and_Decreases|5.1.4 Number of Increases and Decreases]] -> `described_in`
+- [[SP800-90B_5.1.5_Number_of_Runs_Based_on_the_Median|5.1.5 Number of Runs Based on the Median]] -> `described_in`
+- [[SP800-90B_5.1.6_Length_of_Runs_Based_on_Median|5.1.6 Length of Runs Based on Median]] -> `described_in`
+- [[SP800-90B_5.1.7_Average_Collision_Test_Statistic|5.1.7 Average Collision Test Statistic]] -> `described_in`
+- [[SP800-90B_5.1.8_Maximum_Collision_Test_Statistic|5.1.8 Maximum Collision Test Statistic]] -> `described_in`
+- [[SP800-90B_5.1.9_Periodicity_Test_Statistic|5.1.9 Periodicity Test Statistic]] -> `described_in`
+- [[SP800-90B_5.2_Additional_Chi-square_Statistical_Tests|5.2 Additional Chi-square Statistical Tests]] -> `described_in`
+- [[SP800-90B_5.2.1_Testing_Independence_for_Non-Binary_Data|5.2.1 Testing Independence for Non-Binary Data]] -> `described_in`
+- [[SP800-90B_5.2.2_Testing_Goodness-of-fit_for_Non-Binary_Data|5.2.2 Testing Goodness-of-fit for Non-Binary Data]] -> `described_in`
+- [[SP800-90B_5.2.3_Testing_Independence_for_Binary_Data|5.2.3 Testing Independence for Binary Data]] -> `described_in`
+- [[SP800-90B_5.2.4_Testing_Goodness-of-fit_for_Binary_Data|5.2.4 Testing Goodness-of-fit for Binary Data]] -> `described_in`
+- [[SP800-90B_5.2.5_Length_of_the_Longest_Repeated_Substring_Test|5.2.5 Length of the Longest Repeated Substring Test]] -> `described_in`
+- [[SP800-90B_6_3_3_Null_1_0_0_1_3_3_1_2_1_0|6 (3, 3, Null)         (1, 0, 0)          1                  3                 3        1            (2, 1, 0)]] -> `described_in`
+- [[SP800-90B_6_Estimating_Min-Entropy|6 Estimating Min-Entropy]] -> `described_in`
+- [[SP800-90B_6.1_IID_Track_Entropy_Estimation_for_IID_Data|6.1 IID Track: Entropy Estimation for IID Data]] -> `described_in`
+- [[SP800-90B_6.2_Non-IID_Track_Entropy_Estimation_for_Non-IID_Data|6.2 Non-IID Track: Entropy Estimation for Non-IID Data]] -> `described_in`
+- [[SP800-90B_6.3_Estimators|6.3 Estimators]] -> `described_in`
+- [[SP800-90B_6.3.6_Longest_Repeated_Substring_LRS_Estimate|6.3.6 Longest Repeated Substring (LRS) Estimate]] -> `described_in`
+- [[SP800-90B_6.3.7_Multi_Most_Common_in_Window_Prediction_Estimate|6.3.7 Multi Most Common in Window Prediction Estimate]] -> `described_in`
+- [[SP800-90B_6.4_Reducing_the_Symbol_Space|6.4 Reducing the Symbol Space]] -> `described_in`
+- [[SP800-90B_8_3_Null_Null_2_1_0_1_3_3_1_3_1_0|8 (3, Null, Null)      (2, 1, 0)          1                  3                 3        1            (3, 1, 0)]] -> `described_in`
+- [[SP800-90B_Acronyms|Acronyms]] -> `described_in`
+- [[SP800-90B_CBC-MAC_Specification|CBC-MAC Specification]] -> `described_in`
+- [[SP800-90B_Glossary|Glossary]] -> `described_in`
+- [[SP800-90B_References|References]] -> `described_in`
+- [[SP800-90B_The_Narrowest_Internal_Width|The Narrowest Internal Width]] -> `described_in`
+- [[EV_sp80090b_p001_sp_800_90b_source_document_001]] -> `references`
+- [[SP_800-90B|SP 800-90B]] -> `references`
+- [[09_Standards_and_References/SP_800-90A/SP_800-90A|SP 800-90A]] -> `related_to`

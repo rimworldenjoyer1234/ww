@@ -1,0 +1,50 @@
+        CCN-STIC-2110   Random Generators Evaluation Methodology v1.0 (MEGA)
+
+
+
+
+                The input shall also demonstrate the inclusion of a Known Answer Test (KAT) for
+                each deterministic component of the TOE. If the continuous tests are reused
+                with adjusted thresholds or alternative procedures during Start-Up, the rationale
+                for such modifications shall be clearly justified.
+           248. Finally, this input shall describe the alarm logic associated with the Health Tests.
+                It shall show that the TOE blocks the output of internal random numbers in the
+                event of test failures, and that these alarms prevent the output of weak or invalid
+                data in case of entropy loss or source malfunction. The conditions triggering the
+                alarms, the affected outputs, and the logic enforcing blocking must be
+                documented and supported with implementation-level evidence.
+           249. This input shall include the concrete evidence necessary to fulfill the
+                requirements established in [NPTRNG.06], [NPTRNG.07], [NPTRNG.08] and their
+                associated specific notes.
+           I_TEST_NP: Black-Box Testing Evidence for NPTRNGs
+           250. This input shall contain the results and datasets associated with the black-box
+                statistical test suite applied to the TOE’s random outputs, in accordance with [SP
+                800-90B]. These tests serve as a general sanity check and complement the
+                model-based analysis performed in other evaluation tasks.
+           251. The documentation shall specify the conditions under which each dataset was
+                generated, covering the declared operational environment. It shall describe how
+                the tests were executed, the tools or scripts used, and the configuration
+                parameters. The statistical testing evidence shall include, at minimum: a table
+                with the numerical results for each test or estimator, the full datasets to which
+                the tests were applied, a description of the test procedures, the software testing
+                environment used, and proof that the dataset was captured from the correct
+                output of the NPTRNG.
+           252. To support the credibility of the results, the vendor shall perform a witnessing
+                session for the tester, demonstrating the data collection process used for black-
+                box statistical testing. This session shall confirm that the datasets were collected
+                under the declared operational conditions and correspond to the correct output
+                of random numbers from the TOE.
+           253. In particular, this input shall include the concrete evidence necessary to fulfill
+                the requirements established in [NPTRNG.09] and its associated specific notes.
+
+         4.4    CCN-NPTRNG EVALUATION TASKS
+           254. This section defines the specific requirements for Non-Physical Random Number
+                Generators, as established by CCN, which must be successfully evaluated for the
+                TOE to be recognized as a CCN-NPTRNG approved RNG.
+           255. The following list of evaluation tasks related to the CCN-NPTRNG requirements
+                have been defined:
+
+
+
+
+Centro Criptológico Nacional                                                                           80

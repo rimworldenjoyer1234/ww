@@ -1,0 +1,47 @@
+        CCN-STIC-2110    Random Generators Evaluation Methodology v1.0 (MEGA)
+
+
+
+
+                 Note 54 [Mixing Entropy]
+
+                 The entropy pool of the NPTRNG may either coincide with the internal state
+                 of the DRNG post-processing component or consist of a separate component.
+                       If the entropy pool coincides with the internal state of the DRNG, the
+                        NPTRNG behaves as a DRNG that is periodically reseeded (in a way that
+                        ensures that the required entropy threshold is maintained) with raw
+                        random numbers. In this case, the intermediate random numbers
+                        coincide with the raw random numbers, and the mixing function shall be
+                        functionally equivalent to the seed and reseed procedures.
+                       If the entropy pool is a separate component, it shall input the
+                        intermediate random numbers into the DRNG component through
+                        reseeding. In this case, the mixing function used to incorporate the raw
+                        random numbers into the entropy pool shall be cryptographic.
+
+
+                 Note 55 [NTG.1.4]
+
+                 At startup, the NPTRNG shall not generate any internal random numbers until
+                 the following condition has been met: the entropy pool has collected at least
+                 240 bits of min-entropy from at least two different noise sources each. Both
+                 noise sources shall rely on different principles to provide randomness.
+                 Viewed as a DRNG, the NPTRNG shall be seeded using 240 bits of min-entropy
+                 from each of the two noise sources.
+                 If the entropy pool is separate from the DRNG’s internal state, the DRNG shall
+                 be (re)seeded after this condition has been fulfilled before any internal
+                 random number is output.
+                 Note1: NPTRNGs often derive randomness from the timing of events. Different
+                 types of events (such as user interactions, incoming network packets, or
+                 system-level events) can be considered distinct non-physical noise sources,
+                 even if they share the same sampling mechanism (e.g., interrupt timestamps).
+                 Note2: Any entropy estimation for the raw random numbers shall be derived
+                 from structured heuristic analysis of the noise sources, that have been
+                 successfully verified by the CCN-NPTRNG-ENTROPY/HeuristicAnalysis
+                 evaluation test.
+
+            •   The tester shall perform the following evaluation test:
+
+
+
+
+Centro Criptológico Nacional                                                                       85

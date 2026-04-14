@@ -1,0 +1,53 @@
+        CCN-STIC-2110        Random Generators Evaluation Methodology v1.0 (MEGA)
+
+
+
+
+                   CCN-DRNG-ENTROPY/Reseeding                                          Inputs
+
+                   Review I_VQ_DRNG (or I_90A) to verify that:
+                        -     The resulting effective internal state contains at least I_VQ_DRNG
+                              240 bits of min-entropy after seeding.
+                                                                                          I_90A
+                        -     The TOE complies with the specific notes listed in Table
+                              34.
+
+         5.4.1.3            ALGORITHMIC SECURITY PROPERTIES
+
+           293. This topic defines the cryptographic evaluation tests required to fulfill the CCN-
+                DRNG-ALGORITHMIC evaluation task.
+           294. Any DRNG belonging to the CCN-DRNG functionality class must fulfill a set of
+                algorithmic security requirements related to forward secrecy, backward secrecy
+                and enhanced backward secrecy in the presence of different adversarial models.
+                These properties, which aim to lessen the impact of a compromise of the internal
+                state, shall be properly demonstrated relying on a formal mathematical
+                description of the DRNG’s algorithmic structure and its seeding and reseeding
+                procedures. The technical reference [FCRNG] provides a framework for this
+                endeavor.
+           295. In practice, evaluating these algorithmic properties from a formal mathematical
+                model can be challenging. However, for some DRNGs based on certain
+                standardized schemes, some of this work has already been done and published.
+                Specifically, [FCRNG], in section 5.3, already provides formal conformity proofs
+                for the Hash_DRBG and HMAC_DRBG constructions defined in [SP 800-90A],
+                which demonstrate that they meet the algorithmic requirements presented in
+                this evaluation task.
+           296. As a result, when evaluating a DRNG based on Hash_DRBG or HMAC_DRBG, the
+                mentioned conformity proof streamlines its evaluation. However, this only
+                applies if the implementation is shown to fully comply with all requirements of
+                [SP 800-90A]. If the DRNG scheme does not meet these conditions, the full set
+                of algorithmic evaluation tests within this task shall be performed.
+           297. A paradigmatic example is CTR_DRBG, for which no pre-approved formal
+                mathematical conformity proof exists. Moreover, its variants based on AES-128
+                or AES-192 are known not to meet the algorithmic requirements defined in this
+                evaluation task.
+
+         5.4.1.3.1 Hash-Based DRBGs
+            298. In order to verify that the implementation of a DRNG based on the Hash_DRBG
+                 or HMAC_DRBG schemes complies with the specification defined in [SP 800-
+                 90A], the [CCN-MEMeC] evaluation required by the CCN-DRNG-
+                 IMPLEMENTATION task ensures compliance with many of the relevant
+
+
+
+
+Centro Criptológico Nacional                                                                         10

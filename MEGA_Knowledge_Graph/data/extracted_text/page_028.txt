@@ -1,0 +1,52 @@
+        CCN-STIC-2110     Random Generators Evaluation Methodology v1.0 (MEGA)
+
+
+
+
+                   [Digitization Function], together describing the entire raw random numbers
+                   generation process.
+           150. The Digital Stochastic Model depends on two sets of characteristic parameters
+                that define the noise source:
+               -     The Design Parameters, denoted by {𝑞𝑞𝑖𝑖 }𝑚𝑚
+                                                              𝑖𝑖=1 , consist of fixed parameters
+                     related to the specific design of the noise source (e.g., sampling rates,
+                     comparator thresholds, digitizer resolution). These parameters shall be
+                     adjustable during the design phase of the noise source and shall not be
+                     manipulable by an attacker.
+               -     The Physical Parameters, denoted by {𝑝𝑝𝑖𝑖 }𝑛𝑛𝑖𝑖=1, comprises physical or statistical
+                     quantities associated with the truly random components of the physical
+                     random variables and are directly linked to the underlying physical
+                     phenomena. These parameters must be measurable or estimable.
+         Health Tests
+           151. Variations in parameters over time—due to aging effects, changing
+                environmental conditions, or even minor manufacturing defects, no matter how
+                insignificant—can cause deviations from the expected behavior of the analog
+                noise source. Thus, Health Tests are an essential component of a CCN-PTRNG, as
+                they are designed to detect these inadvertent failures and unintended
+                weaknesses in the analog noise source. Three types of Health Tests are
+                considered: Start-Up Test, Online Test, and Total Failure Test.
+           152. Health Tests shall be tailored to the CCN-PTRNG design. Specifically, Online Test
+                shall be tailored to the stochastic model. This implies that these tests shall be
+                designed to detect whether the values of the stochastic model parameters
+                ({𝑝𝑝𝑖𝑖 }𝑛𝑛𝑖𝑖=1 and {𝑞𝑞𝑖𝑖 }𝑚𝑚
+                                          𝑖𝑖=1 ) lie within the set 𝐴𝐴𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔 , or if they have deviated from it,
+                thus generating non-tolerable entropy defects. On the other hand, the Total
+                Failure Test shall be supported by a detailed analysis of the noise source failure
+                modes.
+         Post-Processing Component
+           153. Once the raw random numbers are generated and tested by the Health Tests,
+                they may be subjected to a post-processing transformation. The post-processing
+                function applies a deterministic transformation to the raw random numbers to
+                produce internal random numbers, thereby enhancing their statistical
+                properties. The corresponding random variables to the internal random
+                numbers, denoted as 𝑌𝑌𝑖𝑖 , represent the final stage of the random variables
+                describing the entire PTRNG process.
+
+         2.3       INPUTS
+           154. In order to simplify the revision of the documentation and reduce the evaluation
+                effort, this section defines the set of Inputs that the vendor shall provide for the
+
+
+
+
+Centro Criptológico Nacional                                                                                         28

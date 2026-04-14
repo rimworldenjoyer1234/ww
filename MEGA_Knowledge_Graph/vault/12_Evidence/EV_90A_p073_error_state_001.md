@@ -1,0 +1,74 @@
+---
+id: evidence-sp90a-concept-error-state
+title: EV_90A_p073_error_state_001
+type: evidence_chunk
+source_document: SP 800-90A Rev. 1
+source_file: NIST.SP.800-90Ar1.pdf
+page_start: 73
+page_end: 73
+section_refs:
+  - 11.4.2 Errors Encountered During Health Testing
+requirement_ids: []
+task_ids: []
+test_ids: []
+note_ids: []
+aliases: []
+tags:
+  - 90A
+  - evidence_chunk
+status: grounded
+needs_review: false
+explicit_relations_verified: true
+extraction_confidence: high
+referenced_entities:
+  - Error State
+---
+
+# EV_90A_p073_error_state_001
+
+## Evidence text
+11.4.2 Errors Encountered During Health Testing
+
+Errors detected during health testing shall be perceived as catastrophic DRBG failures. When a DRBG fails a health test or a catastrophic error is detected during normal operation, the DRBG shall enter an error state and output an error indicator. The DRBG shall not perform any instantiate, generate or reseed operations while in the error state, and pseudorandom bits shall not be output when an error state exists. When in an error state, user intervention (e.g., power cycling of the DRBG) shall be required to exit the error state, and the DRBG shall be re- instantiated before the DRBG can be used to produce pseudorandom bits. Examples of such errors include: - A test deliberately inserts an error, and the error is not detected, or - A result is returned from the instantiate, reseed or generate function that was not expected. Appendix A: (Normative) Conversion and Auxiliary Routines
+
+A.1 Bitstring to an Integer
+
+Bitstring_to_integer (b1, b2,…, bn): Input: 1. b1, b2,…, bn The bitstring to be converted. Output: 1. x The requested integer representation of the bitstring. Process: 1. Let (b1, b2,…, bn) be the bits of a bitstring from leftmost to rightmost (i.e., most significant to least significant). n 2. x = ∑ 2( n−i)bi . i=1
+
+3. Return (x). In this Recommendation, the binary length of an integer x is defined as the smallest integer n satisfying x < 2n. €
+
+A.2 Integer to a Bitstring
+
+Integer_to_bitstring (x): Input: 1. x The non-negative integer to be converted. Output: 1. b1, b2, ..., bn The bitstring representation of the integer x. Process: 1. Let (b1, b2, ..., bn) represent the bitstring, where b1 = 0 or 1, and b1 is the most significant bit, while bn is the least significant bit. 2. For any integer n that satisfies x < 2n, the bits bi shall satisfy: n x = ∑ 2( n−i)bi . i=1
+
+3. Return (b1, b2, ..., bn). In this Recommendation, the binary length of the integer x is defined as the smallest integer n € that satisfies x
+
+## Role in Source Document
+This evidence chunk is grounded in SP 800-90A Rev. 1 and traced to 11.4.2 Errors Encountered During Health Testing. It supports [[Error_State|Error State]].
+
+## Relations
+- Parent: [[11.4.2_Errors_Encountered_During_Health_Testing|11.4.2 Errors Encountered During Health Testing]], [[09_Standards_and_References/SP_800-90A/SP_800-90A|SP 800-90A]]
+- Children: None recorded.
+- Related concepts: [[Error_State|Error State]]
+- Required by: None recorded.
+- Inputs: None recorded.
+- Tasks: None recorded.
+- Tests: None recorded.
+- Standards: None recorded.
+- Evidence: None recorded.
+
+## Evidence
+- Supported entities: [[Error_State|Error State]]
+
+## Notes
+- Status: `grounded`
+- Needs review: `false`
+- Explicit relations verified: `true`
+
+## Outgoing edges
+- `references` -> [[Error_State|Error State]]
+
+## Incoming edges
+- [[Error_State|Error State]] -> `evidenced_by`
+- [[11.4.2_Errors_Encountered_During_Health_Testing|11.4.2 Errors Encountered During Health Testing]] -> `includes`
+- [[09_Standards_and_References/SP_800-90A/SP_800-90A|SP 800-90A]] -> `includes`

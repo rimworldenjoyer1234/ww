@@ -1,0 +1,47 @@
+        CCN-STIC-2110   Random Generators Evaluation Methodology v1.0 (MEGA)
+
+
+
+
+                                   Summary of CCN-PTRNG Evaluation Tasks
+                   Evaluation Task                       Evaluation Test Code
+                                       CCN-PTRNG-MODEL/ParameterSets
+                                       Notes
+                                       Note 18 [Good Parameters]
+                                       CCN-PTRNG-MODELVAL/Assumptions
+                                       Notes
+                                       Note 19 [Validation Conditions]
+                                       Note 20 [Pre-silicon Design Validation]
+                                       Note 21 [Analog Model Assumptions]
+                                       Note 22 [PTG.2.1 Validation]
+                                       CCN-PTRNG-MODELVAL/ParameterEstimation
+                    CCN-PTRNG-         Notes
+                    MODELVAL           Note 19 [Validation Conditions]
+                                       Note 23 [Noise Component Separation]
+                                       Note 24 [Estimation Methods]
+                                       Note 25 [Real Parameters]
+                                       CCN-PTRNG-MODELVAL/EntropyValidation
+                                       Notes
+                                       Note 19 [Validation Conditions]
+                                       Note 26 [Prediction Estimate]
+                                       CCN-PTRNG-CONDITIONING/InternalEntropy
+                                       Notes
+                                       Note 27 [PTG.2.2]
+                    CCN-PTRNG-         Note 28 [Post-Processing Types]
+                   CONDITIONING
+                                       Note 29 [Algorithmic Post-Processing]
+                                       Note 30 [Cryptographic Post-Processing]
+                                       CCN-PTRNG-CONDITIONING/Conformity
+                                       CCN-PTRNG-HEALTH/OnlineTest
+                                       Notes
+                                       Note 31 [Tailored to the Stochastic Model]
+                    CCN-PTRNG-         Note 32 [Performance Justification]
+                      HEALTH           Note 33 [Testing Real Parameters]
+                                       Note 34 [Sufficiently Soon]
+                                       CCN-PTRNG-HEALTH/TotalFailure
+                                       Notes
+
+
+
+
+Centro Criptológico Nacional                                                        13

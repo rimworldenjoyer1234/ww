@@ -1,0 +1,12 @@
+{
+  "key": "sp80090a",
+  "source_document": "SP 800-90A Rev. 1",
+  "source_file": "NIST.SP.800-90Ar1.pdf",
+  "base_dir": "data/extracted_text/sp80090a",
+  "page_count": 110,
+  "pages_path": "data/extracted_text/sp80090a/pages.json",
+  "layout_text_with_breaks": "data/extracted_text/sp80090a/layout_text_with_breaks.txt",
+  "layout_text": "data/extracted_text/sp80090a/layout_text.txt",
+  "plain_text_with_breaks": "data/extracted_text/sp80090a/plain_text_with_breaks.txt",
+  "plain_text": "data/extracted_text/sp80090a/plain_text.txt"
+}

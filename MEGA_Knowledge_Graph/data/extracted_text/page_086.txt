@@ -1,0 +1,50 @@
+        CCN-STIC-2110        Random Generators Evaluation Methodology v1.0 (MEGA)
+
+
+
+
+                 CCN-NPTRNG-DESIGN/EntropyPool                                          Inputs
+
+                 Verify (using I_TDS_NP and I_IMP_NP) that:
+                        -    The TOE implements an entropy pool and an entropy
+                             counter that tracks the estimated amount of entropy I_TDS_NP
+                             currently stored in the entropy pool.                     I_IMP_NP
+                        -    Verify that the evidence complies with the specific notes
+                             listed in Table 23.
+
+         4.4.1.1.3 DRNG Component
+            •   The TOE shall [NPTRNG.03]:
+                   -        Employ a DRNG that is compliant to the CCN-DRNG functionality class
+                            acting as its post-processing component, which takes the intermediate
+                            random numbers as input and outputs the internal random numbers.
+                   -        Comply with the specific note listed in the table below:
+
+                                                   DRNG Component
+                                         CCN Class                     Notes
+                                       CCN-NPTRNG                     Note 56
+
+                                          Table 24. DRNG Component – Notes
+
+                 Note 56 [Fresh Entropy]
+
+                 The TOE shall input its intermediate random numbers into the DRNG post-
+                 processing component by its reseeding procedure or as additional input, and
+                 it shall be guaranteed that it never outputs more internal random number bits
+                 than indicated by the current value of the entropy counter.
+                 If the reseeding procedure is used to incorporate the intermediate random
+                 numbers, the state transition function of the DRNG shall be applied after the
+                 last internal random number has been generated. When the PTRNG starts, the
+                 internal state of the DRNG (used as the cryptographic post-processing
+                 component) has not yet received any entropy from the intermediate random
+                 numbers. Thus, only during start-up may a seeding procedure be used instead
+                 of a reseeding procedure.
+                 Note: The requirement [NPTRNG.03] shall be justified in the context of the
+                 seeding and reseeding procedures and/or the additional input mechanism of
+                 the DRNG component used by the TOE.
+
+            •   The tester shall perform the following evaluation test:
+
+
+
+
+Centro Criptológico Nacional                                                                        86

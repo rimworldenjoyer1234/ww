@@ -1,0 +1,45 @@
+# Assumptions And Limitations
+
+- The build uses only the content of `mega.pdf`, `NIST.SP.800-90B.pdf`, and `NIST.SP.800-90Ar1.pdf` and does not enrich from external sources.
+- PDF layout extraction is based on `pdftotext -layout`, so table cells and mathematical glyphs may be normalized imperfectly.
+- Cross-document mappings prefer `maps_to`, `inspired_by`, `related_to`, or `partially_equivalent_to` rather than automatic equivalence.
+- Every unresolved ambiguity is preserved rather than resolved by external knowledge.
+
+## Open Questions
+- Input identifier 'I_ENT' appears inside the NPTRNG internal-entropy test but no explicit input heading was found; it may be a layout-truncated reference to I_ENT_NP.
+- EDRNG DRNG-functions evaluation uses the explicit test identifier 'CCN-DRNG-ALGORITHMIC/DRG.3.9' in section 6.4.1.3.9, while Annex A Table 60 lists 'CCN-EDRNG-ALGORITHMIC/DRG.3.9'.
+- Whether MEGA forward secrecy should be treated as stronger than or only adjacent to SP 800-90A prediction resistance remains intentionally unresolved.
+- Whether MEGA backward secrecy should be treated as stronger than or only adjacent to SP 800-90A backtracking resistance remains intentionally unresolved.
+- The MEGA output-function abstraction does not map one-to-one onto a single named SP 800-90A function and is left conservative in the crosswalk.
+- The MEGA post-processing component can be instantiated by a DRBG mechanism, but the documents do not justify a global equivalence claim.
+- Mapping review: SP 800-90B -> references -> SP 800-90B Source Document
+- Mapping review: SP 800-90A -> references -> SP 800-90A
+- Mapping review: I_90A -> references -> SP 800-90A
+- Mapping review: CCN-DRNG -> related_to -> DRBG
+- Mapping review: CCN-EDRNG -> related_to -> DRBG
+- Mapping review: Seed Material -> related_to -> Seed
+- Mapping review: Seed Material -> related_to -> Seed Material
+- Mapping review: Additional Input -> maps_to -> Additional Input
+- Mapping review: Forward Secrecy -> related_to -> Prediction Resistance
+- Mapping review: Backward Secrecy -> related_to -> Backtracking Resistance
+- Mapping review: Post-Processing Component -> related_to -> DRBG Mechanism
+- Mapping review: State Transition Function -> related_to -> Generate Function
+- Mapping review: Output Function -> related_to -> Generate Function
+- Mapping review: CCN-DRNG-ALGORITHMIC -> maps_to -> SP 800-90A
+- Mapping review: CCN-EDRNG-ALGORITHMIC -> maps_to -> SP 800-90A
+- Mapping review: Randomness Source -> maps_to -> Entropy source
+- Mapping review: Entropy Input -> depends_on -> Entropy Source Output
+- Mapping review: Fresh Entropy -> related_to -> Entropy Source Output
+- Mapping review: Hash_df -> related_to -> Vetted Conditioning Component
+- Mapping review: Block_Cipher_df -> related_to -> Vetted Conditioning Component
+- Mapping review: Health Testing -> is_distinct_from -> Health Tests
+- Mapping review: Health Tests -> maps_to -> Health Tests
+- Mapping review: Start-Up Test -> maps_to -> Start-up testing
+- Mapping review: Online Test -> partially_equivalent_to -> Continuous test
+- Mapping review: Total Failure Test -> related_to -> Repetition Count Test
+- Mapping review: Raw Random Numbers -> partially_equivalent_to -> Raw data
+- Mapping review: Post-Processing Component -> partially_equivalent_to -> Conditioning Component
+- Mapping review: CCN-PTRNG-BLACKBOX/90B -> maps_to -> 6.2 Non-IID Track: Entropy Estimation for Non-IID Data
+- Mapping review: CCN-PTRNG-BLACKBOX/90B -> maps_to -> 3.1.4 Restart Tests
+- Mapping review: CCN-PTRNG-BLACKBOX -> inspired_by -> 3.1 Validation Process
+- Mapping review: CCN-NPTRNG-BLACKBOX -> inspired_by -> 3.1 Validation Process

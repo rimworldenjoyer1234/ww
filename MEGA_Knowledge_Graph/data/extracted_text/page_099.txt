@@ -1,0 +1,51 @@
+        CCN-STIC-2110   Random Generators Evaluation Methodology v1.0 (MEGA)
+
+
+
+
+           277. The vendor shall provide this input in case the DRNG is based on a generic
+                scheme not compliant with the standardized Hash_DRBG or HMAC_DRBG
+                constructions from [SP 800-90A]
+           278. This input consists of a Vendor Questionnaire (VQ), which contains the vendor’s
+                answers to a structured set of questions provided by the laboratory. These
+                questions are designed to extract all relevant information required to evaluate
+                generic DRNG designs, with a focus on the formal justification of the AIS-20
+                security properties from [FCRNG].
+           279. All in all, this input contains all the evidence related to the DRNG’s algorithmic
+                design, formal model, entropy acquisition, seeding and reseeding procedures,
+                and security properties.
+           I_90A: SP 800-90A Vendor Questionnaire
+           280. The vendor shall provide this input in case the DRNG is based on the
+                standardized Hash_DRBG or HMAC_DRBG constructions from [SP 800-90A]
+           281. This input also consists of a Vendor Questionnaire (VQ), based on a structured
+                template provided by the laboratory. It is specifically intended for DRNGs based
+                on the standardized Hash_DRBG or HMAC_DRBG schemes defined in [SP 800-
+                90A]. The vendor shall provide detailed answers and supporting evidence
+                demonstrating full compliance with the applicable [SP 800-90A] requirements,
+                including the seeding and reseeding procedures, entropy input handling,
+                internal state management, and parameter selection.
+                Note: As a formal proof exists in [FCRNG] for DRG.3 algorithmic compliance of
+                Hash_DRBG and HMAC_DRBG and the vast majority of the [SP 800-90A]
+                requirements can be evaluated via cryptographic conformance testing (e.g.,
+                MEMeC evaluation), the required effort to provide all the evidence in this input
+                is significantly lower that in the case of the I_VQ_DRNG input.
+          I_IMP_DRNG: DRNG Implementation Evidence
+           282. Within this input, the vendor shall include the complete implementation
+                artifacts of the TOE, such as source code, configuration files, and any supporting
+                libraries or build scripts. The materials provided must represent the exact
+                version of the DRNG deployed in the TOE, allowing for a direct inspection of its
+                algorithmic structure, state management, entropy injection mechanisms, and
+                cryptographic primitives.
+           283. In particular, this input shall include the concrete evidence necessary to fulfill
+                each requirement established in [DRNG.06], [DRNG.11], [DRNG.12], [DRNG.13]
+                and their associated specific notes.
+
+         5.4    CCN-DRNG EVALUATION TASKS
+           284. This section defines the specific requirements for Deterministic Random Number
+                Generators, as established by CCN, which must be successfully evaluated for the
+                TOE generator to be recognized as a CCN-DRNG approved RNG.
+
+
+
+
+Centro Criptológico Nacional                                                                         99

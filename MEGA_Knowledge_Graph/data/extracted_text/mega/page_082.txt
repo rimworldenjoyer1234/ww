@@ -1,0 +1,35 @@
+        CCN-STIC-2110     Random Generators Evaluation Methodology v1.0 (MEGA)
+
+
+
+
+                  CCN-NPTRNG Evaluation
+                                                                   Evaluation Test
+                          Task
+
+                                                  CCN-NPTRNG-DESIGN/Sources
+                    CCN-NPTRNG-DESIGN
+                                                  CCN-NPTRNG-DESIGN/EntropyPool
+                          Design Review
+                                                  CCN-NPTRNG-DESIGN/DRNG
+
+                   CCN-NPTRNG-ENTROPY             CCN-NPTRNG-ENTROPY/HeuristicAnalysis
+
+                        Entropy Estimation        CCN-NPTRNG-ENTROPY/InternalEntropy
+
+                                                  CCN-NPTRNG-HEALTH/ContinuousTest
+                    CCN-NPTRNG-HEALTH
+                                                  CCN-NPTRNG-HEALTH/StartUp
+                    Health Testing Review
+                                                  CCN-NPTRNG-HEALTH/Alarms
+
+                  CCN-NPTRNG-BLACKBOX
+                                                  CCN-NPTRNG-BLACKBOX/90B
+                 Black Box Statistical Testing
+
+                        Table 21. Evaluation Tests defined for CCN-NPTRNG Requirements
+
+
+
+
+Centro Criptológico Nacional                                                             82

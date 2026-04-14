@@ -1,0 +1,44 @@
+        CCN-STIC-2110   Random Generators Evaluation Methodology v1.0 (MEGA)
+
+
+
+
+         7.3    CCN-NPTRNG EVALUATION TASKS
+           333. The following table summarizes the evaluation tasks to be performed for TOEs
+                belonging to the CCN-DRNG functionality class:
+
+                                  Summary of CCN-NPTRNG Evaluation Tasks
+                   Evaluation Task                       Evaluation Test Code
+                                       CCN-NPTRNG-DESIGN/Sources
+                                       Notes
+                                       Note 52 [Noise Source Conditions]
+                                       CCN-NPTRNG-DESIGN/EntropyPool
+                                       Notes
+                    CCN-NPTRNG-
+                                       Note 53 [Entropy Counter]
+                      DESIGN
+                                       Note 54 [Mixing Entropy]
+                                       Note 55 [NTG.1.4]
+                                       CCN-NPTRNG-DESIGN/DRNG
+                                       Notes
+                                       Note 56 [Fresh Entropy]
+                                       CCN-DRNG-ENTROPY/HeuristicAnalysis
+                                       Notes
+                                       Note 57 [Unpredictability Justification]
+                    CCN-NPTRNG-        Note 58 [Heuristic Estimate]
+                      ENTROPY          Note 59 [Rigor Requirement]
+                                       CCN-DRNG-ENTROPY/InternalEntropy
+                                       Notes
+                                       Note 60 [Entropy Content]
+                                       CCN-DRNG-HEALTH/ContinuousTest
+                                       Notes
+                    CCN-NPTRNG-
+                                       Note 61 [Continuous Tests Specifications]
+                      HEALTH
+                                       Note 62 [Failure Modes]
+                                       Note 63 [Performance Justification - NP]
+
+
+
+
+Centro Criptológico Nacional                                                                   13

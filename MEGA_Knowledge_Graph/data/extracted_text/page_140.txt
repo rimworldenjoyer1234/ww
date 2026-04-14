@@ -1,0 +1,37 @@
+        CCN-STIC-2110   Random Generators Evaluation Methodology v1.0 (MEGA)
+
+
+
+
+                                   Summary of CCN-EDRNG Evaluation Tasks
+                   Evaluation Task                       Evaluation Test Code
+                                       CCN-EDRNG-ALGORITHMIC/DRG.3.6
+                                       Notes
+                                       Note 81 [Algorithmic Properties.1]
+                                       Note 82 [Attacker Assumption.2]
+                                       Note 83 [Security Strength]
+                                       CCN-EDRNG-ALGORITHMIC/DRG.3.7
+                                       Notes
+                                       Note 81 [Algorithmic Properties.1]
+                                       Note 83 [Security Strength]
+                                       Note 84 [Algorithmic Properties.2]
+                                       Note 85 [Attacker Assumption.3]
+                                       Note 86 [One-way function]
+                                       CCN-EDRNG-ALGORITHMIC/DRG.3.8
+                                       Notes
+                                       Note 81 [Algorithmic Properties.1]
+                                       CCN-EDRNG-ALGORITHMIC/DRG.3.9
+                                       CCN-EDRNG-ALGORITHMIC/DRG.4.10
+                                       Notes
+                                       Note 88 [DRG.4.10]
+                                       CCN-EDRNG-ALGORITHMIC/DRG.3.10
+                                       Notes
+                                       Note 87 [Justification]
+                                       CCN-EDRNG-ALGORITHMIC/SecurityStrength
+
+                               Table 60. Summary of CCN-EDRNG Evaluation Tasks
+
+
+
+
+Centro Criptológico Nacional                                                     14

@@ -1,0 +1,23 @@
+        CCN-STIC-2110   Random Generators Evaluation Methodology v1.0 (MEGA)
+
+
+
+
+                 CCN-PTRNG-BLACKBOX/90B                                              Inputs
+
+                 Verify, using I_TEST_NP, that the [SP 800-90B] entropy
+                 estimation procedures were applied properly by the vendor,
+                 following the specific notes from Table 30.
+                 Additionally, validate the results by repeating all tests using the I_TEST_NP
+                 data provided in I_TEST_NP and the official [SP 800-90B] testing
+                 tool.                                                                I_ENT_NP
+
+                 Compare (using I_ENT_NP and I_TEST_NP) the min-entropy per
+                 bit estimation values produced by NIST estimators with the
+                            ℎ𝑒𝑒𝑒𝑒𝑒𝑒𝑒𝑒𝑒𝑒𝑒𝑒𝑒𝑒𝑒𝑒
+                 values of ℎ𝑟𝑟𝑟𝑟𝑟𝑟            and ℎ𝑖𝑖𝑖𝑖𝑖𝑖 as a sanity check.
+
+
+
+
+Centro Criptológico Nacional                                                                     96

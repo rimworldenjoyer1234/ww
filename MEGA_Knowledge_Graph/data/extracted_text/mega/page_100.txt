@@ -1,0 +1,56 @@
+        CCN-STIC-2110   Random Generators Evaluation Methodology v1.0 (MEGA)
+
+
+
+
+           285. The following list of evaluation tasks related to the CCN-DRNG requirements
+                have been defined:
+
+                      CCN-DRNG
+                                                      CCN-DRNG-IMPLEMENTATION
+                   EVALUATION TASK
+
+                 The tester shall. verify, using I_VQ_DRNG (or I_90A), that the TOE has been
+                 successfully evaluated against the [CCN-MEMeC] methodology at level CL2 or
+                 CL3.
+                 This task ensures that the TOE is correctly implemented, corresponds to its
+                 declared design, and complies with the applicable CCN cryptographic
+                 requirements.
+
+
+
+                      CCN-DRNG
+                                                           CCN-DRNG-ENTROPY
+                   EVALUATION TASK
+
+                 The tester shall review I_VQ_DRNG (or I_90A), to verify that the TOE obtains
+                 its seed material from a valid entropy source.
+                 The tester shall also verify that the seeding and, if implemented, the reseeding
+                 procedures are sufficient to ensure that the resulting internal state contains at
+                 least 240 bits of min-entropy.
+
+
+
+                      CCN-DRNG
+                                                        CCN-DRNG-ALGORITHMIC
+                   EVALUATION TASK
+
+                 The tester shall:
+                    -   If the TOE implements Hash_DRBG or HMAC_DRBG, review I_90A to
+                        verify that the implementation complies with the applicable
+                        requirements in [SP 800-90A]; if compliance is confirmed, the previous
+                        requirement is considered fulfilled.
+                    -   Otherwise, review the formal model of the TOE provided in
+                        I_VQ_DRNG and (using I_IMP_DRNG) that it is aligned to the TOE
+                        implementation. In addition, verify that it is properly employed to
+                        justify the algorithmic security properties required for CCN-DRNG.
+                 In all cases, the tester shall verify that appropriate evidence supports the
+                 claimed security strength.
+
+           286. For the correct completion of the evaluation tasks, each one has been divided
+                into a set of evaluation tests. The tester shall perform the associated mandatory
+
+
+
+
+Centro Criptológico Nacional                                                                         10

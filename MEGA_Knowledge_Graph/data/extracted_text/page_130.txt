@@ -1,0 +1,36 @@
+        CCN-STIC-2110       Random Generators Evaluation Methodology v1.0 (MEGA)
+
+
+
+
+                 CCN-EDRNG-ALGORITHMIC/DRG.3.10                                         Inputs
+
+                 Review I_VQ_DRNG to verify that:
+                        -   The TOE outputs internal random numbers that have
+                            statistical inconspicuousness.
+                        -   The TOE complies with the specific note listed in Table   I_VQ_DRNG
+                            55.
+                 If the tester suspects that the TOE design does not have the
+                 property of statistical inconspicuousness, targeted statistical
+                 tests should be applied to test for these possibilities.
+
+
+         6.4.1.3.12 Security Strength
+            •   The TOE shall [EDRNG.16] achieve the declared security strength, supported by
+                justification based on its algorithmic security properties.
+            •   The tester shall perform the following evaluation test:
+
+                 CCN-EDRNG-ALGORITHMIC/Security Strength                                Inputs
+
+                 Review I_VQ_DRNG (or I_90A) to verify that it declares a target
+                 security strength for the TOE and provides appropriate
+                                                                                    I_VQ_DRNG
+                 justification that it is effectively achieved, based on either the
+                                                                                       I_90A
+                 formal model of the DRNG or the correct selection of
+                 cryptographic parameters in line with [SP 800-90A].
+
+
+
+
+Centro Criptológico Nacional                                                                      13

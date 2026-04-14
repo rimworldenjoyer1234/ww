@@ -1,0 +1,26 @@
+                                                                                             NIST SP 800-90B                                           RECOMMENDATION FOR THE ENTROPY SOURCES
+                                                                                                                                                               USED FOR RANDOM BIT GENERATION
+
+                                                                                                                                                   1            1 𝑝𝑝1 𝑥𝑥
+                                                                                                                                               = � − 𝑥𝑥 + 1� � +         �,
+                                                                                                                                                  𝑝𝑝1           2    2
+                                                                                                                                                   1    1 𝑝𝑝1 𝑥𝑥(1 − 𝑥𝑥)
+                                                                                                                                               =      + +                ,
+                                                                                                                                                 2𝑝𝑝1 2           2
+                                                                                                                                                  1    1
+                                                                                                                                               ≥      + .
+                                                                                                                                                 2𝑝𝑝1 2
+                                                                                                                                                         1       1
+                                                                                             Therefore, it has been shown that 𝑊𝑊𝑘𝑘 (𝑃𝑃) ≥ 𝑊𝑊𝑘𝑘 (𝑃𝑃′ ) ≥ 2𝑝𝑝 + 2 for 1 ≤ k ≤ M. Note that this lower
+                                                                                                                                                             1
+                                                                                             bound is sharp, since 𝑊𝑊𝑘𝑘 (𝑃𝑃) achieves this value when P is a uniform distribution.
+
+
+
+
+This publication is available free of charge from: https://doi.org/10.6028/NIST.SP.800-90B
+
+
+
+
+                                                                                                                                               71

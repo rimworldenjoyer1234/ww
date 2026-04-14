@@ -1,0 +1,52 @@
+        CCN-STIC-2110      Random Generators Evaluation Methodology v1.0 (MEGA)
+
+
+
+
+                    Note 70 [Self-Tests]
+
+                    As part of the CCN-SELFTEST evaluation task defined in the [CCN-MEMeC]
+                    methodology, the TOE shall execute the implemented self-tests prior to the
+                    output of any internal random number.
+
+            •      The tester shall perform the following evaluation test:
+
+                    CCN-DRNG-IMPLEMENTATION/MEMeC                                    Inputs
+
+                    Verify in, I_VQ_DRNG (or I_90A) that the TOE has been
+                    successfully evaluated against the [CCN-MEMeC] methodology I_VQ_DRNG
+                    at level CL2 or CL3, considering the specific note listed in Table I_90A
+                    32.
+
+         5.4.1.2         ENTROPY ACQUISITION EVALUATION
+
+           291. This topic defines the evaluation tests required to fulfill the CCN-DRNG-
+                ENTROPY evaluation task.
+
+         5.4.1.2.1 Entropy Source Verification
+            •      The TOE shall [DRNG.02] obtain the seed material (for the seeding procedure
+                   and reseeding procedure) from:
+                     -   a PTRNG of class CCN-PTRNG,
+                     -   a PTRNG of class CCN-HPTRNG,
+                     -   an NPTRNG of class CCN-NPTRNG,
+                     -   a DRNG of class CCN-EDRNG.
+            •      The tester shall perform the following evaluation test:
+
+                    CCN-DRNG-ENTROPY/Source                                          Inputs
+
+                    Verify, using I_VQ_DRNG (or I_90A), that the seed material
+                    used by the TOE for seeding and reseeding is obtained from a
+                    random number generator belonging to one of the allowed
+                    random number generator classes listed above, acting as
+                                                                                  I_VQ_DRNG
+                    source of randomness.
+                                                                                     I_90A
+                    Note: Of course, by definition, verify that the random number
+                    generator, employed for the seeding and (optional) reseeding
+                    of the TOE, has been successfully evaluated according to the
+                    present methodology.
+
+
+
+
+Centro Criptológico Nacional                                                                     10

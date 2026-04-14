@@ -1,0 +1,12 @@
+{
+  "key": "mega",
+  "source_document": "MEGA",
+  "source_file": "mega.pdf",
+  "base_dir": "data/extracted_text/mega",
+  "page_count": 143,
+  "pages_path": "data/extracted_text/mega/pages.json",
+  "layout_text_with_breaks": "data/extracted_text/mega/layout_text_with_breaks.txt",
+  "layout_text": "data/extracted_text/mega/layout_text.txt",
+  "plain_text_with_breaks": "data/extracted_text/mega/plain_text_with_breaks.txt",
+  "plain_text": "data/extracted_text/mega/plain_text.txt"
+}

@@ -1,0 +1,54 @@
+                                                                                             NIST SP 800-90B                                                     RECOMMENDATION FOR THE ENTROPY SOURCES
+                                                                                                                                                                         USED FOR RANDOM BIT GENERATION
+
+                                                                                             For non-IID data, the following estimators shall be calculated on the outputs of the noise source
+                                                                                             and outputs of any conditioning component that is not listed in Section 3.1.5.1.1, and the minimum
+                                                                                             of all the estimates is taken as the entropy assessment of the entropy source for this
+                                                                                             Recommendation:
+
+                                                                                                   •    The Most Common Value Estimate (Section 6.3.1),
+                                                                                                   •    The Collision Estimate (Section 6.3.2),
+                                                                                                   •    The Markov Estimate (Section 6.3.3),
+                                                                                                   •    The Compression Estimate (Section 6.3.4),
+                                                                                                   •    The t-Tuple Estimate (Section 6.3.5),
+
+
+
+
+This publication is available free of charge from: https://doi.org/10.6028/NIST.SP.800-90B
+                                                                                                   •    The Longest Repeated Substring (LRS) Estimate (Section 6.3.6),
+                                                                                                   •    The Multi Most Common in Window Prediction Estimate (Section 6.3.7),
+                                                                                                   •    The Lag Prediction Estimate (Section 6.3.8),
+                                                                                                   •    The MultiMMC Prediction Estimate (Section 6.3.9), and
+                                                                                                   •    The LZ78Y Prediction Estimate (Section 6.3.10).
+                                                                                             The Collision, Markov and Compression estimates are only applied to binary inputs.
+
+
+                                                                                             6.3       Estimators
+
+                                                                                             6.3.1      The Most Common Value Estimate
+
+                                                                                             This method first finds the proportion 𝑝𝑝̂ of the most common value in the input dataset, and then
+                                                                                             constructs a confidence interval for this proportion. The upper bound of the confidence interval is
+                                                                                             used to estimate the min-entropy per sample of the source.
+
+                                                                                             Given the input S = (s1, …, sL), where si ϵ A = {x1, …, xk},
+
+                                                                                                   1. Find the proportion of the most common value 𝑝𝑝̂ in the dataset, i.e.,
+                                                                                                                                                             #{𝑥𝑥𝑖𝑖 in 𝑆𝑆}
+                                                                                                                                             𝑝𝑝� = max            𝐿𝐿
+                                                                                                                                                                             .
+                                                                                                                                                        𝑖𝑖
+
+                                                                                                   2. Calculate an upper bound on the probability of the most common value 𝑝𝑝𝑢𝑢 as
+
+                                                                                                                                                            𝑝𝑝̂ (1 − 𝑝𝑝̂ )
+                                                                                                                                 𝑝𝑝𝑢𝑢 = min �1, 𝑝𝑝̂ + 2.576�               �,
+                                                                                                                                                                𝐿𝐿 − 1
+
+                                                                                                        where 2.576 corresponds to the 𝑍𝑍(1−0.005) value.
+                                                                                                   3. The estimated min-entropy is –log2(𝑝𝑝𝑢𝑢 ).
+
+
+
+                                                                                                                                                   41

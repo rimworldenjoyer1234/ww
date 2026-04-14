@@ -1,0 +1,52 @@
+        CCN-STIC-2110       Random Generators Evaluation Methodology v1.0 (MEGA)
+
+
+
+
+                 CCN-NPTRNG-HEALTH/ContinuousTest                                    Inputs
+                        -   The TOE complies with the specific notes listed in
+                            Table 27.
+                 If deemed necessary, the tester may perform additional
+                 independent checks to confirm the claimed detection
+                 performance.
+
+
+         4.4.1.3.2 Start-Up Test
+            •   The TOE shall [NPTRNG.07] perform a Start-Up Test on all noise sources that
+                contribute with entropy to the entropy pool upon initialization of the TOE, and
+                shall comply with the following specific notes:
+
+                                                     Start-Up Test
+                                        CCN Class                     Notes
+                                                                     Note 61
+                                                                     Note 62
+                                                                     Note 63
+                                      CCN-NPTRNG
+                                                                     Note 64
+                                                                     Note 65
+                                                                     Note 66
+
+                                            Table 28. Start-Up Test – Notes
+
+                 Note 64 [Detection Objective]
+
+                 The Start-Up Test shall provide some assurance that the entropy source
+                 components are working as expected before they are used during normal
+                 operating conditions, and that no component has failed since the last time
+                 that the start-up tests were run. In particular, the TOE shall not output any
+                 internal random numbers before the Start-Up Test has been passed. The
+                 samples subjected to startup testing may be released.
+                 The entropy source's startup tests shall run the continuous health tests over
+                 at least 1024 consecutive samples.
+
+
+                 Note 65 [Start-Up Test Specifications]
+
+                 A reasonable approach is to apply the continuous tests with (possible)
+                 adjusted evaluation rules suitable for start-up conditions. In this case, those
+                 adjustments shall be justified in line with the nature of the tests.
+
+
+
+
+Centro Criptológico Nacional                                                                       92

@@ -1,0 +1,16 @@
+        CCN-STIC-2110   Random Generators Evaluation Methodology v1.0 (MEGA)
+
+
+
+
+                physical or electrical arguments and supported by a stochastic model that links
+                their presence to the entropy observed in the generated raw random signal.
+         With Memory
+           137. Property of a post-processing algorithm. It means that the post-processing is
+                stateful, i.e., has a state that retains information from previous invocations or
+                steps.
+
+
+
+
+Centro Criptológico Nacional                                                                        25

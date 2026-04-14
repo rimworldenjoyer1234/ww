@@ -1,0 +1,52 @@
+        CCN-STIC-2110   Random Generators Evaluation Methodology v1.0 (MEGA)
+
+
+
+
+                 Note 65 [Start-Up Test Specifications]
+                 If alternative test methods are used, they shall meet equivalent requirements
+                 for failure detection and statistical weakness coverage as the continuous
+                 tests.
+                 Additionally, Note 61, Note 62 and Note 63 shall be fulfilled.
+
+
+                 Note 66 [Known Answer Test]
+
+                 The Start-Up Test shall include a Known Answer Test (KAT) for each
+                 deterministic component of the NPTRNG.
+
+            •   The tester shall perform the following evaluation test:
+
+                 CCN-NPTRNG-HEALTH/StartUp                                          Inputs
+
+                 Verify, using I_HEALTH_NP, that the TOE does not output
+                 any internal random number until the Start-Up Test has
+                 passed with success.
+                 Verify that the evidence presented in I_HEALTH_NP
+                 demonstrates the compliance of the Start-Up Test with the        I_HEALTH_NP
+                 specific notes listed in Table 28.
+                 If deemed necessary, the tester may perform additional
+                 independent checks to confirm the claimed detection
+                 performance.
+
+
+         4.4.1.3.3 Health Testing Alarms
+            •   The TOE shall [NPTRNG.08] implement alarm logic associated with the failure
+                conditions detected by the Health Tests, and shall comply with the specific note
+                in the table below:
+
+                                            Health Testing Alarms
+                                    CCN Class                     Notes
+                                  CCN-NPTRNG                     Note 67
+
+                                   Table 29. Health Testing Alarms – Notes
+
+                 Note 67 [Health Testing Alarms]
+
+                 When the health tests fail, the entropy source shall notify the consuming
+                 application of the error condition.
+
+
+
+
+Centro Criptológico Nacional                                                                       93

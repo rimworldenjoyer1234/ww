@@ -1,0 +1,51 @@
+        CCN-STIC-2110      Random Generators Evaluation Methodology v1.0 (MEGA)
+
+
+
+
+                 Note 44 [Evaluation Rules]
+                 The internal random bits for each dataset shall be acquired during normal
+                 operation and should be consecutive.
+                 The following rules apply:
+                        a) The 𝑇𝑇𝑖𝑖𝑖𝑖𝑖𝑖 black box test suite is passed if all individual statistical tests
+                           have been passed.
+                        b) If at least one individual statistical test has failed, the 𝑇𝑇𝑖𝑖𝑖𝑖𝑖𝑖 test suite is
+                           failed.
+                        c) If the 𝑇𝑇𝑖𝑖𝑖𝑖𝑖𝑖 black box test suite has failed, it shall be applied a second
+                           time. If the second trial is successful, the 𝑇𝑇𝑖𝑖𝑖𝑖𝑖𝑖 black box test suite is
+                           viewed as passed. Another repetition of the 𝑇𝑇𝑖𝑖𝑖𝑖𝑖𝑖 black box test suite is
+                           not allowed.
+                        d) Rules (a) to (c) apply separately for all admissible range of
+                           environmental conditions, for which 𝑇𝑇𝑖𝑖𝑖𝑖𝑖𝑖 is applied.
+                 All the results, datasets and tools shall be presented in I_TEST.
+
+            •   The tester shall perform the following evaluation test:
+
+                 CCN-PTRNG-BLACKBOX/AIS31                                                          Inputs
+
+                 Verify, using I_TEST, that the 𝑇𝑇𝑖𝑖𝑖𝑖𝑖𝑖 black box test suite was applied
+                 properly by the vendor, following the specific notes from Table 15
+                 and that the internal random numbers successfully pass the test
+                 suite.                                                                            I_TEST
+
+                 Additionally, validate the results by repeating all tests using the
+                 data provided in I_TEST.
+
+
+         2.4.1.6.2 SP 800-90B Test Suite
+            •   The TOE shall [PTRNG.17] generate raw random numbers and internal random
+                numbers that pass the entropy estimation and statistical testing procedures
+                described in [SP 800-90B] and follow the specific notes below:
+
+                                                  SP 800-90B Test Suite
+                                         CCN Class                        Notes
+                                                                         Note 42
+                                       CCN-PTRNG                         Note 45
+                                                                         Note 46
+
+                                        Table 16. SP 800-90B Test Suite– Notes
+
+
+
+
+Centro Criptológico Nacional                                                                                    63

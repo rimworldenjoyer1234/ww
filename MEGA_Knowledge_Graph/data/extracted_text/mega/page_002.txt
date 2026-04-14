@@ -1,0 +1,42 @@
+        CCN-STIC-2110      Random Generators Evaluation Methodology v1.0 (MEGA)
+
+
+
+
+                                                                                                          cpage.mpr.gob.es
+         Catálogo de Publicaciones de la Administración General del Estado
+         cpage.mpr.gob.es
+
+
+
+
+         Edita:
+                                                                                       CENTRO CRIPTOLOGICO
+                                                                                       NACIONAL
+                                                                                       cn=CENTRO CRIPTOLOGICO
+                                                                                       NACIONAL, 2.5.4.97=VATES-
+                                                                                       S2800155J, ou=CENTRO
+         Pº de la Castellana 109, 28046 Madrid                                         CRIPTOLOGICO NACIONAL,
+          Centro Criptológico Nacional, 2025                                          o=CENTRO CRIPTOLOGICO
+         NIPO pendiente de asignación.                                                 NACIONAL, c=ES
+                                                                                       2025.11.21 12:59:59 +01'00'
+
+
+
+         LIMITACIÓN DE RESPONSABILIDAD
+         El presente documento se proporciona de acuerdo con los términos en él recogidos, rechazando
+         expresamente cualquier tipo de garantía implícita que se pueda encontrar relacionada. En ningún caso, el
+         Centro Criptológico Nacional puede ser considerado responsable del daño directo, indirecto, fortuito o
+         extraordinario derivado de la utilización de la información y software que se indican incluso cuando se
+         advierta de tal posibilidad.
+
+         AVISO LEGAL
+         Quedan rigurosamente prohibidas, sin la autorización escrita del Centro Criptológico Nacional, bajo las
+         sanciones establecidas en las leyes, la reproducción parcial o total de este documento por cualquier medio
+         o procedimiento, comprendidos la reprografía y el tratamiento informático, y la distribución de
+         ejemplares del mismo mediante alquiler o préstamo públicos.
+
+
+
+
+Centro Criptológico Nacional                                                                                                 2

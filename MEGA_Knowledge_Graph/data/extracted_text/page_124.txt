@@ -1,0 +1,50 @@
+        CCN-STIC-2110       Random Generators Evaluation Methodology v1.0 (MEGA)
+
+
+
+
+                 CCN-EDRNG-ALGORITHMIC/90A                                             Inputs
+                 Note: The successful verification of this test and of CCN-DRNG-
+                 IMPLEMENTATION/MEMeC implies the successful verification of
+                 the CCN-DRNG-ALGORITHMIC/FormalModel test and the nine
+                 CCN-DRNG-ALGORITHMIC/DRG.3.X tests.
+
+
+         6.4.1.3.2 DRNG Formal Model
+            326. The TOE shall [EDRNG.06] be defined by a Formal Model for its algorithmic
+                 structure, and a Formal Model for the seeding and reseeding procedures which
+                 comply with the specific notes listed in the table below:
+
+                                                 DRNG Formal Model
+                                            CCN Class              Notes
+                                                                  Note 74
+                                                                  Note 75
+                                           CCN-EDRNG
+                                                                  Note 76
+                                                                  Note 77
+
+                                        Table 47. DRNG Formal Model – Notes
+            •   The tester shall perform the following evaluation test:
+
+                 CCN-EDRNG-ALGORITHMIC/FormalModel                                   Inputs
+
+                 Review I_VQ_DRNG to verify that:
+                        -   It provides a formal model of the TOE that complies
+                            with the specific notes listed in Table 47.
+                        -   The formal model has been employed as the I_VQ_DRNG
+                            theoretical ground for the justification of the security I_IMP_DRNG
+                            requirements addressed across the rest of evaluation
+                            tests    within   the     CCN-EDRNG-ALGORITHMIC
+                            evaluation task.
+                 Additionally, perform an implementation code review (using
+                 I_IMP_DRNG) to verify that the TOE complies with Note 77.
+
+
+         6.4.1.3.3 Request Length
+            •   The TOE shall [EDRNG.07] accept requests that comprise a maximum length of
+                219 bits, and comply with the specific notes listed in the table below:
+
+
+
+
+Centro Criptológico Nacional                                                                      12

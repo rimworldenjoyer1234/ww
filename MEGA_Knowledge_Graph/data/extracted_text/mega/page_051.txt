@@ -1,0 +1,51 @@
+        CCN-STIC-2110     Random Generators Evaluation Methodology v1.0 (MEGA)
+
+
+
+
+                 Note 25 [Real Parameters]
+
+                 Based on the employed parameter estimation procedures, the set 𝐴𝐴𝑟𝑟𝑟𝑟𝑟𝑟𝑟𝑟 shall
+                 be established as the subset of 𝐴𝐴𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔 containing the physical parameter
+                 values that are expected to occur when the TOE is in operation across the
+                 entire admissible range of environmental conditions.
+                 It shall be verified that 𝐴𝐴𝑟𝑟𝑟𝑟𝑟𝑟𝑟𝑟 ⊆ 𝐴𝐴𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔 . In particular, the boundary between
+                 𝐴𝐴𝑟𝑟𝑟𝑟𝑟𝑟𝑟𝑟 and 𝐴𝐴𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔 shall be identified and it shall be demonstrated that no values
+                 within 𝐴𝐴𝑟𝑟𝑟𝑟𝑟𝑟𝑟𝑟 fall outside 𝐴𝐴𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔 .
+                 Note: Design parameters, which are fixed, shall also be considered.
+
+            •   The tester shall perform the following evaluation test:
+
+                 CCN-PTRNG-MODELVAL/ParameterEstimation                                         Inputs
+
+                 Verify, using I_VAL that the physical parameters in I_SM have
+                 been experimentally estimated.
+                 To do so, the tester shall:
+                        1. Verify, using I_VAL, that I_SM complies with the specific
+                           notes provided in Table 8.
+                        2. Assess, using I_VAL, the reproducibility of the estimation
+                           process performed by the vendor. To this end, the tester              I_SM
+                           shall:
+                                                                                                 I_VAL
+                           a. Review the experimental and statistical procedures,
+                              tools, and data sets provided in I_VAL.
+                           b. Repeat at least one set of estimation procedures, using
+                              a representative sample of the procedures in I_VAL.
+                 If deemed necessary, perform additional validation checks using
+                 independent tools or methods employing the datasets provided in
+                 I_VAL.
+
+
+         2.4.1.3.3 Modeled Entropy Claim
+            •   The TOE shall [PTRNG.09]:
+                   -     Be accompanied by instantiated values of the min-entropy per raw
+                                                      𝑚𝑚𝑚𝑚𝑚𝑚𝑚𝑚𝑚𝑚
+                         random number bit estimate ℎ𝑟𝑟𝑟𝑟𝑟𝑟      across the entire admissible range of
+                         environmental conditions, computed using the defined method from the
+                         digital Stochastic Model.
+                   -     Comply with the specific notes listed in the table below:
+
+
+
+
+Centro Criptológico Nacional                                                                                 51

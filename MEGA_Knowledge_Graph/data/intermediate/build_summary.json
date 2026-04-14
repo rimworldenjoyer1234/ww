@@ -1,0 +1,282 @@
+{
+  "node_count": 1628,
+  "edge_count": 6653,
+  "requirement_count": 61,
+  "task_count": 19,
+  "test_count": 59,
+  "note_count": 88,
+  "sp80090b_new_node_count": 308,
+  "sp80090b_new_edge_count": 1110,
+  "sp80090a_new_node_count": 270,
+  "sp80090a_new_edge_count": 893,
+  "sp80090a_to_sp80090b_mapping_count": 5,
+  "mega_to_sp80090a_mapping_count": 16,
+  "sp80090a_uncertain_mapping_count": 20,
+  "intentionally_distinct_nodes": [
+    "SP 800-90A::Health Testing vs SP 800-90B::Health Tests",
+    "SP 800-90A::Randomness Source vs SP 800-90B::Entropy Source",
+    "SP 800-90A::Entropy Input vs SP 800-90B::Entropy Source Output",
+    "MEGA::Forward Secrecy vs SP 800-90A::Prediction Resistance",
+    "MEGA::Backward Secrecy vs SP 800-90A::Backtracking Resistance",
+    "MEGA::Additional Input vs SP 800-90A::Additional Input"
+  ],
+  "cross_document_mapping_count": 33,
+  "uncertain_mappings": [
+    {
+      "source": "SP 800-90B",
+      "relation": "references",
+      "target": "SP 800-90B Source Document",
+      "source_document": "MEGA",
+      "target_document": "SP 800-90B",
+      "notes": "MEGA cites SP 800-90B; this node links the MEGA standard reference to the ingested SP 800-90B source document."
+    },
+    {
+      "source": "SP 800-90A",
+      "relation": "references",
+      "target": "SP 800-90A",
+      "source_document": "MEGA",
+      "target_document": "SP 800-90A Rev. 1",
+      "notes": "MEGA cites SP 800-90A; this node links the MEGA standard reference to the ingested SP 800-90A source document."
+    },
+    {
+      "source": "I_90A",
+      "relation": "references",
+      "target": "SP 800-90A",
+      "source_document": "MEGA",
+      "target_document": "SP 800-90A Rev. 1",
+      "notes": "The MEGA I_90A input is explicitly the vendor questionnaire for SP 800-90A constructions."
+    },
+    {
+      "source": "CCN-DRNG",
+      "relation": "related_to",
+      "target": "DRBG",
+      "source_document": "MEGA",
+      "target_document": "SP 800-90A Rev. 1",
+      "notes": "MEGA CCN-DRNG evaluates DRBG constructions and explicitly references SP 800-90A mechanisms."
+    },
+    {
+      "source": "CCN-EDRNG",
+      "relation": "related_to",
+      "target": "DRBG",
+      "source_document": "MEGA",
+      "target_document": "SP 800-90A Rev. 1",
+      "notes": "MEGA CCN-EDRNG extends the DRNG context while still referencing SP 800-90A constructions."
+    },
+    {
+      "source": "Seed Material",
+      "relation": "related_to",
+      "target": "Seed",
+      "source_document": "MEGA",
+      "target_document": "SP 800-90A Rev. 1",
+      "notes": "MEGA seed material and SP 800-90A seed construction cover the same seeding context without asserting full equivalence."
+    },
+    {
+      "source": "Seed Material",
+      "relation": "related_to",
+      "target": "Seed Material",
+      "source_document": "MEGA",
+      "target_document": "SP 800-90A Rev. 1",
+      "notes": "Both documents discuss seed material explicitly as the basis for instantiation and reseeding."
+    },
+    {
+      "source": "Additional Input",
+      "relation": "maps_to",
+      "target": "Additional Input",
+      "source_document": "MEGA",
+      "target_document": "SP 800-90A Rev. 1",
+      "notes": "MEGA additional input is explicitly aligned with the SP 800-90A additional input notion in the DRNG context."
+    },
+    {
+      "source": "Forward Secrecy",
+      "relation": "related_to",
+      "target": "Prediction Resistance",
+      "source_document": "MEGA",
+      "target_document": "SP 800-90A Rev. 1",
+      "notes": "MEGA forward secrecy and SP 800-90A prediction resistance both concern limiting knowledge of future outputs, but the definitions are not stated as identical."
+    },
+    {
+      "source": "Backward Secrecy",
+      "relation": "related_to",
+      "target": "Backtracking Resistance",
+      "source_document": "MEGA",
+      "target_document": "SP 800-90A Rev. 1",
+      "notes": "MEGA backward secrecy and SP 800-90A backtracking resistance both concern limiting knowledge of prior outputs, but the definitions are not stated as identical."
+    },
+    {
+      "source": "Post-Processing Component",
+      "relation": "related_to",
+      "target": "DRBG Mechanism",
+      "source_document": "MEGA",
+      "target_document": "SP 800-90A Rev. 1",
+      "notes": "MEGA post-processing may be implemented by a DRBG mechanism, especially in HPTRNG and NPTRNG designs, without implying universal equivalence."
+    },
+    {
+      "source": "State Transition Function",
+      "relation": "related_to",
+      "target": "Generate Function",
+      "source_document": "MEGA",
+      "target_document": "SP 800-90A Rev. 1",
+      "notes": "MEGA state transition function is exercised inside SP 800-90A generate and reseed processing, but the documents use different abstractions."
+    },
+    {
+      "source": "Output Function",
+      "relation": "related_to",
+      "target": "Generate Function",
+      "source_document": "MEGA",
+      "target_document": "SP 800-90A Rev. 1",
+      "notes": "MEGA output function corresponds to the output-producing portion of the SP 800-90A generate function without being defined as the same entity."
+    },
+    {
+      "source": "CCN-DRNG-ALGORITHMIC",
+      "relation": "maps_to",
+      "target": "SP 800-90A",
+      "source_document": "MEGA",
+      "target_document": "SP 800-90A Rev. 1",
+      "notes": "MEGA DRNG algorithmic evaluation explicitly includes an SP 800-90A compliance review for approved constructions."
+    },
+    {
+      "source": "CCN-EDRNG-ALGORITHMIC",
+      "relation": "maps_to",
+      "target": "SP 800-90A",
+      "source_document": "MEGA",
+      "target_document": "SP 800-90A Rev. 1",
+      "notes": "MEGA EDRNG algorithmic evaluation explicitly includes an SP 800-90A compliance review for approved constructions."
+    },
+    {
+      "source": "Randomness Source",
+      "relation": "maps_to",
+      "target": "Entropy source",
+      "source_document": "SP 800-90A Rev. 1",
+      "target_document": "SP 800-90B",
+      "notes": "SP 800-90A randomness source is supplied by an entropy source or RBG and, in the approved entropy-source case, maps to the SP 800-90B entropy-source side of the architecture."
+    },
+    {
+      "source": "Entropy Input",
+      "relation": "depends_on",
+      "target": "Entropy Source Output",
+      "source_document": "SP 800-90A Rev. 1",
+      "target_document": "SP 800-90B",
+      "notes": "SP 800-90A entropy input is taken from the output of the randomness source; when that source is an SP 800-90B entropy source, this corresponds to the entropy-source output."
+    },
+    {
+      "source": "Fresh Entropy",
+      "relation": "related_to",
+      "target": "Entropy Source Output",
+      "source_document": "SP 800-90A Rev. 1",
+      "target_document": "SP 800-90B",
+      "notes": "SP 800-90A fresh entropy is provided by an entropy source or live entropy source, which is related to SP 800-90B entropy-source output."
+    },
+    {
+      "source": "Hash_df",
+      "relation": "related_to",
+      "target": "Vetted Conditioning Component",
+      "source_document": "SP 800-90A Rev. 1",
+      "target_document": "SP 800-90B",
+      "notes": "Hash_df is one of the conditioning constructions aligned with the vetted-conditioning discussion in SP 800-90B."
+    },
+    {
+      "source": "Block_Cipher_df",
+      "relation": "related_to",
+      "target": "Vetted Conditioning Component",
+      "source_document": "SP 800-90A Rev. 1",
+      "target_document": "SP 800-90B",
+      "notes": "Block_Cipher_df is one of the conditioning constructions aligned with the vetted-conditioning discussion in SP 800-90B."
+    },
+    {
+      "source": "Health Testing",
+      "relation": "is_distinct_from",
+      "target": "Health Tests",
+      "source_document": "SP 800-90A Rev. 1",
+      "target_document": "SP 800-90B",
+      "notes": "SP 800-90A health testing concerns DRBG assurance and self-tests, whereas SP 800-90B health tests concern entropy-source and noise-source behavior."
+    },
+    {
+      "source": "Health Tests",
+      "relation": "maps_to",
+      "target": "Health Tests",
+      "source_document": "MEGA",
+      "target_document": "SP 800-90B",
+      "notes": "Both documents define a health-testing component in the entropy/RNG architecture."
+    },
+    {
+      "source": "Start-Up Test",
+      "relation": "maps_to",
+      "target": "Start-up testing",
+      "source_document": "MEGA",
+      "target_document": "SP 800-90B",
+      "notes": "MEGA Start-Up Test is aligned with SP 800-90B start-up testing, but the procedures are not identical."
+    },
+    {
+      "source": "Online Test",
+      "relation": "partially_equivalent_to",
+      "target": "Continuous test",
+      "source_document": "MEGA",
+      "target_document": "SP 800-90B",
+      "notes": "MEGA Online Test and SP 800-90B continuous tests both monitor runtime degradation, but they are not defined as identical procedures."
+    },
+    {
+      "source": "Total Failure Test",
+      "relation": "related_to",
+      "target": "Repetition Count Test",
+      "source_document": "MEGA",
+      "target_document": "SP 800-90B",
+      "notes": "SP 800-90B Repetition Count Test addresses catastrophic failures, which is related to MEGA's Total Failure Test without establishing exact equivalence."
+    },
+    {
+      "source": "Raw Random Numbers",
+      "relation": "partially_equivalent_to",
+      "target": "Raw data",
+      "source_document": "MEGA",
+      "target_document": "SP 800-90B",
+      "notes": "MEGA raw random numbers correspond to the digitized noise-source output that SP 800-90B calls raw data, but the documents keep different contextual stage terminology."
+    },
+    {
+      "source": "Post-Processing Component",
+      "relation": "partially_equivalent_to",
+      "target": "Conditioning Component",
+      "source_document": "MEGA",
+      "target_document": "SP 800-90B",
+      "notes": "Both documents describe a deterministic component that processes noise-source output, but MEGA post-processing and SP 800-90B conditioning are not stated as universally identical."
+    },
+    {
+      "source": "CCN-PTRNG-BLACKBOX/90B",
+      "relation": "maps_to",
+      "target": "6.2 Non-IID Track: Entropy Estimation for Non-IID Data",
+      "source_document": "MEGA",
+      "target_document": "SP 800-90B",
+      "notes": "MEGA PTRNG 90B black-box testing explicitly invokes SP 800-90B entropy estimators from Section 6.2."
+    },
+    {
+      "source": "CCN-PTRNG-BLACKBOX/90B",
+      "relation": "maps_to",
+      "target": "3.1.4 Restart Tests",
+      "source_document": "MEGA",
+      "target_document": "SP 800-90B",
+      "notes": "MEGA PTRNG 90B black-box testing explicitly invokes SP 800-90B restart tests from Section 3.1.4."
+    },
+    {
+      "source": "CCN-PTRNG-BLACKBOX",
+      "relation": "inspired_by",
+      "target": "3.1 Validation Process",
+      "source_document": "MEGA",
+      "target_document": "SP 800-90B",
+      "notes": "MEGA black-box validation borrows SP 800-90B validation procedures for entropy estimation and restart testing."
+    },
+    {
+      "source": "CCN-NPTRNG-BLACKBOX",
+      "relation": "inspired_by",
+      "target": "3.1 Validation Process",
+      "source_document": "MEGA",
+      "target_document": "SP 800-90B",
+      "notes": "MEGA black-box validation borrows SP 800-90B validation procedures for entropy estimation and restart testing."
+    }
+  ],
+  "open_questions": [
+    "Input identifier 'I_ENT' appears inside the NPTRNG internal-entropy test but no explicit input heading was found; it may be a layout-truncated reference to I_ENT_NP.",
+    "EDRNG DRNG-functions evaluation uses the explicit test identifier 'CCN-DRNG-ALGORITHMIC/DRG.3.9' in section 6.4.1.3.9, while Annex A Table 60 lists 'CCN-EDRNG-ALGORITHMIC/DRG.3.9'.",
+    "Whether MEGA forward secrecy should be treated as stronger than or only adjacent to SP 800-90A prediction resistance remains intentionally unresolved.",
+    "Whether MEGA backward secrecy should be treated as stronger than or only adjacent to SP 800-90A backtracking resistance remains intentionally unresolved.",
+    "The MEGA output-function abstraction does not map one-to-one onto a single named SP 800-90A function and is left conservative in the crosswalk.",
+    "The MEGA post-processing component can be instantiated by a DRBG mechanism, but the documents do not justify a global equivalence claim."
+  ]
+}

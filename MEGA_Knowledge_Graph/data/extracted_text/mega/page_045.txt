@@ -1,0 +1,57 @@
+        CCN-STIC-2110       Random Generators Evaluation Methodology v1.0 (MEGA)
+
+
+
+
+                number shall be defined, and which shall comply with the specific notes listed in
+                the table below:
+
+                                          Raw Entropy Estimation Method
+                                        CCN Class                       Notes
+                                                                      Note 16
+                                       CCN-PTRNG
+                                                                      Note 17
+
+                                  Table 5. Raw Entropy Estimation Method – Notes
+
+                 Note 16 [Entropy Bound Formulation]
+                                                   𝑚𝑚𝑚𝑚𝑚𝑚𝑚𝑚𝑚𝑚
+                 The min-entropy lower bound ℎ𝑟𝑟𝑟𝑟𝑟𝑟          , shall be derived using either an explicit
+                 mathematical formulation or a clearly defined algorithmic procedure, and
+                 shall be consistent with the structure and assumptions of the Digital Stochastic
+                 Model.
+                 For example, if the model assumes statistical dependencies (e.g., Markovian
+                 or higher-order structures on the raw random numbers), it is expected to
+                 employ conditional formulations rather than expressions that assume
+                 independence.
+                 This lower bound formulation shall explicitly depend on the parameters of the
+                 model, including both the physical parameters {𝑝𝑝𝑖𝑖 }𝑛𝑛𝑖𝑖=1 and the design
+                 parameters {𝑞𝑞𝑖𝑖 }𝑚𝑚
+                                   𝑖𝑖=1 .
+
+
+
+                 Note 17 [Entropy Bound Computation]
+                                                                    𝑚𝑚𝑚𝑚𝑚𝑚𝑚𝑚𝑚𝑚
+                 The computation method for the lower bound ℎ𝑟𝑟𝑟𝑟𝑟𝑟            shall be carried out
+                 either through analytical derivation or via stochastic simulation. In the latter
+                 case, the simulation method shall be clearly described and technically
+                 justified.
+
+            •   The tester shall perform the following evaluation test:
+
+                 CCN-PTRNG-MODEL/ModelEntropy                                                   Inputs
+
+                 Verify, using I_SM, that:
+                        -   From the Digital Stochastic Model, a method to derive a
+                                                         𝑚𝑚𝑚𝑚𝑚𝑚𝑚𝑚𝑚𝑚
+                            conservative lower bound, ℎ𝑟𝑟𝑟𝑟𝑟𝑟       , for the min-entropy
+                                                                                                I_SM
+                            per raw random number has been defined.
+                        -   The described method complies with the specific notes
+                            listed in Table 5.
+
+
+
+
+Centro Criptológico Nacional                                                                                45

@@ -1,0 +1,51 @@
+        CCN-STIC-2110   Random Generators Evaluation Methodology v1.0 (MEGA)
+
+
+
+
+                 Note 13 [Auxiliary Processes]
+                 In that case, the digitization process could thus be represented as a
+                 composition of functions such that:
+                                               𝑓𝑓dig = 𝑓𝑓𝑛𝑛 ∘ 𝑓𝑓𝑛𝑛−1 ∘ ⋯ ∘ 𝑓𝑓1
+                 leading to a sequence of stochastic processes:
+                                       {X𝑡𝑡 } →f1 {W𝑡𝑡 } →f2 {Z𝑡𝑡 } →⋯ → {R 𝑗𝑗 }
+                 If employed within the model, any auxiliary stochastic process shall be clearly
+                 identified, and its relevant properties shall be clearly stated.
+
+
+                 Note 14 [Avoiding Post-Processing]
+
+                 The digitization process shall not introduce deterministic components beyond
+                 the required quantization itself; it shall not include adaptive logic, memory
+                 elements, or any form of post-processing (e.g., hash functions, XORs, LFSRs).
+
+
+                 Note 15 [PTG.2.1]
+
+                 The TOE shall generate raw random numbers that can be viewed as
+                 realizations of a (time-local) stationary stochastic process 𝑅𝑅1 , 𝑅𝑅2 , …
+                 If the raw random numbers are not binary-valued but ℓ-bit vectors, it may be
+                 the case that the random variables that describe the random behavior of the
+                 ℓ-bit vectors are time-locally stationarily distributed, but not the individual
+                 bits.
+                 Thus, the Digital Stochastic Model shall ensure this requirement.
+                 Note: Time-local stationarity ([FCRNG] specific term) means that the raw (or
+                 auxiliary) random variables can be treated as stationary over short time
+                 intervals that are large compared to the sample sizes used in evaluation and
+                 Online Test, allowing approximate stationarity despite possible long-term
+                 non-stationarity.
+
+               The tester shall perform the following evaluation test:
+
+                 CCN-PTRNG-MODEL/DigitalModel                                           Inputs
+
+                 Examine the Digital Stochastic Model I_SM and assess whether it
+                 provides a mathematically and logically consistent description of
+                 the raw random number generation process, in accordance with           I_SM
+                 the formal definition and specific notes above.
+                 To do so, the tester shall:
+
+
+
+
+Centro Criptológico Nacional                                                                       43

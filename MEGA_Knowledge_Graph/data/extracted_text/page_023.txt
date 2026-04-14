@@ -1,0 +1,53 @@
+        CCN-STIC-2110   Random Generators Evaluation Methodology v1.0 (MEGA)
+
+
+
+
+           129. This document divides the stochastic model into two parts in order to facilitate
+                its understanding and evaluation: the analog stochastic model, which
+                corresponds to the analog noise source, and the digital stochastic model, which
+                corresponds to the entire physical noise source, including the digitization
+                component. The latter coincides with the overall stochastic model.
+               a) Analog Stochastic Model: The analog stochastic model provides a
+                  mathematical characterization—based on random variables—of the analog
+                  noise source, capturing the relevant properties of the raw random signal
+                  generation process. This model shall begin at the physical phenomenon that
+                  gives rise to randomness and extends up to, but not including, the digitization
+                  stage. In other words, it describes how the raw random signal emerges from
+                  the underlying physical mechanism, without relying on any derived or post-
+                  processed signals.
+                   The analog stochastic model provides a mathematical characterization—
+                   based on random variables—of the analog noise source, capturing the
+                   relevant properties of the raw random signal generation process. This model
+                   shall begin at the physical phenomenon that gives rise to randomness and
+                   extends up to, but not including, the digitization stage. In other words, it
+                   describes how the raw random signal emerges from the underlying physical
+                   mechanism, without relying on any derived or post-processed signals.
+                   It is acceptable to model only the components that contribute to entropy (i.e.,
+                   the truly random noise components), provided it is demonstrated that any
+                   omitted effects—such as global deterministic or correlated noise—do not
+                   significantly diminish the overall entropy.
+                   Note 9 [Analog Stochastic Model Definition] provides a formal mathematical
+                   description of the analog stochastic model.
+               b) Digital Stochastic Model: The digital stochastic model provides a
+                  mathematical description—based on random variables—of the noise source
+                  that spans from the underlying physical phenomenon up to the point just
+                  before post-processing, capturing the effects of digitization. It does not
+                  include any derived or processed output beyond the raw random numbers. In
+                  essence, it characterizes the generation process of raw random numbers,
+                  grounded in a clear understanding of the physical noise source and its
+                  digitization. Ideally, the digital stochastic model consists of a family of
+                  probability distributions that contains the true distribution of the digital noise
+                  source output (raw random numbers).
+                   The digital stochastic model provides a mathematical description—based on
+                   random variables—of the noise source that spans from the underlying
+                   physical phenomenon up to the point just before post-processing, capturing
+                   the effects of digitization. It does not include any derived or processed output
+                   beyond the raw random numbers. In essence, it characterizes the generation
+                   process of raw random numbers, grounded in a clear understanding of the
+                   physical noise source and its digitization. Ideally, the digital stochastic model
+
+
+
+
+Centro Criptológico Nacional                                                                           23

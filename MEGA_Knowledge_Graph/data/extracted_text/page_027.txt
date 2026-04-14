@@ -1,0 +1,51 @@
+        CCN-STIC-2110   Random Generators Evaluation Methodology v1.0 (MEGA)
+
+
+
+
+                boundary. Moreover, the analog noise source block and the digitizer together
+                form a larger block identified as the noise source.
+
+         Noise Source
+           144. The Noise Source exploits an inherently unpredictable physical phenomenon to
+                extract their stochastic behavior, generating a digitalized signal that exhibits
+                randomness.
+           145. Examples of physical phenomena include thermal noise, shot noise, jitter,
+                metastability, and radioactive decay. These may originate from dedicated
+                hardware designs (e.g., using diodes, logic gates, or ring oscillators) or from
+                physical experiments (e.g., measuring radioactive decay times). The dedicated
+                hardware designs can use general-purpose components if the designer is able to
+                understand, describe, and quantify the characteristics of the design that are
+                relevant for the generation of random numbers.
+           146. The physical noise source consists of the combination of two well-defined blocks:
+                the Analog Noise Source block and the digitizer.
+               a) Analog Noise Source: This component produces raw random signals—analog
+                  waveforms that arise from a physical source of randomness (e.g., thermal
+                  noise, shot noise). These signals are continuous and not directly used for
+                  mathematical modeling. Instead, the analog stochastic model defines a set of
+                  physical random variables 𝑋𝑋𝑡𝑡 , to abstract and represent key properties of
+                  these signals. The variables 𝑋𝑋𝑡𝑡 do not correspond to the full signal but capture
+                  specific, physically grounded aspects of it that are essential to model its
+                  stochastic behavior (e.g., timing jitter, amplitude fluctuations). They serve as
+                  the probabilistic foundation for subsequent analysis and entropy estimation.
+               b) Digitizer: This is the digitization mechanism component. The digitizer
+                  digitalizes the raw random signal to obtain raw random numbers, whose
+                  corresponding random variables are denoted by 𝑅𝑅𝑖𝑖 . It is important that the
+                  chosen digitalization process does not alter the statistical properties of the
+                  raw random signal, unlike a post-processing, which intentionally modifies
+                  these properties.
+           147. The behavior of the physical random variables shall be modeled by the Analog
+                Stochastic Model described in Note 9 [Analog Stochastic Model Definition].
+           148. The behavior of the raw random numbers must be modeled by the Digital
+                Stochastic Model described in Note 12 [Digital Stochastic Model Definition]. The
+                Digital Stochastic Model must cover the entire process from the origin of the
+                randomness in the physical phenomena to the generation of the raw random
+                numbers, with the aim of gaining complete understanding of the statistical
+                properties of the raw random numbers.
+           149. Thus, the Digital Stochastic Model is defined as the composition of the Analog
+                Stochastic Model with the digitalization function described in Note 11
+
+
+
+
+Centro Criptológico Nacional                                                                           27

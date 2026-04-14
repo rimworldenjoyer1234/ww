@@ -1,0 +1,23 @@
+NIST SP 800-90A Rev. 1                                          Recommendation for Random Number
+                                                                 Generation Using Deterministic RBGs
+
+
+   16. Appendix B now contains the pseudocode examples previously provided in Appendix D,
+       less examples for the Dual_EC_DRBG. In Appendix B.4, the discussion of the example
+       has been changed slightly.
+   17. The previous Appendix C was removed; this appendix contained security considerations
+       relating to the Dual_EC_DRBG.
+   18. The new Appendix C is the same as the previous Appendix E, minus the
+       Dual_EC_DRBG discussion.
+       Additional text has been inserted into the discussion of the CTR_DRBG in Appendix
+       C.3 (the constraints subsection) that discusses the constraints provided in Table 3 of
+       Section 10.2.1.
+   19. The referenced documents now in Appendix D have been updated, and a reference to
+       [Campagna] has been added.
+   20. The previous Appendix F was removed; this appendix contained a list of shall statements
+       that could not be validated by NIST’s validation program.
+
+
+
+
+                                              101

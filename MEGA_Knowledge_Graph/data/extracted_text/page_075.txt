@@ -1,0 +1,27 @@
+        CCN-STIC-2110       Random Generators Evaluation Methodology v1.0 (MEGA)
+
+
+
+
+                 CCN-HPTRNG-POSTPROCESSING/EntropyInjection                            Inputs
+                 entropy refresh, and that the DRNG does not expand its input         I_HPTRNG
+                 sequence. In order to do so:
+                        -   Perform an evaluation in accordance with the present
+                            methodology to confirm that the DRNG post-
+                            processing component implemented by the TOE
+                            belongs to the CCN-DRNG functionality class.
+                        -   Verify, in the context of CCN-DRNG evaluation, that the
+                            TOE inputs its intermediate random numbers into the
+                            DRNG post-processing component by its seeding
+                            procedure at DRNG instantiation, and by reseeding
+                            procedure and/or as additional input for entropy
+                            refresh. Also, verify that the TOE complies with the
+                            specific notes listed in Table 20.
+                        -   Verify, using I_HPTRNG, that the composite design and
+                            implementation evidence are consistent with the
+                            above-mentioned requirements.
+
+
+
+
+Centro Criptológico Nacional                                                                     75

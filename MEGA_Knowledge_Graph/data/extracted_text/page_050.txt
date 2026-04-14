@@ -1,0 +1,51 @@
+        CCN-STIC-2110       Random Generators Evaluation Methodology v1.0 (MEGA)
+
+
+
+
+                                                Parameter Estimation
+                                        CCN Class                     Notes
+                                                                     Note 19
+                                                                     Note 23
+                                       CCN-PTRNG
+                                                                     Note 24
+                                                                     Note 25
+
+                                        Table 8. Parameter Estimation – Notes
+
+                 Note 23 [Noise Component Separation]
+
+                 The estimation of the physical parameters {𝑝𝑝𝑖𝑖 }𝑛𝑛𝑖𝑖=1 shall consider only the truly
+                 random noise components explicitly modeled in the Analog Stochastic Model.
+                 (see Note 9). Deterministic or highly correlated components shall be excluded
+                 from the estimation process.
+                 The separation of components during the estimation process shall be clearly
+                 described, and, where applicable, established methods from the literature
+                 (e.g., thermal jitter separation in ring oscillator-based noise sources) shall be
+                 referenced or technically justified.
+
+
+                 Note 24 [Estimation Methods]
+
+                 The physical parameters {𝑝𝑝𝑖𝑖 }𝑛𝑛𝑖𝑖=1 shall be experimentally estimated using
+                 technically justified methods. These may include:
+                           External measurement techniques (e.g., oscilloscope-based signal
+                            capture)
+                           Internal measurement techniques (e.g., signal monitoring within the
+                            device).
+                           Inference from statistical test results from appropriate variables.
+                 The estimation process shall describe the employed measurement
+                 techniques, including devices, sensitivity, number of measurements per
+                 quantity as well as statistical techniques.
+                 The measurement errors associated with the estimated parameters shall be
+                 evaluated.
+                 The stability of the estimated parameters shall be assessed across the entire
+                 range of admissible environmental conditions (see Note 19).
+                 All methods and assumptions shall be clearly documented and justified.
+                 The estimation procedures shall be reproducible using the employed data,
+                 tools, and descriptions.
+
+
+
+
+Centro Criptológico Nacional                                                                             50

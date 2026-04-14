@@ -1,0 +1,46 @@
+        CCN-STIC-2110       Random Generators Evaluation Methodology v1.0 (MEGA)
+
+
+
+
+                 Note 8 [Deterministic Noise]
+
+                 The final aim of the Stochastic Model is to provide an entropy lower bound
+                 based only on the truly random, well-characterized noise components.
+                 Thus, global deterministic or highly correlated contributions that do not add
+                 unpredictability—or for which no solid stochastic modelling exists in
+                 literature—shall be excluded from the model.
+                 As an example, in ring oscillator-based noise sources, only the thermal noise
+                 component of the jitter is known to be physically justified and modeled in the
+                 literature.
+
+
+                 Note 9 [Analog Stochastic Model Definition]
+
+                 The Analog Stochastic Model shall be defined as a stochastic process that
+                 adheres to the following general formal definition:
+                                               𝑀𝑀(𝑡𝑡, 𝑝𝑝1 , … , 𝑝𝑝𝑛𝑛 ) ≔ {𝑋𝑋𝑡𝑡 }𝑡𝑡∈𝑇𝑇
+                 Where:
+                           T ⊆ R is the time domain (discrete or continuous).
+                           𝑋𝑋𝑡𝑡 , the “physical random variables”, are random variables over a state
+                            space 𝑉𝑉, selected to directly model the physical random phenomenon
+                            exploited by the noise source.
+                            They shall represent non-digitalized and physically grounded
+                            quantities that evolve stochastically as a result of the identified source
+                            of randomness.
+                           The “physical parameters”, {𝑝𝑝𝑖𝑖 }𝑛𝑛𝑖𝑖=1, are physical or statistical
+                            quantities associated with the truly random component of {𝑋𝑋𝑡𝑡 } and
+                            shall:
+                            o Be directly linked to the physical phenomenon as reflected in the
+                              distributions of 𝑋𝑋𝑡𝑡 .
+                            o Be measurable or estimable.
+                 All the listed elements shall be clearly identified.
+                 All in all, the objective of the Analog Stochastic Model is to provide a physically
+                 justified probabilistic description of the analog noise source, ensuring that the
+                 model originates directly from the real physical phenomenon stage and not
+                 from any derived or processed signal.
+
+
+
+
+Centro Criptológico Nacional                                                                             39

@@ -1,0 +1,54 @@
+        CCN-STIC-2110      Random Generators Evaluation Methodology v1.0 (MEGA)
+
+
+
+
+                      -   Demonstrates that the actual instantiation of the PTRNG architecture
+                          faithfully corresponds to the functional design description provided in
+                          I_TDS.
+            •      The tester shall perform the following evaluation test:
+
+                    CCN-PTRNG-DESIGN/HWDesign                                             Inputs
+
+                    Review I_IMP to verify that the actual instantiation of the PTRNG
+                    architecture faithfully corresponds to the functional design
+                    description provided in I_TDS.
+                    The tester shall identify any inconsistencies or undocumented          I_IMP
+                    elements.
+                                                                                           I_TDS
+                    Note: If the tester considers that the evidence provided in I_IMP
+                    is insufficient to verify that the hardware implementation is
+                    consistent with the design description, the tester may request
+                    concrete enhanced evidence.
+
+         2.4.1.2          STOCHASTIC MODEL ANALYSIS
+
+           189. This topic defines the evaluation tests required to fulfill the CCN-PTRNG-MODEL
+                evaluation task.
+
+         2.4.1.2.1 Analog Stochastic Model
+            •      The TOE shall [PTRNG.03] rely on an analog noise source whose behavior can be
+                   modeled by an Analog Stochastic Model 𝑀𝑀(𝑡𝑡, 𝑝𝑝1 , … , 𝑝𝑝𝑛𝑛 ) which follows the
+                   specific notes listed in the table below:
+
+                                              Analog Stochastic Model
+                                       CCN Class                     Notes
+                                                                    Note 7
+                                                                    Note 8
+                                      CCN-PTRNG
+                                                                    Note 9
+                                                                    Note 10
+
+                                     Table 3. Analog Stochastic Model – Notes
+
+                    Note 7 [Physical Phenomenon]
+
+                    The physical phenomenon exploited by the analog noise source shall be clearly
+                    identified as the origin of randomness.
+                    The Analog Stochastic Model shall be substantiated using physical or electrical
+                    engineering arguments related to this physical phenomenon.
+
+
+
+
+Centro Criptológico Nacional                                                                          38

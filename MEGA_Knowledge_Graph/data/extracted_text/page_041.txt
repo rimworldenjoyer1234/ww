@@ -1,0 +1,52 @@
+        CCN-STIC-2110       Random Generators Evaluation Methodology v1.0 (MEGA)
+
+
+
+
+                 CCN-PTRNG-MODEL/AnalogModel                                                            Inputs
+                 Based on the previous steps, the tester shall accept or reject the
+                 Analog Stochastic Model and assess the impact of this verdict on
+                 the rest of evaluation tests defined in this methodology.
+                 Note: This test has been described in a detailed and stepwise
+                 manner. However, the tester is expected to conduct the test with
+                 a critical mindset. In particular, the use of a widely accepted
+                 stochastic model in the literature for the specific type of noise
+                 source employed by the TOE and the tester’s experience should
+                 facilitate the review without compromising the depth of the
+                 analysis.
+
+
+         2.4.1.2.2 Digital Stochastic Model
+            •   The TOE shall [PTRNG.04] generate raw random numbers that can be
+                interpreted as realizations of a (time-local) stationary stochastic process,
+                modeled by a Digital Stochastic Model 𝐷𝐷(𝑝𝑝1 , … , 𝑝𝑝𝑛𝑛 , 𝑞𝑞1 , … , 𝑞𝑞𝑚𝑚 ), which follows the
+                specific notes listed in the table below:
+
+                                                  Digital Stochastic Model
+                                         CCN Class                           Notes
+                                                                            Note 11
+                                                                            Note 12
+                                        CCN-PTRNG                           Note 13
+                                                                            Note 14
+                                                                            Note 15
+
+                                        Table 4. Digital Stochastic Model – Notes
+
+                 Note 11 [Digitization Function]
+
+                 The digitization function defining the operation of the digitizer component of
+                 the noise source shall be mathematically described in a way which conforms
+                 to the following general formal definition:
+                 Let,
+                           {𝑋𝑋𝑡𝑡 }𝑡𝑡∈𝑇𝑇 be the stochastic process defined in the Analog Stochastic
+                            Model, with �� ∈ �.
+                              (𝑘𝑘)
+                           𝑋𝑋𝑖𝑖 ≔ �𝑋𝑋𝑡𝑡𝑖𝑖 , 𝑋𝑋𝑡𝑡𝑖𝑖−1 , … , 𝑋𝑋𝑡𝑡𝑖𝑖−𝑘𝑘 � ∈ 𝑉𝑉 𝑘𝑘+1 be a tuple of consecutive values
+                            from the Analog Stochastic Process.
+                 Then, the digitization function is defined as:
+                                                      𝑓𝑓dig : 𝑉𝑉 𝑘𝑘+1 × 𝒬𝒬 → ℛ
+
+
+
+
+Centro Criptológico Nacional                                                                                         41

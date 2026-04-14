@@ -1,0 +1,44 @@
+        CCN-STIC-2110    Random Generators Evaluation Methodology v1.0 (MEGA)
+
+
+
+
+         4     NON-PHYSICAL TRUE RANDOM NUMBER GENERATORS
+
+         4.1     OBJECTIVE
+             222. This section defines the security requirements, evaluation inputs, terminology,
+                  and evaluation tasks applicable to the CCN-NPTRNG functionality class.
+             223. The requirements defined in this section are based on those of the NTG.1
+                  functionality class from AIS-31, as specified in the mathematical and technical
+                  reference [FCRNG], and have been adapted following CCN’s selection criteria
+                  and evaluation procedures. The evaluation tasks have been designed so that any
+                  CCN-NPTRNG successfully evaluated under this methodology can be considered
+                  NTG.1 compliant.
+             224. Additionally, specific requirements and evaluation procedures from [SP 800-
+                  90B] have been incorporated. Therefore, a CCN-NPTRNG successfully evaluated
+                  under this methodology facilitates its evaluation as a non-physical entropy
+                  source in accordance with [SP 800-90B].
+
+         4.2     CCN-NPTRNG DEFINITION
+             225. A Non-Physical True Random Number Generator (NPTRNG) is a type of True
+                  Random Number Generator that collects entropy from non-physical noise
+                  sources, typically derived from asynchronous system events or external
+                  interactions such as user input timings, network traffic, or system-level
+                  interrupts. These sources are not intentionally designed to generate
+                  randomness but are nevertheless exploited to extract unpredictable behavior.
+             226. A CCN-NPTRNG is an NPTRNG that has been successfully evaluated under the
+                  present methodology.
+             227. As shown in Figure 3. The generic design of an NPTRNG comprises four
+                  conceptual components: two or more external non-physical noise sources, an
+                  entropy mixing function, an entropy pool with an associated entropy counter,
+                  and a post-processing component compliant with the CCN-DRNG functionality
+                  class. The non-physical noise sources lie outside the NPTRNG boundary,
+                  although they are exploited by the device on which the NPTRNG is implemented.
+                  The entropy pool may coincide with the internal state of the DRNG component,
+                  or exist as a separate component that collects and stores entropy to be
+                  periodically injected into the DRNG through reseeding.
+
+
+
+
+Centro Criptológico Nacional                                                                        76

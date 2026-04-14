@@ -1,0 +1,51 @@
+        CCN-STIC-2110   Random Generators Evaluation Methodology v1.0 (MEGA)
+
+
+
+
+                tester shall be able to verify that the implemented post-processing matches the
+                declared design and preserves the security guarantees.
+           174. In particular, this input shall include the concrete evidence necessary to fulfill
+                the requirements established in [PTRNG.10], [PTRNG.11] and their associated
+                specific notes.
+           I_HEALTH: Health Testing Evidence
+           175. This input shall include the documentation and evidence necessary to
+                demonstrate that the Start-Up Test, Online Test, and Total Failure Test are
+                correctly implemented and meet the requirements of this methodology. It shall
+                describe each test’s purpose, design, and rationale, with a focus on their ability
+                to detect critical failures or entropy degradation.
+           176. The input shall justify the alignment of the Online Test with the stochastic model
+                and include simulation methods and results supporting its detection
+                performance. The Total Failure Test design shall be linked to identified failure
+                modes, and the Start-Up Test shall be shown to block output until successful
+                execution.
+           177. Finally, the alarm logic shall be described, ensuring that the TOE does not output
+                any internal random number if a failure is detected.
+           178. This input shall support all requirements established in [PTRNG.12], [PTRNG.13],
+                [PTRNG.14], [PTRNG.15] and their associated specific notes.
+           I_TEST: Black-Box Testing Evidence
+           179. This input shall contain the results and datasets associated with the black-box
+                statistical test suites applied to the TOE’s random outputs, in accordance with
+                [SP 800-90B] and AIS-31. These tests serve as a general sanity check and
+                complement the model-based analysis performed in other evaluation tasks.
+           180. The documentation shall specify the operational conditions under which each
+                dataset was generated, covering the entire admissible range of environmental
+                conditions. It shall describe how the tests were executed, the tools or scripts
+                used, and the configuration parameters. The statistical testing evidence shall
+                include, at minimum: a table with the numerical results for each test or
+                estimator, the full datasets to which the tests were applied, a description of the
+                test procedures, the software testing environment used, and proof that the
+                dataset was captured from the correct output of the TRNG.
+           181. To support the credibility of the results, the vendor shall perform a witnessing
+                session for the tester, demonstrating the data collection process used for black-
+                box statistical testing. This session shall confirm that the datasets were collected
+                under the admissible range of environmental conditions and correspond to the
+                correct output of random numbers from the TOE.
+           182. In particular, this input shall include the concrete evidence necessary to fulfill
+                the requirements established in [PTRNG.16], [PTRNG.17], and their associated
+                specific notes.
+
+
+
+
+Centro Criptológico Nacional                                                                           31

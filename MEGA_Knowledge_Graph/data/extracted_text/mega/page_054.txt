@@ -1,0 +1,50 @@
+        CCN-STIC-2110       Random Generators Evaluation Methodology v1.0 (MEGA)
+
+
+
+
+                 Note 28 [Post-Processing Types]
+                 Note: The post-processing function can be defined as a composition of several
+                 post-processing steps. In that case, each step shall be analyzed on its own.
+
+
+                 Note 29 [Algorithmic Post-Processing]
+
+                 If the TOE implements an algorithmic post-processing function, it shall be
+                 tailored to the Digital Stochastic Model.
+                 This implies that a mathematical justification - consistent with the Digital
+                 Stochastic Mode – shall be provided to demonstrate compliance to the
+                 requirements defined in [PTRNG.10] and Note 27.
+                 Furthermore, statistical evidence shall be provided to support the above-
+                 mentioned.
+                 Note1: A stochastic model for the internal random numbers can be provided
+                 to support this requirement.
+                 Note2: Section 5.1 from [FCRNG] provides examples of algorithmic post-
+                 processing functions, as well as related justifications.
+
+
+                 Note 30 [Cryptographic Post-Processing]
+
+                 If the TOE implements a cryptographic post-processing function, the
+                 justification and evaluation effort is significantly reduced:
+                           The requirement stated in Note 27 shall be justified based on
+                            distributional assumptions derived from the widely recognized
+                            cryptographic assumptions in relation with the employed
+                            construction.
+                            For example, this applies when the employed cryptographic
+                            construction can be modeled as a pseudorandom function (PRF) under
+                            standard assumptions.
+                           To demonstrate the effect of the cryptographic post-processing
+                            function on the entropy of the internal random numbers (requirement
+                            [PTRNG.10]), the method described in [SP 800-90B], Section 3.1.5 shall
+                            be applied considering the following:
+                            o   The narrowest internal width, 𝑛𝑛𝑛𝑛, of the post-processing function
+                                shall be defined and justified based on the employed cryptographic
+                                construction.
+                            o   The min-entropy per internal random number bit, shall be
+                                estimated as:
+
+
+
+
+Centro Criptológico Nacional                                                                          54

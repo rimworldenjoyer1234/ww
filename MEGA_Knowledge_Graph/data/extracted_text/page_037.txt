@@ -1,0 +1,51 @@
+        CCN-STIC-2110        Random Generators Evaluation Methodology v1.0 (MEGA)
+
+
+
+
+                 Note 5 [Health Tests Block]
+                 These tests shall operate on the raw random numbers or on realizations of
+                 analog random variables from the analog signal.
+                 In no case shall these tests be applied to the Internal Random Numbers.
+
+
+                 Note 6 [Interfaces Identification]
+
+                 The functional design description shall clearly identify and describe all
+                 interfaces of the TOE.
+                 Internal interfaces shall be defined for each connection between the main
+                 blocks (Analog Noise Source, Digitizer, Post-Processing Block, Health Tests
+                 Block).
+                 External interfaces shall include, at minimum:
+                            Power Interface, employed to power the TOE, which may influence the
+                             noise components.
+                            Output Interface, which provides the internal random numbers to the
+                             consuming application.
+                            Any Testing Interface which allows to gather data from the TOE for
+                             evaluation purposes.
+                 The method of interaction with each external interface shall be described.
+
+            •   The tester shall perform the following evaluation test:
+
+                 CCN-PTRNG-DESIGN/BlockDesign                                               Inputs
+
+                 Review I_TDS to confirm that it provides a functional description
+                 identifying all CCN-PTRNG blocks and interfaces which comply to             I_TDS
+                 the specific notes listed in Table 2.
+
+
+         2.4.1.1.2 Hardware Design Review
+            188. A formal description of the design alone is not sufficient, since by nature,
+                 physical true random number generators (PTRNGs) critically depend on their
+                 specific physical implementation. Therefore, implementation-level evidence
+                 must be provided to substantiate that the described architecture is correctly and
+                 consistently instantiated.
+            •   The TOE design shall [PTRNG.02] be supported by implementation evidence
+                (I_IMP) that:
+                   -        Includes the full implementation files of the TOE architecture (e.g., HDL,
+                            netlist, layout, or equivalent).
+
+
+
+
+Centro Criptológico Nacional                                                                             37

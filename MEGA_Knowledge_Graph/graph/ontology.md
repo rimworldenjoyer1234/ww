@@ -1,0 +1,32 @@
+# Ontology
+
+## Node Types
+- `methodology`
+- `document`
+- `functionality_class`
+- `concept`
+- `component`
+- `subcomponent`
+- `model`
+- `parameter_set`
+- `procedure`
+- `property`
+- `input`
+- `requirement`
+- `evaluation_task`
+- `evaluation_test`
+- `note`
+- `table`
+- `figure`
+- `standard`
+- `reference`
+- `evidence_chunk`
+- `annex`
+- `term_alias`
+- `section`
+- `function`
+- `mechanism`
+- `state_component`
+- `boundary`
+- `security_property`
+- `crosswalk_note`

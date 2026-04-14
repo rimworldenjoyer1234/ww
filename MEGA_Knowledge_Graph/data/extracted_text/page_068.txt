@@ -1,0 +1,52 @@
+        CCN-STIC-2110   Random Generators Evaluation Methodology v1.0 (MEGA)
+
+
+
+
+           212. This input shall include the design and implementation evidence necessary to
+                demonstrate how the CCN-PTRNG and CCN-DRNG components are integrated
+                within the TOE as a composite construction. It shall provide an identification of
+                the employed PTRNG and DRNG, a clear and structured description of the roles
+                of each component, their internal interface, and how they operate together to
+                generate internal random numbers.
+           213. In particular, the input shall include the concrete evidence required to fulfill the
+                requirement established in [HPTRNG.01] and its associated specific note. This
+                includes a clear identification of both components, a description of the interface
+                and interaction logic between them, and implementation-level evidence (e.g.,
+                annotated code, interface specifications) that reflects the actual integration.
+           214. Moreover, this input shall be consistent with, and reference, the provided
+                evidence for requirements [HPTRNG.02] and [HPTRNG.04] which, as explained,
+                shall be provided in the context of the internal CCN-PTRNG and CCN-DRNG
+                evaluations.
+
+         3.4    CCN-HPTRNG EVALUATION TASKS
+           215. This section defines the specific requirements for Hybrid Physical Random
+                Numbers Generators, as established by CCN, which must be successfully
+                evaluated for the TOE to be recognized as a CCN-HPTRNG approved RNG.
+           216. The following list of evaluation tasks related to the CCN-HPTRNG requirements
+                have been defined:
+
+                     CCN-HPTRNG
+                                                           CCN-HPTRNG-DESIGN
+                   EVALUATION TASK
+
+                 The tester shall review I_HPTRNG to verify that the TOE is designed as a
+                 composite construction integrating an inner PTRNG acting as entropy source
+                 and a DRNG post -processing component, and that the interface between both
+                 components is clearly described and faithfully implemented.
+
+
+
+                     CCN-HPTRNG
+                                                           CCN-HPTRNG-SOURCE
+                   EVALUATION TASK
+
+                 The tester shall perform an evaluation of the inner PTRNG component in
+                 accordance with the present methodology to confirm that it belongs to the
+                 CCN-PTRNG functionality class or verify that the TOE uses a previously certified
+                 CCN-PTRNG to generate intermediate random numbers.
+
+
+
+
+Centro Criptológico Nacional                                                                           68

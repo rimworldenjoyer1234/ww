@@ -1,0 +1,29 @@
+        CCN-STIC-2110   Random Generators Evaluation Methodology v1.0 (MEGA)
+
+
+
+
+                                   Summary of CCN-NPTRNG Evaluation Tasks
+                   Evaluation Task                       Evaluation Test Code
+                                        CCN-DRNG-HEALTH/StartUp
+                                        Notes
+                                        Note 61 [Continuous Tests Specifications]
+                                        Note 62 [Failure Modes]
+                                        Note 63 [Performance Justification - NP]
+                                        Note 64 [Detection Objective]
+                                        Note 65 [Start-Up Test Specifications]
+                                        Note 66 [Known Answer Test]
+                                        CCN-DRNG-HEALTH/Alarms
+                                        Notes
+                                        Note 67 [Health Testing Alarms]
+                                        CCN-DRNG-BLACKBOX/90B
+                    CCN-NPTRNG-         Notes
+                     BLACKBOX           Note 68 [Block Assessment]
+                                        Note 69 [Restart Assessment]
+
+                               Table 58. Summary of CCN-NPTRNG Evaluation Tasks
+
+
+
+
+Centro Criptológico Nacional                                                        13

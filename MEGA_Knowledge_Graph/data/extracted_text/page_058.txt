@@ -1,0 +1,53 @@
+        CCN-STIC-2110       Random Generators Evaluation Methodology v1.0 (MEGA)
+
+
+
+
+                 Note 34 [Sufficiently Soon]
+                 Moreover, the size of the Online Test window shall be selected and justified
+                 to provide a balance between statistical reliability and timely detection, so
+                 that parameter drifts do not go undetected for an unacceptable duration.
+
+            •   The tester shall perform the following evaluation test:
+
+                 CCN-PTRNG-HEALTH/OnlineTest                                             Inputs
+
+                 Verify that the evidence presented in I_HEALTH demonstrates the
+                 compliance of the Online Test with the specific notes listed in
+                 Table 11.
+                 In addition, the tester shall:
+                        -   Review the provided material and results to confirm that
+                            the simulation coverage and the statistical confidence
+                            levels for the estimated false alarm probability (𝛼𝛼) and the
+                                                                                          I_HEALTH
+                            silent failure probability (𝛽𝛽) are sufficient and justified.
+                        -   Repeat at least one representative simulation case using
+                            the input data contained in I_HEALTH to verify the
+                            reproducibility of the vendor’s results.
+                        -   If deemed necessary, perform additional independent
+                            checks or simulations to confirm the claimed detection
+                            performance.
+
+
+         2.4.1.5.2 Total Failure Test
+            •   The TOE shall [PTRNG.13] implement a Total Failure Test that detects if a total
+                failure of the physical noise source occurs while the PTRNG is in operation and
+                complies with the following specific notes:
+
+                                                    Total Failure Test
+                                        CCN Class                        Notes
+                                                                         Note 35
+                                       CCN-PTRNG                         Note 36
+                                                                         Note 37
+
+                                          Table 12. Total Failure Test – Notes
+
+                 Note 35 [Immediate Detection]
+
+                 The Total Failure Test shall detect a complete failure of the noise source as
+                 soon as possible, preventing the output of internal random numbers with
+
+
+
+
+Centro Criptológico Nacional                                                                         58

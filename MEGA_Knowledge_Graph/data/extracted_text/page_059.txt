@@ -1,0 +1,50 @@
+        CCN-STIC-2110   Random Generators Evaluation Methodology v1.0 (MEGA)
+
+
+
+
+                 Note 35 [Immediate Detection]
+                 (essentially) zero entropy. The test shall act on the raw random numbers or
+                 even before.
+
+
+                 Note 36 [Failure Modes]
+
+                 The design of the Total Failure Test shall be justified by a detailed study of the
+                 noise source failure modes. This study shall identify technically plausible
+                 failure scenarios, describe their impact on the raw random signal and the
+                 resulting internal random numbers entropy, and explain how each scenario is
+                 reliably detected by the Total Failure Test.
+                 As an example (for a ring oscillator-based noise source): a ring oscillator may
+                 become locked due to aging or supply voltage failure, producing a static
+                 output signal with zero oscillation frequency.
+
+
+                 Note 37 [Implementation]
+
+                 The Total Failure Test shall be implemented by means of physical
+                 measurements (e.g., voltage, current, jitter) or statistical tests, provided they
+                 are sufficient to detect a complete entropy loss condition.
+
+            •   The tester shall perform the following evaluation test:
+
+                 CCN-PTRNG-HEALTH/TotalFailure                                            Inputs
+
+                 Verify that the evidence presented in I_HEALTH demonstrates the
+                 compliance of the Total Failure Test with the specific notes listed
+                 in Table 12.                                                        I_HEALTH
+                 If deemed necessary, perform additional independent checks or
+                 simulations to confirm the claimed detection performance.
+
+
+         2.4.1.5.3 Start-Up Test
+            •   The TOE shall [PTRNG.14] apply a Start-Up Test after the RNG has been started.
+                It shall be designed to detect a total failure of the physical noise source and
+                severe statistical weaknesses. The TOE shall not output any internal random
+                numbers before the Start-Up Test has been passed. It shall comply with the
+                following specific notes:
+
+
+
+
+Centro Criptológico Nacional                                                                          59

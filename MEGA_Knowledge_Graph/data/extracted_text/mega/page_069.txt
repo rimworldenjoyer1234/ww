@@ -1,0 +1,42 @@
+        CCN-STIC-2110     Random Generators Evaluation Methodology v1.0 (MEGA)
+
+
+
+
+                     CCN-HPTRNG
+                                                       CCN-HPTRNG-POSTPROCESSING
+                   EVALUATION TASK
+
+                 The tester shall perform an evaluation of the DRNG post-processing
+                 component in accordance with the present methodology to confirm that it
+                 belongs to the CCN-DRNG functionality class.
+                 Additionally, the tester shall verify that:
+                    -     Intermediate random numbers are properly injected into the DRNG via
+                          seeding (at instantiation) and via reseeding and/or additional input for
+                          entropy refresh.
+                    -     Compression is explicitly defined, guarantees that the DRNG does not
+                          expand its input, and is effectively implemented.
+
+           217. For the correct completion of the evaluation tasks, each one has been divided
+                into a set of evaluation tests. The tester shall perform the associated tests.
+
+                        CCN-HPTRNG Evaluation Task                       Evaluation Test
+
+                           CCN-HPTRNG-DESIGN                   CCN-HPTRNG-
+                               Design Review                   DESIGN/CompositeDesign
+
+                           CCN-HPTRNG-SOURCE
+                                                               CCN-HPTRNG-SOURCE/PTRNG
+                         Entropy Source Evaluation
+
+                                                               CCN-HPTRNG-
+                    CCN-HPTRNG-POSTPROCESSING                  POSTPROCESSING/DRNG
+                         Post-Processing Evaluation            CCN-HPTRNG-
+                                                               POSTPROCESSING/EntropyInjection
+
+                        Table 17. Evaluation Tests defined for CCN-HPTRNG Requirements
+
+
+
+
+Centro Criptológico Nacional                                                                         69

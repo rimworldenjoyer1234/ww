@@ -1,0 +1,53 @@
+        CCN-STIC-2110      Random Generators Evaluation Methodology v1.0 (MEGA)
+
+
+
+
+         6.4.1         EVALUATION TESTS DEFINITION
+
+           313. This subsection defines the specific evaluation tests for CCN-EDRNG generators,
+                as established by CCN, which must be performed by the tester to complete the
+                evaluation tasks in accordance with the specific CCN-EDRNG requirements.
+
+         6.4.1.1         EDRNG IMPLEMENTATION
+
+           314. This topic defines the evaluation tests required to fulfill the CCN-EDRNG-
+                IMPLEMENTATION evaluation task.
+           315. An Enhanced Deterministic Random Number Generator (EDRNG) is, by design,
+                an algorithmic construction that derives its security properties from the those of
+                the cryptographic mechanisms it employs. As such, both its design and
+                implementation must be understood and evaluated as cryptographic
+                mechanisms.
+           316. For this reason, the design and implementation of TOEs belonging to the CCN-
+                EDRNG functionality class (as in the case of the CCN-DRNG functionality class)
+                shall be evaluated following the [CCN-MEMeC] methodology. Its use provides
+                assurance that the TOE implementation corresponds to the declared design, that
+                the cryptographic mechanisms employed and their parametrization are
+                recommended according to [CCN-STIC-221] and that the associated CCN
+                cryptographic requirements are enforced. This implies the secure management
+                of the EDRNG´s internal state and the correct implementation of self-tests.
+
+         6.4.1.1.1 Cryptographic Evaluation
+            •      The TOE shall [EDRNG.01] be evaluated in accordance with the Cryptographic
+                   Mechanisms Evaluation Methodology ([CCN-MEMeC]) at evaluation level CL2 or
+                   CL3 and, in the context of this evaluation, comply with the specific note listed in
+                   the table below:
+
+                                              Cryptographic Evaluation
+                                           CCN Class               Notes
+                                          CCN-EDRNG               Note 70
+
+                                     Table 44. Cryptographic Evaluation – Notes
+            •      The tester shall perform the following evaluation test:
+
+                    CCN-EDRNG-IMPLEMENTATION/MEMeC                                         Inputs
+
+                    Verify in, I_VQ_DRNG (or I_90A) that the TOE has been
+                    successfully evaluated against the [CCN-MEMeC] methodology I_VQ_DRNG
+                    at level CL2 or CL3, considering the specific note listed in Table I_90A
+                    44.
+
+
+
+
+Centro Criptológico Nacional                                                                             12

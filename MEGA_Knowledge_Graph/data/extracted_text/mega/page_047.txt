@@ -1,0 +1,50 @@
+        CCN-STIC-2110       Random Generators Evaluation Methodology v1.0 (MEGA)
+
+
+
+
+                   CCN-PTRNG-MODEL/ParameterSets                                          Inputs
+                   Verify the consistency with the references to these sets and the
+                   employed methods in I_IRN and I_HEALTH.
+
+         2.4.1.3        STOCHASTIC MODEL VALIDATION
+
+           190. This topic defines the evaluation tests required to fulfill the CCN-PTRNG-
+                MODELVAL evaluation task.
+           191. The validation of the stochastic model can be considered the most critical part
+                of the evaluation of a PTRNG. A proper validation of the stochastic model
+                confirms that it fits the actual design and physical implementation of the noise
+                source.
+           192. Because of the wide range of possible noise sources, stochastic models and
+                implementation technologies, it is not feasible to define a fully prescriptive,
+                ready-to-use checklist for validating the stochastic model. However, the current
+                task has been designed to serve as a minimum applicable to any particular case,
+                while also facilitating the work of vendors and testers.
+           193. All in all, the objective of the vendor is to demonstrate the tester that the
+                proposed stochastic model does indeed describe the actual implementation of
+                the noise source. The tester´s objective is to examine the vendor’s validation
+                strategy and accept or reject it.
+           194. Considering the impact of environmental conditions on the behavior of the noise
+                source, the following note applies to the entire task:
+
+                   Note 19 [Validation Conditions]
+
+                   The validation of the stochastic model shall consider the influence of the
+                   entire admissible range of environmental conditions on the behavior of the
+                   noise source and the stability of the model physical parameters.
+                   For this, empirical data collected across the entire admissible range of
+                   environmental conditions shall be used for the validation of the stochastic
+                   model.
+                   Thus, for the concrete operational environment:
+                           The entire range of admissible environmental conditions shall be taken
+                            into account (e.g., temperature, supply voltage). Of course, sampling
+                            may be applied, but extreme conditions shall be considered.
+                           Manufacturing process variations shall be addressed by analyzing
+                            multiple copies of the TOE.
+                           System-level influences (e.g., surrounding circuitry) and aging effects
+                            may also be considered where relevant.
+
+
+
+
+Centro Criptológico Nacional                                                                          47

@@ -1,0 +1,34 @@
+        CCN-STIC-2110   Random Generators Evaluation Methodology v1.0 (MEGA)
+
+
+
+
+         7.2    CCN-HPTRNG EVALUATION TASKS
+           332. The following table summarizes the evaluation tasks to be performed for TOEs
+                belonging to the CCN-HPTRNG functionality class:
+
+                                   Summary of CCN-HPTRNG Evaluation Tasks
+                   Evaluation Task                       Evaluation Test Code
+                                        CCN-HPTRNG-DESIGN/CompositeDesign
+                    CCN-HPTRNG-
+                                        Notes
+                      DESIGN
+                                        Note 47 [Integration Evidence]
+                                        CCN-PTRNG-SOURCE/PTRNG
+                    CCN-HPTRNG-
+                                        Notes
+                      SOURCE
+                                        Note 48 [Inner PTRNG Health]
+                                        CCN-PTRNG-POSTPROCESSING/DRNG
+                                        CCN-PTRNG-POSTPROCESSING /EntropyInjection
+                  CCN-HPTRNG-           Notes
+                 POSTPROCESSING         Note 49 [Compression Rate]
+                                        Note 50 [Reseeding Option]
+                                        Note 51 [Entropy Injection Justification]
+
+                               Table 57. Summary of CCN-HPTRNG Evaluation Tasks
+
+
+
+
+Centro Criptológico Nacional                                                                   13

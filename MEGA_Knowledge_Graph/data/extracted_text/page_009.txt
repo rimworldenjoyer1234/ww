@@ -1,0 +1,51 @@
+        CCN-STIC-2110     Random Generators Evaluation Methodology v1.0 (MEGA)
+
+
+
+
+                -     CCN-NPTRNG: Non-Physical True Random Number Generator. RNGs based
+                      on non-dedicated or system-level sources.
+                -     CCN-HPTRNG: Hybrid True Random Number Generator. RNGs that combine
+                      a CCN-PTRNG and a CCN-DRNG as the post-processing component.
+                -     CCN-DRNG: Deterministic Random Number Generator. RNGs that use
+                      deterministic cryptographic constructions seeded with sufficient entropy.
+                -     CCN-EDRNG: Deterministic RNG with enhanced assurance. Deterministic
+                      RNGs that comply with additional requirements.
+           8.   The vendor shall declare the functionality class for the TOE. This declaration
+                determines the applicable set of evaluation tasks within this methodology.
+           9.   The definition of the requirements to be met by the TOE and the evaluation tasks
+                to be performed by the tester have been made following this structure:
+            •   The requirements start with the words “The TOE shall [XRNG.YY]”, (where
+                “XRNG” corresponds to the declared functionality class, and “YY” is a numerical
+                tag) followed by the description of the requirement to be met by the TOE.
+            •   The evaluation tasks are defined in a table which specifies an evaluation task ID
+                and a brief description of the tasks to be performed by the tester, which begins
+                with the words “The tester shall” followed by a brief description and the
+                required inputs by the tester to carry out the evaluation. The task ID is denoted
+                using bold typography with the following format CCN-XRNG-NAME, where
+                “NAME” is the name assigned to the task. The format of an evaluation task is as
+                detailed below:
+
+                        CCN-XRNG
+                                                               CCN-XRNG-NAME
+                     EVALUATION TASK
+
+                    The tester shall…
+                                             [Evaluation Task Definition]
+
+           10. The tests associated with each evaluation task are defined in a table divided into
+               two columns. The first column contains the identifier (ID) of the test and a brief
+               description of the activities to be performed by the tester. The second column
+               specifies the inputs required to perform the test. The ID is written in bold
+               typography following the format CCN-XRNG-NAME/TestName, where “CCN-
+               XRNG-NAME” is the ID of the evaluation task associated with the test, and
+               “TestName” is the specific name of the cryptographic test to be performed:
+
+                    CCN-XRNG-NAME/TestName                                             Inputs
+
+                                        [Evaluation Test Definition]
+
+
+
+
+Centro Criptológico Nacional                                                                        9

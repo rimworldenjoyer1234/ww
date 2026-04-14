@@ -1,0 +1,50 @@
+        CCN-STIC-2110   Random Generators Evaluation Methodology v1.0 (MEGA)
+
+
+
+
+         Operational Conditions
+           91. Operational conditions are the specific usage modes, procedures and technical
+               requirements needed to ensure that a PTRNG or NPTRNG operates as intended
+               and produces the declared amount of entropy. They define how the operational
+               environment—including hardware platforms, software, and the surrounding
+               system architecture—must be configured and protected and specify the
+               required user privileges. Additionally, they establish the admissible range of
+               environmental conditions under which (usually) the PTRNG can function
+               properly.
+           92. For NPTRNGs, these conditions are stricter because entropy depends heavily on
+               the software environment, OS, and host security, requiring conservative worst-
+               case estimates. PTRNGs rely primarily on physical hardware parameters, which
+               are more stable.
+           93. Operational conditions become part of user guidance. Designers must provide
+               evaluators with the operational conditions under which the PTRNG or NPTRNG
+               meets its security and entropy requirements.
+           94. Aside from environmental conditions—which refer to external physical factors—
+               operational conditions also encompass controllable system parameters such as
+               enabled features, clock configurations, power modes, and interface selections.
+         Operational Environment
+           95. In the context of PTRNGs, operational environment refers to the specific
+               hardware platform, firmware components, and surrounding system architecture
+               within which the PTRNG is embedded and operates. The operational
+               environment can influence the PTRNG’s performance through factors such as
+               noise coupling.
+           96. In the context of NPTRNGs, the operational environment refers to the specific
+               computing platform and execution context in which the NPTRNG operates,
+               described in terms of hardware architecture, processor model, system
+               configuration, and operating system.
+               -   This includes, where applicable, the operating system and version,
+                   virtualization or hypervisor layers, and relevant hardware features enabled or
+                   disabled (e.g., specific instruction set extensions). For NPTRNGs, the
+                   operational environment is especially critical, as entropy generation relies
+                   directly on the behavior and availability of resources from this environment.
+               -   Example: FreeBSD 11.4 on VMware ESXi 7 on Intel® Xeon® E5-2680 v4
+                   (Broadwell) without PAA.
+         Output Function, 𝝍𝝍
+           97. In the context of CCN-DRNGs functionality class, it refers to a function that
+               generates internal random numbers from the current internal state in response
+               to a request.
+
+
+
+
+Centro Criptológico Nacional                                                                        19

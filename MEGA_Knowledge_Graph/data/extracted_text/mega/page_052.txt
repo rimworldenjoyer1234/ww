@@ -1,0 +1,56 @@
+        CCN-STIC-2110        Random Generators Evaluation Methodology v1.0 (MEGA)
+
+
+
+
+                                                     Modeled Entropy Claim
+                                         CCN Class                        Notes
+                                                                         Note 19
+                                        CCN-PTRNG
+                                                                         Note 26
+
+                                        Table 9. Modeled Entropy Claim – Notes
+
+                    Note 26 [Prediction Estimate]
+                                                                                       𝑚𝑚𝑚𝑚𝑚𝑚𝑚𝑚𝑚𝑚
+                    The min-entropy per raw random number bit lower bound estimate, ℎ𝑟𝑟𝑟𝑟𝑟𝑟       ,
+                    as derived from the Digital Stochastic Model, shall be validated by
+                    demonstrating that it cannot be refuted through an appropriate statistical
+                    procedure.
+                    Specifically, it shall be shown that no tailored method, applied to raw random
+                    number datasets gathered from the TOE, produce an experimental lower
+                                           𝑒𝑒𝑒𝑒𝑒𝑒            𝑒𝑒𝑒𝑒𝑒𝑒    𝑚𝑚𝑚𝑚𝑚𝑚𝑚𝑚𝑚𝑚
+                    entropy estimate, ℎ𝑟𝑟𝑟𝑟𝑟𝑟     for which ℎ𝑟𝑟𝑟𝑟𝑟𝑟 < ℎ𝑟𝑟𝑟𝑟𝑟𝑟     .
+                    All in all, if a predictor tailored to the structure and assumptions of the
+                    stochastic model is able to predict the raw random numbers significantly
+                                                   𝑒𝑒𝑒𝑒𝑒𝑒    𝑚𝑚𝑚𝑚𝑚𝑚𝑚𝑚𝑚𝑚
+                    better than expected (if ℎ𝑟𝑟𝑟𝑟𝑟𝑟      < ℎ𝑟𝑟𝑟𝑟𝑟𝑟     ) then, the min-entropy per raw
+                                                             𝑚𝑚𝑚𝑚𝑚𝑚𝑚𝑚𝑚𝑚
+                    random number bit lower bound ℎ𝑟𝑟𝑟𝑟𝑟𝑟                is refuted. This indicates that the
+                    Digital Stochastic Model underestimates dependencies or overstates entropy.
+
+            •      The tester shall perform the following evaluation test:
+
+                    CCN-PTRNG-MODELVAL/EntropyValidation                                           Inputs
+
+                    Verify, using I_VAL, that:
+                        -     The min-entropy per raw random number bit lower bound
+                                           𝑚𝑚𝑚𝑚𝑚𝑚𝑚𝑚𝑚𝑚
+                              estimate, ℎ𝑟𝑟𝑟𝑟𝑟𝑟       , has been derived for the entire
+                              admissible range of environmental conditions.
+                        -     The TOE complies with the specific notes listed in Table 9.          I_VAL
+                    In order to do so, the tester shall review and repeat the method
+                                                           𝑚𝑚𝑚𝑚𝑚𝑚𝑚𝑚𝑚𝑚
+                    employed by the vendor to validate ℎ𝑟𝑟𝑟𝑟𝑟𝑟        .
+                    The tester may apply extra min-entropy predictor-based
+                    estimators.
+
+         2.4.1.4            POST-PROCESSING EVALUATION
+
+           196. This topic defines the evaluation tests required to fulfill the CCN-PTRNG-
+                CONDITIONING evaluation task.
+
+
+
+
+Centro Criptológico Nacional                                                                                   52

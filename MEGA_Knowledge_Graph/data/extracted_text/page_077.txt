@@ -1,0 +1,36 @@
+        CCN-STIC-2110   Random Generators Evaluation Methodology v1.0 (MEGA)
+
+
+
+
+                                    Figure 3. CCN-NPTRNG Design Scheme
+           228. The non-physical noise sources used by NPTRNGs are not internal components
+                of the TOE, but rather external data sources available to the platform. While they
+                may belong to the system hosting the NPTRNG, their behavior is not directly
+                controlled by the designer. These sources must be individually identified and
+                analyzed through heuristic justification, which shall demonstrate that their
+                output is sufficiently unpredictable under the declared operational conditions.
+                Due to their strong dependence on platform-specific configurations and external
+                influences, the evaluation of a CCN-NPTRNG is valid only for the specified
+                operational environment and shall not be extrapolated to others.
+           229. The raw random numbers collected from non-physical noise sources are
+                combined and accumulated within an entropy pool. This process is performed
+                through a mixing function that incorporates fresh entropy while updating the
+                pool’s state and associated entropy counter. The entropy pool serves as the
+                reservoir from which internal random numbers are derived, either directly—if it
+                coincides with the internal state of the DRNG component—or indirectly—by
+                reseeding the DRNG with the accumulated entropy at defined intervals.
+           230. The DRNG component shall be to the CCN-DRNG functionality class. This ensures
+                that, once properly seeded, the DRNG component acts as a reliable security
+                anchor, providing computationally secure internal random numbers. As in the
+                CCN-HPTRNG functionality class, it is not sufficient to merely employ a CCN-
+                DRNG; this component must be periodically reseeded with fresh entropy to
+                maintain the required entropy threshold. The number of internal random
+                numbers output by the TOE shall never exceed the amount of entropy currently
+                tracked by the entropy counter, thus ensuring that each output bit is backed by
+                sufficient entropy input.
+
+
+
+
+Centro Criptológico Nacional                                                                         77

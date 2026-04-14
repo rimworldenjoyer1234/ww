@@ -1,0 +1,50 @@
+        CCN-STIC-2110   Random Generators Evaluation Methodology v1.0 (MEGA)
+
+
+
+
+           58. Fresh entropy is introduced to the DRNG as additional input or by reseeding
+               procedure.
+           59. The noise source should be compliant with CCN-PTRNG, CCN-HPTRNG, or CCN-
+               NPTRNG.
+         Global Deterministic Noise Component
+           60. This term refers to components of the noise source that produce predictable or
+               highly correlated behavior and do not contribute to true randomness. These
+               include deterministic or quasi-deterministic phenomena—such as flicker noise,
+               crosstalk, or power supply fluctuations—that may superficially appear as noise
+               but can be anticipated or controlled. In entropy evaluations, these components
+               must be excluded from the stochastic model to ensure that only genuinely
+               unpredictable effects are considered.
+           61. They are contrasted with truly random noise components, which stem from
+               fundamental physical unpredictability (e.g., thermal noise) and are the only valid
+               basis for entropy claims.
+         Granularity Level
+           62. An auxiliary term to express for which segments of the output of a DRNG security
+               properties such as forward secrecy, backward secrecy, and enhanced backward
+               secrecy hold.
+           63. The DRNG provides an algorithmic property (forward secrecy, backward secrecy
+               or enhanced backward secrecy) on the:
+               -   Granularity level of internal random numbers (or within requests): if
+                   knowledge about subsequent internal random numbers cannot be derived
+                   with practical computational effort from the knowledge of current or previous
+                   internal random numbers.
+               -   Granularity level of requests: if knowledge about previous requests cannot be
+                   derived with a practical computational effort from the knowledge of the
+                   current internal state of a DRNG.
+         Heuristic Analysis
+           64. A heuristic analysis for entropy estimation of a non-physical noise source
+               involves the use of empirical methods, plausible assumptions, and simplified
+               models to approximate the amount of entropy present in the output data. This
+               analysis provides a structured justification—based on architectural or system-
+               level reasoning and supported by statistical evaluation of empirical data—those
+               accounts for the unpredictability of the noise source’s output in the absence of
+               a complete mathematical model.
+           65. Since the underlying processes of non-physical noise sources often lack a well-
+               defined physical basis and are not easily modeled stochastically, precise
+               analytical entropy estimation is typically infeasible. Consequently, heuristic
+               analysis relies on observed behavior, plausible assumptions about system
+
+
+
+
+Centro Criptológico Nacional                                                                        15

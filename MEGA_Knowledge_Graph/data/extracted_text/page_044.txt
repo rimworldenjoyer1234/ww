@@ -1,0 +1,52 @@
+        CCN-STIC-2110      Random Generators Evaluation Methodology v1.0 (MEGA)
+
+
+
+
+                 CCN-PTRNG-MODEL/DigitalModel                                                  Inputs
+                        1. Ensure that the CCN-PTRNG-MODEL/AnalogModel
+                            evaluation test has been successfully performed, and the
+                            Analog Stochastic Model has been accepted.
+                        2. Verify that I_SM includes a mathematical definition of the
+                            digitization function that explicitly covers the digitizer
+                            employed by the TOE.
+                        3. Verify that the model complies with the specific notes
+                            provided in Table 4. In particular, the tester shall verify that
+                            the Digital stochastic Model is defined as the composition
+                            of the Analog Stochastic Model and the digitization
+                            function.
+                        4. Verify that the digitization function is appropriate for the
+                            Analog Stochastic Model.
+                        5. Analyze whether the Digital Stochastic Model is based on
+                            previously studied models and whether it cites relevant
+                            state-of-the-art sources that support the appropriateness
+                            of the modeling approach.
+                        6. Compare the I_SM model with well-studied models for the
+                            same type of noise sources as the one employed by the
+                            TOE.
+                        7. Verify that all mathematical steps and derivations
+                            supporting the Digital Stochastic Model are sound and
+                            correctly followed and explicitly identify any incorrect,
+                            missing, or unjustified elements.
+                 Based on the previous steps, the tester shall accept or reject the
+                 Digital Stochastic Model and assess the impact of this verdict on
+                 the rest of evaluation tests defined in this methodology.
+                 Note: This test has been described in a detailed and stepwise
+                 manner. However, the tester is expected to conduct the test with
+                 a critical mindset. In particular, the use of a widely accepted
+                 stochastic model in the literature for the specific type of noise
+                 source employed by the TOE and the tester’s experience should
+                 facilitate the review without compromising the depth of the
+                 analysis.
+
+
+         2.4.1.2.3 Raw Entropy Estimation Method
+            •   The TOE shall [PTRNG.05] generate raw random numbers that can be modeled
+                by a Digital Stochastic Model 𝐷𝐷(𝑝𝑝1 , … , 𝑝𝑝𝑛𝑛 , 𝑞𝑞1 , … , 𝑞𝑞𝑚𝑚 ), from which a method to
+                                                       𝑚𝑚𝑚𝑚𝑚𝑚𝑚𝑚𝑚𝑚
+                derive a conservative lower bound, ℎ𝑟𝑟𝑟𝑟𝑟𝑟        , for the min-entropy per raw random
+
+
+
+
+Centro Criptológico Nacional                                                                                 44

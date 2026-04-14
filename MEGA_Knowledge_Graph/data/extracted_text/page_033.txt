@@ -1,0 +1,37 @@
+        CCN-STIC-2110   Random Generators Evaluation Methodology v1.0 (MEGA)
+
+
+
+
+                      CCN-PTRNG
+                                                           CCN-PTRNG-HEALTH
+                   EVALUATION TASK
+
+                 The tester shall examine I_HEALTH and verify that the TOE applies:
+                    -   An Online Test tailored to the stochastic model capable of effectively
+                        detecting entropy degradations.
+                    -   A Start-Up Test that prevents the generation of internal random
+                        numbers until successfully passed.
+                    -   A Total Failure Test designed to detect catastrophic failures of the noise
+                        source based on a study of its failure modes.
+
+
+
+                      CCN-PTRNG
+                                                          CCN-PTRNG-BLACKBOX
+                   EVALUATION TASK
+
+                 The tester shall verify, using I_TEST, that the vendor has properly applied the
+                 black-box statistical tests required by AIS-31 and [SP 800-90B] to the TOE’s
+                 random outputs across the entire admissible range of environmental
+                 conditions.
+                 The tester shall repeat the tests using the provided datasets to validate the
+                 reported results.
+
+           185. For the correct completion of the evaluation tasks, each one has been divided
+                into a set of evaluation tests. The tester shall perform the associated tests.
+
+
+
+
+Centro Criptológico Nacional                                                                         33

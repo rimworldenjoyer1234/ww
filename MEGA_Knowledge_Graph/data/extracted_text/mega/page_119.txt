@@ -1,0 +1,43 @@
+        CCN-STIC-2110    Random Generators Evaluation Methodology v1.0 (MEGA)
+
+
+
+
+                     CCN-EDRNG                                                       Test
+                                                    Evaluation Test
+                   Evaluation Task                                              Categorization
+
+                                        CCN-EDRNG-ALGORITHMIC/90A                  Impl-Dep
+
+                                        CCN-EDRNG-
+                                                                                   Impl-Dep
+                                        ALGORITHMIC/FormalModel
+
+                                        CCN-EDRNG-ALGORITHMIC/DRG.3.2              Impl-Dep
+
+                                        CCN-EDRNG-ALGORITHMIC/DRG.3.3              Impl-Dep
+
+                                        CCN-EDRNG-ALGORITHMIC/DRG.3.5              Impl-Dep
+                    CCN-EDRNG-
+                   ALGORITHMIC          CCN-EDRNG-ALGORITHMIC/DRG.3.6              Impl-Dep
+
+                    Algorithmic      CCN-EDRNG-ALGORITHMIC/DRG.3.7                 Impl-Dep
+                 Security Properties
+                                        CCN-EDRNG-ALGORITHMIC/DRG.3.8              Impl-Dep
+
+                                        CCN-EDRNG-ALGORITHMIC/DRG.3.9              Impl-Dep
+
+                                        CCN-EDRNG-ALGORITHMIC/DRG.4.10            Mandatory
+
+                                        CCN-EDRNG-ALGORITHMIC/DRG.3.10             Impl-Dep
+
+                                        CCN-EDRNG-
+                                                                                  Mandatory
+                                        ALGORITHMIC/SecurityStrength
+
+                        Table 43. Evaluation Tests defined for CCN-EDRNG Requirements
+
+
+
+
+Centro Criptológico Nacional                                                                     11

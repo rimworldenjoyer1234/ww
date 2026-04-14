@@ -1,0 +1,705 @@
+---
+id: document-mega-pdf
+title: mega.pdf
+type: document
+source_document: MEGA
+source_file: mega.pdf
+page_start: 1
+page_end: 143
+section_refs: []
+requirement_ids: []
+task_ids: []
+test_ids: []
+note_ids: []
+aliases: []
+tags:
+  - mega
+  - document
+status: grounded
+needs_review: false
+explicit_relations_verified: true
+extraction_confidence: high
+---
+
+# mega.pdf
+
+## Definition
+Random Generators Evaluation Methodology (MEGA), CCN-STIC 2110, November 2025.
+
+## Role in Source Document
+This document is grounded in MEGA.
+
+## Relations
+- Parent: None recorded.
+- Children: [[EV_p001_mega_pdf_001]], [[EV_p001_set_a_bad_001]], [[EV_p001_set_a_good_001]], [[EV_p001_set_a_real_001]], [[EV_p008_1_1_objective_001]], [[EV_p008_1_2_structure_of_the_document_001]], [[EV_p008_1_introduction_001]], [[EV_p008_ccn_memec_001]], [[EV_p008_mega_001]], [[EV_p008_sp_800_90a_001]], [[EV_p008_sp_800_90b_001]], [[EV_p008_sp_800_90c_001]], [[EV_p009_post_processing_component_001]], [[EV_p010_1_3_evaluation_process_001]], [[EV_p011_1_4_glossary_001]], [[EV_p011_additional_input_001]], [[EV_p011_analog_noise_source_001]], [[EV_p011_backward_secrecy_001]], [[EV_p011_compression_rate_001]], [[EV_p011_computational_effort_001]], [[EV_p011_computational_power_001]], [[EV_p011_computational_security_001]], [[EV_p011_internal_random_numbers_001]], [[EV_p012_conceptual_atomicity_001]], [[EV_p012_continuous_test_001]], [[EV_p012_digitizer_001]], [[EV_p012_drng_formal_model_001]], [[EV_p012_fcrng_001]], [[EV_p012_health_tests_001]], [[EV_p013_effective_internal_state_001]], [[EV_p013_enhanced_backward_secrecy_001]], [[EV_p013_enhanced_forward_secrecy_001]], [[EV_p013_entropy_counter_001]], [[EV_p014_entropy_pool_001]], [[EV_p014_environmental_conditions_001]], [[EV_p014_forward_secrecy_001]], [[EV_p014_fresh_entropy_001]], [[EV_p014_non_physical_noise_source_001]], [[EV_p015_global_deterministic_noise_component_001]], [[EV_p015_granularity_level_001]], [[EV_p015_heuristic_analysis_001]], [[EV_p016_high_entropy_additional_input_001]], [[EV_p016_ideal_rng_001]], [[EV_p016_initial_internal_state_001]], [[EV_p016_instantiate_a_drng_001]], [[EV_p016_intermediate_random_number_001]], [[EV_p016_intermediate_random_numbers_001]], [[EV_p016_internal_random_number_001]], [[EV_p017_internal_state_001]], [[EV_p017_life_cycle_of_a_drng_instance_001]], [[EV_p017_min_entropy_per_internal_random_number_bit_001]], [[EV_p017_min_entropy_per_raw_random_number_bit_001]], [[EV_p017_mixing_function_001]], [[EV_p017_noise_source_001]], [[EV_p018_online_test_001]], [[EV_p019_operational_conditions_001]], [[EV_p019_operational_environment_001]], [[EV_p019_output_function_001]], [[EV_p020_personalization_string_001]], [[EV_p020_pseudo_random_bits_001]], [[EV_p020_raw_random_numbers_001]], [[EV_p020_raw_random_signal_001]], [[EV_p020_real_data_001]], [[EV_p020_request_001]], [[EV_p020_reseeding_procedure_001]], [[EV_p021_a_bad_001]], [[EV_p021_security_strength_001]], [[EV_p021_seed_001]], [[EV_p021_seed_entropy_001]], [[EV_p021_seed_material_001]], [[EV_p021_seeding_procedure_001]], [[EV_p021_seedlife_001]], [[EV_p021_self_test_known_answer_tests_self_test_kats_001]], [[EV_p022_a_good_001]], [[EV_p022_a_real_001]], [[EV_p022_start_up_test_001]], [[EV_p022_state_transition_function_001]], [[EV_p022_statistical_inconspicuousness_001]], [[EV_p022_stochastic_model_001]], [[EV_p023_analog_stochastic_model_001]], [[EV_p023_digital_stochastic_model_001]], [[EV_p024_ais_31_001]], [[EV_p024_failure_mode_analysis_001]], [[EV_p024_time_local_stationary_001]], [[EV_p024_total_failure_test_001]], [[EV_p024_truly_random_noise_component_001]], [[EV_p025_with_memory_001]], [[EV_p026_2_1_objective_001]], [[EV_p026_2_2_ccn_ptrng_definition_001]], [[EV_p026_2_physical_true_random_number_generators_001]], [[EV_p026_ccn_ptrng_001]], [[EV_p026_figure_1_ccn_ptrng_design_scheme_001]], [[EV_p028_2_3_inputs_001]], [[EV_p029_i_imp_001]], [[EV_p029_i_sm_001]], [[EV_p029_i_tds_001]], [[EV_p030_i_irn_001]], [[EV_p030_i_val_001]], [[EV_p031_i_health_001]], [[EV_p031_i_test_001]], [[EV_p032_2_4_ccn_ptrng_evaluation_tasks_001]], [[EV_p032_ccn_ptrng_conditioning_001]], [[EV_p032_ccn_ptrng_design_001]], [[EV_p032_ccn_ptrng_model_001]], [[EV_p032_ccn_ptrng_modelval_001]], [[EV_p033_ccn_ptrng_blackbox_001]], [[EV_p033_ccn_ptrng_health_001]], [[EV_p034_table_1_evaluation_tests_defined_for_ccn_ptrng_requirements_001]], [[EV_p035_2_4_1_1_1_functional_design_review_001]], [[EV_p035_2_4_1_1_ptrng_design_001]], [[EV_p035_2_4_1_evaluation_tests_definition_001]], [[EV_p035_note_1_functional_design_description_001]], [[EV_p035_ptrng_01_001]], [[EV_p035_table_2_functional_design_review_notes_001]], [[EV_p036_health_tests_block_001]], [[EV_p036_note_2_analog_noise_source_001]], [[EV_p036_note_3_digitizer_001]], [[EV_p036_note_4_post_processing_block_001]], [[EV_p036_note_5_health_tests_block_001]], [[EV_p036_post_processing_block_001]], [[EV_p037_2_4_1_1_2_hardware_design_review_001]], [[EV_p037_ccn_ptrng_design_blockdesign_001]], [[EV_p037_note_6_interfaces_identification_001]], [[EV_p037_ptrng_02_001]], [[EV_p038_2_4_1_2_1_analog_stochastic_model_001]], [[EV_p038_2_4_1_2_stochastic_model_analysis_001]], [[EV_p038_ccn_ptrng_design_hwdesign_001]], [[EV_p038_note_7_physical_phenomenon_001]], [[EV_p038_ptrng_03_001]], [[EV_p038_table_3_analog_stochastic_model_notes_001]], [[EV_p039_note_8_deterministic_noise_001]], [[EV_p039_note_9_analog_stochastic_model_definition_001]], [[EV_p040_ccn_ptrng_model_analogmodel_001]], [[EV_p040_note_10_assumptions_001]], [[EV_p041_2_4_1_2_2_digital_stochastic_model_001]], [[EV_p041_note_11_digitization_function_001]], [[EV_p041_ptrng_04_001]], [[EV_p041_table_4_digital_stochastic_model_notes_001]], [[EV_p042_note_12_digital_stochastic_model_definition_001]], [[EV_p042_note_13_auxiliary_processes_001]], [[EV_p043_ccn_ptrng_model_digitalmodel_001]], [[EV_p043_note_14_avoiding_post_processing_001]], [[EV_p043_note_15_ptg_2_1_001]], [[EV_p044_2_4_1_2_3_raw_entropy_estimation_method_001]], [[EV_p044_ptrng_05_001]], [[EV_p045_ccn_ptrng_model_modelentropy_001]], [[EV_p045_note_16_entropy_bound_formulation_001]], [[EV_p045_note_17_entropy_bound_computation_001]], [[EV_p045_table_5_raw_entropy_estimation_method_notes_001]], [[EV_p046_2_4_1_2_4_parameter_sets_definition_001]], [[EV_p046_ccn_ptrng_model_parametersets_001]], [[EV_p046_note_18_good_parameters_001]], [[EV_p046_ptrng_06_001]], [[EV_p046_table_6_parameter_sets_definition_notes_001]], [[EV_p047_2_4_1_3_stochastic_model_validation_001]], [[EV_p047_note_19_validation_conditions_001]], [[EV_p048_2_4_1_3_1_stochastic_model_assumptions_validation_001]], [[EV_p048_note_20_pre_silicon_design_validation_001]], [[EV_p048_note_21_analog_model_assumptions_001]], [[EV_p048_ptrng_07_001]], [[EV_p048_table_7_validation_of_assumptions_notes_001]], [[EV_p049_2_4_1_3_2_physical_parameters_estimation_001]], [[EV_p049_ccn_ptrng_modelval_assumptions_001]], [[EV_p049_note_22_ptg_2_1_validation_001]], [[EV_p049_ptrng_08_001]], [[EV_p050_note_23_noise_component_separation_001]], [[EV_p050_note_24_estimation_methods_001]], [[EV_p050_table_8_parameter_estimation_notes_001]], [[EV_p051_2_4_1_3_3_modeled_entropy_claim_001]], [[EV_p051_ccn_ptrng_modelval_parameterestimation_001]], [[EV_p051_note_25_real_parameters_001]], [[EV_p051_ptrng_09_001]], [[EV_p052_2_4_1_4_post_processing_evaluation_001]], [[EV_p052_ccn_ptrng_modelval_entropyvalidation_001]], [[EV_p052_note_26_prediction_estimate_001]], [[EV_p052_table_9_modeled_entropy_claim_notes_001]], [[EV_p053_2_4_1_4_1_internal_random_numbers_entropy_001]], [[EV_p053_note_27_ptg_2_2_001]], [[EV_p053_note_28_post_processing_types_001]], [[EV_p053_ptrng_10_001]], [[EV_p053_table_10_internal_random_numbers_entropy_notes_001]], [[EV_p054_note_29_algorithmic_post_processing_001]], [[EV_p054_note_30_cryptographic_post_processing_001]], [[EV_p055_2_4_1_4_2_post_processing_conformity_001]], [[EV_p055_ccn_ptrng_conditioning_conformity_001]], [[EV_p055_ccn_ptrng_conditioning_internalentropy_001]], [[EV_p055_ptrng_11_001]], [[EV_p056_2_4_1_5_1_online_test_001]], [[EV_p056_2_4_1_5_health_testing_review_001]], [[EV_p056_note_31_tailored_to_the_stochastic_model_001]], [[EV_p056_ptrng_12_001]], [[EV_p056_table_11_online_test_notes_001]], [[EV_p057_note_32_performance_justification_001]], [[EV_p057_note_33_testing_real_parameters_001]], [[EV_p057_note_34_sufficiently_soon_001]], [[EV_p058_2_4_1_5_2_total_failure_test_001]], [[EV_p058_ccn_ptrng_health_onlinetest_001]], [[EV_p058_note_35_immediate_detection_001]], [[EV_p058_ptrng_13_001]], [[EV_p058_table_12_total_failure_test_notes_001]], [[EV_p059_2_4_1_5_3_start_up_test_001]], [[EV_p059_ccn_ptrng_health_totalfailure_001]], [[EV_p059_note_36_failure_modes_001]], [[EV_p059_note_37_implementation_001]], [[EV_p059_ptrng_14_001]], [[EV_p060_ccn_ptrng_health_startup_001]], [[EV_p060_note_38_warm_up_001]], [[EV_p060_note_39_detection_objective_001]], [[EV_p060_note_40_known_answer_test_001]], [[EV_p060_table_13_start_up_test_notes_001]], [[EV_p061_2_4_1_5_4_health_testing_alarms_001]], [[EV_p061_ccn_ptrng_health_alarms_001]], [[EV_p061_note_41_health_testing_alarms_001]], [[EV_p061_ptrng_15_001]], [[EV_p061_table_14_health_testing_alarms_notes_001]], [[EV_p062_2_4_1_6_1_ais_31_test_suite_001]], [[EV_p062_2_4_1_6_black_box_statistical_testing_001]], [[EV_p062_note_42_validation_conditions_001]], [[EV_p062_note_43_ais_31_test_suite_001]], [[EV_p062_note_44_evaluation_rules_001]], [[EV_p062_ptrng_16_001]], [[EV_p062_table_15_ais_31_testing_notes_001]], [[EV_p063_2_4_1_6_2_sp_800_90b_test_suite_001]], [[EV_p063_ccn_ptrng_blackbox_ais31_001]], [[EV_p063_ptrng_17_001]], [[EV_p063_table_16_sp_800_90b_test_suite_notes_001]], [[EV_p064_ccn_ptrng_blackbox_90b_001]], [[EV_p064_note_45_block_assessment_001]], [[EV_p064_note_46_restart_assessment_001]], [[EV_p066_3_1_objective_001]], [[EV_p066_3_2_ccn_hptrng_definition_001]], [[EV_p066_3_hybrid_physical_true_random_number_generators_001]], [[EV_p066_ccn_hptrng_001]], [[EV_p066_figure_2_ccn_hptrng_design_scheme_001]], [[EV_p067_3_3_inputs_001]], [[EV_p067_i_hptrng_001]], [[EV_p068_3_4_ccn_hptrng_evaluation_tasks_001]], [[EV_p068_ccn_hptrng_design_001]], [[EV_p068_ccn_hptrng_source_001]], [[EV_p069_ccn_hptrng_postprocessing_001]], [[EV_p069_table_17_evaluation_tests_defined_for_ccn_hptrng_requirements_001]], [[EV_p070_3_4_1_1_1_composite_design_001]], [[EV_p070_3_4_1_1_hptrng_design_001]], [[EV_p070_3_4_1_evaluation_tests_definition_001]], [[EV_p070_hptrng_01_001]], [[EV_p070_note_47_integration_evidence_001]], [[EV_p070_table_18_composite_design_notes_001]], [[EV_p071_3_4_1_2_1_ptrng_evaluation_001]], [[EV_p071_3_4_1_2_entropy_source_evaluation_001]], [[EV_p071_ccn_hptrng_design_compositedesign_001]], [[EV_p071_hptrng_02_001]], [[EV_p071_note_48_inner_ptrng_health_001]], [[EV_p071_table_19_ptrng_evaluation_notes_001]], [[EV_p072_3_4_1_3_1_drng_evaluation_001]], [[EV_p072_3_4_1_3_post_processing_evaluation_001]], [[EV_p072_ccn_hptrng_source_ptrng_001]], [[EV_p072_hptrng_03_001]], [[EV_p073_3_4_1_3_2_entropy_injection_001]], [[EV_p073_ccn_hptrng_postprocessing_drng_001]], [[EV_p073_hptrng_04_001]], [[EV_p073_note_49_compression_rate_001]], [[EV_p073_table_20_entropy_injection_notes_001]], [[EV_p074_ccn_hptrng_postprocessing_entropyinjection_001]], [[EV_p074_note_50_reseeding_option_001]], [[EV_p074_note_51_entropy_injection_justification_001]], [[EV_p076_4_1_objective_001]], [[EV_p076_4_2_ccn_nptrng_definition_001]], [[EV_p076_4_non_physical_true_random_number_generators_001]], [[EV_p076_ccn_nptrng_001]], [[EV_p077_figure_3_ccn_nptrng_design_scheme_001]], [[EV_p078_4_3_inputs_001]], [[EV_p078_i_imp_np_001]], [[EV_p078_i_tds_np_001]], [[EV_p079_i_ent_001]], [[EV_p079_i_ent_np_001]], [[EV_p079_i_health_np_001]], [[EV_p080_4_4_ccn_nptrng_evaluation_tasks_001]], [[EV_p080_i_test_np_001]], [[EV_p081_ccn_nptrng_blackbox_001]], [[EV_p081_ccn_nptrng_design_001]], [[EV_p081_ccn_nptrng_entropy_001]], [[EV_p081_ccn_nptrng_health_001]], [[EV_p082_table_21_evaluation_tests_defined_for_ccn_nptrng_requirements_001]], [[EV_p083_4_4_1_1_1_noise_sources_001]], [[EV_p083_4_4_1_1_design_review_001]], [[EV_p083_4_4_1_evaluation_tests_definition_001]], [[EV_p083_ccn_nptrng_design_sources_001]], [[EV_p083_note_52_noise_source_conditions_001]], [[EV_p083_nptrng_01_001]], [[EV_p083_table_22_noise_sources_notes_001]], [[EV_p084_4_4_1_1_2_entropy_pool_001]], [[EV_p084_note_53_entropy_counter_001]], [[EV_p084_nptrng_02_001]], [[EV_p084_table_23_entropy_pool_notes_001]], [[EV_p085_note_54_mixing_entropy_001]], [[EV_p085_note_55_ntg_1_4_001]], [[EV_p086_4_4_1_1_3_drng_component_001]], [[EV_p086_ccn_nptrng_design_entropypool_001]], [[EV_p086_note_56_fresh_entropy_001]], [[EV_p086_nptrng_03_001]], [[EV_p086_table_24_drng_component_notes_001]], [[EV_p087_4_4_1_2_1_heuristic_analysis_001]], [[EV_p087_4_4_1_2_entropy_estimation_001]], [[EV_p087_ccn_nptrng_design_drng_001]], [[EV_p087_note_57_unpredictability_justification_001]], [[EV_p087_nptrng_04_001]], [[EV_p087_table_25_heuristic_analysis_notes_001]], [[EV_p088_ccn_nptrng_entropy_heuristicanalysis_001]], [[EV_p088_jeproc_001]], [[EV_p088_note_58_heuristic_estimate_001]], [[EV_p088_note_59_rigor_requirement_001]], [[EV_p089_4_4_1_2_2_internal_random_numbers_entropy_001]], [[EV_p089_ccn_nptrng_entropy_internalentropy_001]], [[EV_p089_note_60_entropy_content_001]], [[EV_p089_nptrng_05_001]], [[EV_p089_table_26_entropy_estimation_notes_001]], [[EV_p090_4_4_1_3_1_continuous_tests_001]], [[EV_p090_4_4_1_3_health_testing_review_001]], [[EV_p090_note_61_continuous_tests_specifications_001]], [[EV_p090_nptrng_06_001]], [[EV_p090_table_27_continuous_test_notes_001]], [[EV_p091_ccn_nptrng_health_continuoustest_001]], [[EV_p091_note_62_failure_modes_001]], [[EV_p091_note_63_performance_justification_np_001]], [[EV_p092_4_4_1_3_2_start_up_test_001]], [[EV_p092_note_64_detection_objective_001]], [[EV_p092_note_65_start_up_test_specifications_001]], [[EV_p092_nptrng_07_001]], [[EV_p092_table_28_start_up_test_notes_001]], [[EV_p093_4_4_1_3_3_health_testing_alarms_001]], [[EV_p093_ccn_nptrng_health_startup_001]], [[EV_p093_note_66_known_answer_test_001]], [[EV_p093_note_67_health_testing_alarms_001]], [[EV_p093_nptrng_08_001]], [[EV_p093_table_29_health_testing_alarms_notes_001]], [[EV_p094_4_4_1_4_1_sp_800_90b_test_suite_001]], [[EV_p094_4_4_1_4_black_box_statistical_testing_001]], [[EV_p094_ccn_nptrng_health_alarms_001]], [[EV_p094_nptrng_09_001]], [[EV_p095_note_68_block_assessment_001]], [[EV_p095_note_69_restart_assessment_001]], [[EV_p095_table_30_sp_800_90b_test_suite_notes_001]], [[EV_p097_5_1_objective_001]], [[EV_p097_5_2_ccn_drng_definition_001]], [[EV_p097_5_deterministic_random_number_generators_001]], [[EV_p097_ais_20_001]], [[EV_p097_ccn_drng_001]], [[EV_p097_figure_4_ccn_drng_design_scheme_001]], [[EV_p098_5_3_inputs_001]], [[EV_p098_i_vq_drng_001]], [[EV_p099_5_4_ccn_drng_evaluation_tasks_001]], [[EV_p099_i_90a_001]], [[EV_p099_i_imp_drng_001]], [[EV_p100_ccn_drng_algorithmic_001]], [[EV_p100_ccn_drng_entropy_001]], [[EV_p100_ccn_drng_implementation_001]], [[EV_p102_5_4_1_1_1_cryptographic_evaluation_001]], [[EV_p102_5_4_1_1_drng_implementation_001]], [[EV_p102_5_4_1_evaluation_tests_definition_001]], [[EV_p102_drng_01_001]], [[EV_p102_table_31_evaluation_tests_defined_for_ccn_drng_requirements_001]], [[EV_p102_table_32_cryptographic_evaluation_notes_001]], [[EV_p103_5_4_1_2_1_entropy_source_verification_001]], [[EV_p103_5_4_1_2_entropy_acquisition_evaluation_001]], [[EV_p103_ccn_drng_entropy_source_001]], [[EV_p103_ccn_drng_implementation_memec_001]], [[EV_p103_drng_02_001]], [[EV_p103_note_70_self_tests_001]], [[EV_p104_5_4_1_2_2_seeding_procedure_001]], [[EV_p104_drng_03_001]], [[EV_p104_note_71_drg_3_4_001]], [[EV_p104_note_72_seeding_evidence_001]], [[EV_p104_table_33_seeding_procedure_notes_001]], [[EV_p105_5_4_1_2_3_reseeding_procedure_001]], [[EV_p105_ccn_drng_entropy_seeding_001]], [[EV_p105_drng_04_001]], [[EV_p105_note_73_reseeding_evidence_001]], [[EV_p105_table_34_reseeding_procedure_notes_001]], [[EV_p106_5_4_1_3_1_hash_based_drbgs_001]], [[EV_p106_5_4_1_3_algorithmic_security_properties_001]], [[EV_p106_ccn_drng_entropy_reseeding_001]], [[EV_p107_5_4_1_3_2_drng_formal_model_001]], [[EV_p107_ccn_drng_algorithmic_90a_001]], [[EV_p107_drng_05_001]], [[EV_p107_drng_06_001]], [[EV_p107_note_74_algorithmic_structure_formal_model_001]], [[EV_p107_table_35_drng_formal_model_notes_001]], [[EV_p108_5_4_1_3_3_request_length_001]], [[EV_p108_ccn_drng_algorithmic_formalmodel_001]], [[EV_p108_note_75_seeding_and_reseeding_formal_model_001]], [[EV_p108_note_76_parameters_001]], [[EV_p108_note_77_link_to_implementation_001]], [[EV_p109_5_4_1_3_4_effective_internal_state_001]], [[EV_p109_ccn_drng_algorithmic_drg_3_2_001]], [[EV_p109_drng_07_001]], [[EV_p109_drng_08_001]], [[EV_p109_note_78_request_counter_001]], [[EV_p109_note_79_zeroize_non_output_bits_001]], [[EV_p109_table_36_request_length_notes_001]], [[EV_p109_table_37_effective_internal_state_notes_001]], [[EV_p110_5_4_1_3_5_forward_secrecy_001]], [[EV_p110_ccn_drng_algorithmic_drg_3_3_001]], [[EV_p110_drng_09_001]], [[EV_p110_note_80_attacker_assumption_1_001]], [[EV_p110_note_81_algorithmic_properties_1_001]], [[EV_p110_table_38_forward_secrecy_notes_001]], [[EV_p111_5_4_1_3_6_backward_secrecy_001]], [[EV_p111_ccn_drng_algorithmic_drg_3_5_001]], [[EV_p111_drng_10_001]], [[EV_p111_note_82_attacker_assumption_2_001]], [[EV_p111_note_83_security_strength_001]], [[EV_p111_table_39_backward_secrecy_notes_001]], [[EV_p112_5_4_1_3_7_enhanced_backward_secrecy_001]], [[EV_p112_ccn_drng_algorithmic_drg_3_6_001]], [[EV_p112_drng_11_001]], [[EV_p112_note_84_algorithmic_properties_2_001]], [[EV_p112_note_85_attacker_assumption_3_001]], [[EV_p112_table_40_enhanced_backward_secrecy_notes_001]], [[EV_p113_5_4_1_3_8_additional_input_001]], [[EV_p113_ccn_drng_algorithmic_drg_3_7_001]], [[EV_p113_drng_12_001]], [[EV_p113_note_86_one_way_function_001]], [[EV_p114_5_4_1_3_10_statistical_inconspicuousness_001]], [[EV_p114_5_4_1_3_9_drng_functions_001]], [[EV_p114_ccn_drng_algorithmic_drg_3_8_001]], [[EV_p114_ccn_drng_algorithmic_drg_3_9_001]], [[EV_p114_drng_13_001]], [[EV_p114_drng_14_001]], [[EV_p114_note_87_justification_001]], [[EV_p114_table_41_additional_input_notes_001]], [[EV_p114_table_42_statistical_inconspicuousness_notes_001]], [[EV_p115_5_4_1_3_11_security_strength_001]], [[EV_p115_ccn_drng_algorithmic_drg_3_10_001]], [[EV_p115_ccn_drng_algorithmic_securitystrength_001]], [[EV_p115_drng_15_001]], [[EV_p116_6_1_objective_001]], [[EV_p116_6_2_ccn_edrng_definition_001]], [[EV_p116_6_enhanced_deterministic_random_number_generators_001]], [[EV_p116_ccn_edrng_001]], [[EV_p116_figure_5_ccn_edrng_design_scheme_001]], [[EV_p117_6_3_inputs_001]], [[EV_p117_6_4_ccn_edrng_evaluation_tasks_001]], [[EV_p117_ccn_edrng_entropy_001]], [[EV_p117_ccn_edrng_implementation_001]], [[EV_p118_ccn_edrng_algorithmic_001]], [[EV_p119_table_43_evaluation_tests_defined_for_ccn_edrng_requirements_001]], [[EV_p120_6_4_1_1_1_cryptographic_evaluation_001]], [[EV_p120_6_4_1_1_edrng_implementation_001]], [[EV_p120_6_4_1_evaluation_tests_definition_001]], [[EV_p120_ccn_edrng_implementation_memec_001]], [[EV_p120_ccn_stic_221_001]], [[EV_p120_edrng_01_001]], [[EV_p120_table_44_cryptographic_evaluation_notes_001]], [[EV_p121_6_4_1_2_1_entropy_source_verification_001]], [[EV_p121_6_4_1_2_2_seeding_procedure_001]], [[EV_p121_6_4_1_2_entropy_acquisition_evaluation_001]], [[EV_p121_ccn_edrng_entropy_seeding_001]], [[EV_p121_ccn_edrng_entropy_source_001]], [[EV_p121_edrng_02_001]], [[EV_p121_edrng_03_001]], [[EV_p121_table_45_seeding_procedure_notes_001]], [[EV_p122_6_4_1_2_3_reseeding_procedure_001]], [[EV_p122_6_4_1_3_algorithmic_security_properties_001]], [[EV_p122_ccn_edrng_entropy_reseeding_001]], [[EV_p122_edrng_04_001]], [[EV_p122_table_46_reseeding_procedure_notes_001]], [[EV_p123_6_4_1_3_1_hash_based_drbgs_001]], [[EV_p123_ccn_edrng_algorithmic_90a_001]], [[EV_p123_edrng_05_001]], [[EV_p124_6_4_1_3_2_drng_formal_model_001]], [[EV_p124_6_4_1_3_3_request_length_001]], [[EV_p124_ccn_edrng_algorithmic_formalmodel_001]], [[EV_p124_edrng_06_001]], [[EV_p124_edrng_07_001]], [[EV_p124_table_47_drng_formal_model_notes_001]], [[EV_p125_6_4_1_3_4_effective_internal_state_001]], [[EV_p125_6_4_1_3_5_forward_secrecy_001]], [[EV_p125_ccn_edrng_algorithmic_drg_3_2_001]], [[EV_p125_ccn_edrng_algorithmic_drg_3_3_001]], [[EV_p125_edrng_08_001]], [[EV_p125_table_48_request_length_notes_001]], [[EV_p125_table_49_effective_internal_state_notes_001]], [[EV_p126_6_4_1_3_6_backward_secrecy_001]], [[EV_p126_ccn_edrng_algorithmic_drg_3_5_001]], [[EV_p126_ccn_edrng_algorithmic_drg_3_6_001]], [[EV_p126_edrng_09_001]], [[EV_p126_edrng_10_001]], [[EV_p126_table_50_forward_secrecy_notes_001]], [[EV_p126_table_51_backward_secrecy_notes_001]], [[EV_p127_6_4_1_3_7_enhanced_backward_secrecy_001]], [[EV_p127_6_4_1_3_8_additional_input_001]], [[EV_p127_ccn_edrng_algorithmic_drg_3_7_001]], [[EV_p127_edrng_11_001]], [[EV_p127_edrng_12_001]], [[EV_p127_table_52_enhanced_backward_secrecy_notes_001]], [[EV_p128_6_4_1_3_10_enhanced_forward_secrecy_001]], [[EV_p128_6_4_1_3_9_drng_functions_001]], [[EV_p128_ccn_edrng_algorithmic_drg_3_8_001]], [[EV_p128_edrng_13_001]], [[EV_p128_edrng_14_001]], [[EV_p128_table_53_additional_input_notes_001]], [[EV_p129_6_4_1_3_11_statistical_inconspicuousness_001]], [[EV_p129_ccn_edrng_algorithmic_drg_4_10_001]], [[EV_p129_edrng_15_001]], [[EV_p129_note_88_drg_4_10_001]], [[EV_p129_table_54_enhanced_forward_secrecy_notes_001]], [[EV_p129_table_55_statistical_inconspicuousness_notes_001]], [[EV_p130_6_4_1_3_12_security_strength_001]], [[EV_p130_ccn_edrng_algorithmic_drg_3_10_001]], [[EV_p130_ccn_edrng_algorithmic_security_strength_001]], [[EV_p130_edrng_16_001]], [[EV_p131_7_1_ccn_ptrng_evaluation_tasks_001]], [[EV_p131_7_annex_a_traceability_of_evaluation_tasks_001]], [[EV_p131_annex_a_traceability_of_evaluation_tasks_001]], [[EV_p133_table_56_summary_of_ccn_ptrng_evaluation_tasks_001]], [[EV_p134_7_2_ccn_hptrng_evaluation_tasks_001]], [[EV_p134_table_57_summary_of_ccn_hptrng_evaluation_tasks_001]], [[EV_p135_7_3_ccn_nptrng_evaluation_tasks_001]], [[EV_p136_table_58_summary_of_ccn_nptrng_evaluation_tasks_001]], [[EV_p137_7_4_ccn_drng_evaluation_tasks_001]], [[EV_p138_table_59_summary_of_ccn_drng_evaluation_tasks_001]], [[EV_p139_7_5_ccn_edrng_evaluation_tasks_001]], [[EV_p140_table_60_summary_of_ccn_edrng_evaluation_tasks_001]], [[EV_p141_8_references_001]], [[EV_p141_ccn_mega_ev_001]]
+- Related concepts: None recorded.
+- Required by: None recorded.
+- Inputs: None recorded.
+- Tasks: None recorded.
+- Tests: None recorded.
+- Standards: None recorded.
+- Evidence: [[EV_p001_mega_pdf_001]]
+
+## Evidence
+- Pages 1 to 143: Random Generators Evaluation Methodology (MEGA), CCN-STIC 2110, November 2025.
+- Evidence notes: [[EV_p001_mega_pdf_001]]
+
+## Notes
+- Status: `grounded`
+- Needs review: `false`
+- Explicit relations verified: `true`
+
+## Outgoing edges
+- `defines` -> [[MEGA]]
+- `evidenced_by` -> [[EV_p001_mega_pdf_001]]
+- `includes` -> [[EV_p001_mega_pdf_001]]
+- `includes` -> [[EV_p001_set_a_bad_001]]
+- `includes` -> [[EV_p001_set_a_good_001]]
+- `includes` -> [[EV_p001_set_a_real_001]]
+- `includes` -> [[EV_p008_1_1_objective_001]]
+- `includes` -> [[EV_p008_1_2_structure_of_the_document_001]]
+- `includes` -> [[EV_p008_1_introduction_001]]
+- `includes` -> [[EV_p008_ccn_memec_001]]
+- `includes` -> [[EV_p008_mega_001]]
+- `includes` -> [[EV_p008_sp_800_90a_001]]
+- `includes` -> [[EV_p008_sp_800_90b_001]]
+- `includes` -> [[EV_p008_sp_800_90c_001]]
+- `includes` -> [[EV_p009_post_processing_component_001]]
+- `includes` -> [[EV_p010_1_3_evaluation_process_001]]
+- `includes` -> [[EV_p011_1_4_glossary_001]]
+- `includes` -> [[EV_p011_additional_input_001]]
+- `includes` -> [[EV_p011_analog_noise_source_001]]
+- `includes` -> [[EV_p011_backward_secrecy_001]]
+- `includes` -> [[EV_p011_compression_rate_001]]
+- `includes` -> [[EV_p011_computational_effort_001]]
+- `includes` -> [[EV_p011_computational_power_001]]
+- `includes` -> [[EV_p011_computational_security_001]]
+- `includes` -> [[EV_p011_internal_random_numbers_001]]
+- `includes` -> [[EV_p012_conceptual_atomicity_001]]
+- `includes` -> [[EV_p012_continuous_test_001]]
+- `includes` -> [[EV_p012_digitizer_001]]
+- `includes` -> [[EV_p012_drng_formal_model_001]]
+- `includes` -> [[EV_p012_fcrng_001]]
+- `includes` -> [[EV_p012_health_tests_001]]
+- `includes` -> [[EV_p013_effective_internal_state_001]]
+- `includes` -> [[EV_p013_enhanced_backward_secrecy_001]]
+- `includes` -> [[EV_p013_enhanced_forward_secrecy_001]]
+- `includes` -> [[EV_p013_entropy_counter_001]]
+- `includes` -> [[EV_p014_entropy_pool_001]]
+- `includes` -> [[EV_p014_environmental_conditions_001]]
+- `includes` -> [[EV_p014_forward_secrecy_001]]
+- `includes` -> [[EV_p014_fresh_entropy_001]]
+- `includes` -> [[EV_p014_non_physical_noise_source_001]]
+- `includes` -> [[EV_p015_global_deterministic_noise_component_001]]
+- `includes` -> [[EV_p015_granularity_level_001]]
+- `includes` -> [[EV_p015_heuristic_analysis_001]]
+- `includes` -> [[EV_p016_high_entropy_additional_input_001]]
+- `includes` -> [[EV_p016_ideal_rng_001]]
+- `includes` -> [[EV_p016_initial_internal_state_001]]
+- `includes` -> [[EV_p016_instantiate_a_drng_001]]
+- `includes` -> [[EV_p016_intermediate_random_number_001]]
+- `includes` -> [[EV_p016_intermediate_random_numbers_001]]
+- `includes` -> [[EV_p016_internal_random_number_001]]
+- `includes` -> [[EV_p017_internal_state_001]]
+- `includes` -> [[EV_p017_life_cycle_of_a_drng_instance_001]]
+- `includes` -> [[EV_p017_min_entropy_per_internal_random_number_bit_001]]
+- `includes` -> [[EV_p017_min_entropy_per_raw_random_number_bit_001]]
+- `includes` -> [[EV_p017_mixing_function_001]]
+- `includes` -> [[EV_p017_noise_source_001]]
+- `includes` -> [[EV_p018_online_test_001]]
+- `includes` -> [[EV_p019_operational_conditions_001]]
+- `includes` -> [[EV_p019_operational_environment_001]]
+- `includes` -> [[EV_p019_output_function_001]]
+- `includes` -> [[EV_p020_personalization_string_001]]
+- `includes` -> [[EV_p020_pseudo_random_bits_001]]
+- `includes` -> [[EV_p020_raw_random_numbers_001]]
+- `includes` -> [[EV_p020_raw_random_signal_001]]
+- `includes` -> [[EV_p020_real_data_001]]
+- `includes` -> [[EV_p020_request_001]]
+- `includes` -> [[EV_p020_reseeding_procedure_001]]
+- `includes` -> [[EV_p021_a_bad_001]]
+- `includes` -> [[EV_p021_security_strength_001]]
+- `includes` -> [[EV_p021_seed_001]]
+- `includes` -> [[EV_p021_seed_entropy_001]]
+- `includes` -> [[EV_p021_seed_material_001]]
+- `includes` -> [[EV_p021_seeding_procedure_001]]
+- `includes` -> [[EV_p021_seedlife_001]]
+- `includes` -> [[EV_p021_self_test_known_answer_tests_self_test_kats_001]]
+- `includes` -> [[EV_p022_a_good_001]]
+- `includes` -> [[EV_p022_a_real_001]]
+- `includes` -> [[EV_p022_start_up_test_001]]
+- `includes` -> [[EV_p022_state_transition_function_001]]
+- `includes` -> [[EV_p022_statistical_inconspicuousness_001]]
+- `includes` -> [[EV_p022_stochastic_model_001]]
+- `includes` -> [[EV_p023_analog_stochastic_model_001]]
+- `includes` -> [[EV_p023_digital_stochastic_model_001]]
+- `includes` -> [[EV_p024_ais_31_001]]
+- `includes` -> [[EV_p024_failure_mode_analysis_001]]
+- `includes` -> [[EV_p024_time_local_stationary_001]]
+- `includes` -> [[EV_p024_total_failure_test_001]]
+- `includes` -> [[EV_p024_truly_random_noise_component_001]]
+- `includes` -> [[EV_p025_with_memory_001]]
+- `includes` -> [[EV_p026_2_1_objective_001]]
+- `includes` -> [[EV_p026_2_2_ccn_ptrng_definition_001]]
+- `includes` -> [[EV_p026_2_physical_true_random_number_generators_001]]
+- `includes` -> [[EV_p026_ccn_ptrng_001]]
+- `includes` -> [[EV_p026_figure_1_ccn_ptrng_design_scheme_001]]
+- `includes` -> [[EV_p028_2_3_inputs_001]]
+- `includes` -> [[EV_p029_i_imp_001]]
+- `includes` -> [[EV_p029_i_sm_001]]
+- `includes` -> [[EV_p029_i_tds_001]]
+- `includes` -> [[EV_p030_i_irn_001]]
+- `includes` -> [[EV_p030_i_val_001]]
+- `includes` -> [[EV_p031_i_health_001]]
+- `includes` -> [[EV_p031_i_test_001]]
+- `includes` -> [[EV_p032_2_4_ccn_ptrng_evaluation_tasks_001]]
+- `includes` -> [[EV_p032_ccn_ptrng_conditioning_001]]
+- `includes` -> [[EV_p032_ccn_ptrng_design_001]]
+- `includes` -> [[EV_p032_ccn_ptrng_model_001]]
+- `includes` -> [[EV_p032_ccn_ptrng_modelval_001]]
+- `includes` -> [[EV_p033_ccn_ptrng_blackbox_001]]
+- `includes` -> [[EV_p033_ccn_ptrng_health_001]]
+- `includes` -> [[EV_p034_table_1_evaluation_tests_defined_for_ccn_ptrng_requirements_001]]
+- `includes` -> [[EV_p035_2_4_1_1_1_functional_design_review_001]]
+- `includes` -> [[EV_p035_2_4_1_1_ptrng_design_001]]
+- `includes` -> [[EV_p035_2_4_1_evaluation_tests_definition_001]]
+- `includes` -> [[EV_p035_note_1_functional_design_description_001]]
+- `includes` -> [[EV_p035_ptrng_01_001]]
+- `includes` -> [[EV_p035_table_2_functional_design_review_notes_001]]
+- `includes` -> [[EV_p036_health_tests_block_001]]
+- `includes` -> [[EV_p036_note_2_analog_noise_source_001]]
+- `includes` -> [[EV_p036_note_3_digitizer_001]]
+- `includes` -> [[EV_p036_note_4_post_processing_block_001]]
+- `includes` -> [[EV_p036_note_5_health_tests_block_001]]
+- `includes` -> [[EV_p036_post_processing_block_001]]
+- `includes` -> [[EV_p037_2_4_1_1_2_hardware_design_review_001]]
+- `includes` -> [[EV_p037_ccn_ptrng_design_blockdesign_001]]
+- `includes` -> [[EV_p037_note_6_interfaces_identification_001]]
+- `includes` -> [[EV_p037_ptrng_02_001]]
+- `includes` -> [[EV_p038_2_4_1_2_1_analog_stochastic_model_001]]
+- `includes` -> [[EV_p038_2_4_1_2_stochastic_model_analysis_001]]
+- `includes` -> [[EV_p038_ccn_ptrng_design_hwdesign_001]]
+- `includes` -> [[EV_p038_note_7_physical_phenomenon_001]]
+- `includes` -> [[EV_p038_ptrng_03_001]]
+- `includes` -> [[EV_p038_table_3_analog_stochastic_model_notes_001]]
+- `includes` -> [[EV_p039_note_8_deterministic_noise_001]]
+- `includes` -> [[EV_p039_note_9_analog_stochastic_model_definition_001]]
+- `includes` -> [[EV_p040_ccn_ptrng_model_analogmodel_001]]
+- `includes` -> [[EV_p040_note_10_assumptions_001]]
+- `includes` -> [[EV_p041_2_4_1_2_2_digital_stochastic_model_001]]
+- `includes` -> [[EV_p041_note_11_digitization_function_001]]
+- `includes` -> [[EV_p041_ptrng_04_001]]
+- `includes` -> [[EV_p041_table_4_digital_stochastic_model_notes_001]]
+- `includes` -> [[EV_p042_note_12_digital_stochastic_model_definition_001]]
+- `includes` -> [[EV_p042_note_13_auxiliary_processes_001]]
+- `includes` -> [[EV_p043_ccn_ptrng_model_digitalmodel_001]]
+- `includes` -> [[EV_p043_note_14_avoiding_post_processing_001]]
+- `includes` -> [[EV_p043_note_15_ptg_2_1_001]]
+- `includes` -> [[EV_p044_2_4_1_2_3_raw_entropy_estimation_method_001]]
+- `includes` -> [[EV_p044_ptrng_05_001]]
+- `includes` -> [[EV_p045_ccn_ptrng_model_modelentropy_001]]
+- `includes` -> [[EV_p045_note_16_entropy_bound_formulation_001]]
+- `includes` -> [[EV_p045_note_17_entropy_bound_computation_001]]
+- `includes` -> [[EV_p045_table_5_raw_entropy_estimation_method_notes_001]]
+- `includes` -> [[EV_p046_2_4_1_2_4_parameter_sets_definition_001]]
+- `includes` -> [[EV_p046_ccn_ptrng_model_parametersets_001]]
+- `includes` -> [[EV_p046_note_18_good_parameters_001]]
+- `includes` -> [[EV_p046_ptrng_06_001]]
+- `includes` -> [[EV_p046_table_6_parameter_sets_definition_notes_001]]
+- `includes` -> [[EV_p047_2_4_1_3_stochastic_model_validation_001]]
+- `includes` -> [[EV_p047_note_19_validation_conditions_001]]
+- `includes` -> [[EV_p048_2_4_1_3_1_stochastic_model_assumptions_validation_001]]
+- `includes` -> [[EV_p048_note_20_pre_silicon_design_validation_001]]
+- `includes` -> [[EV_p048_note_21_analog_model_assumptions_001]]
+- `includes` -> [[EV_p048_ptrng_07_001]]
+- `includes` -> [[EV_p048_table_7_validation_of_assumptions_notes_001]]
+- `includes` -> [[EV_p049_2_4_1_3_2_physical_parameters_estimation_001]]
+- `includes` -> [[EV_p049_ccn_ptrng_modelval_assumptions_001]]
+- `includes` -> [[EV_p049_note_22_ptg_2_1_validation_001]]
+- `includes` -> [[EV_p049_ptrng_08_001]]
+- `includes` -> [[EV_p050_note_23_noise_component_separation_001]]
+- `includes` -> [[EV_p050_note_24_estimation_methods_001]]
+- `includes` -> [[EV_p050_table_8_parameter_estimation_notes_001]]
+- `includes` -> [[EV_p051_2_4_1_3_3_modeled_entropy_claim_001]]
+- `includes` -> [[EV_p051_ccn_ptrng_modelval_parameterestimation_001]]
+- `includes` -> [[EV_p051_note_25_real_parameters_001]]
+- `includes` -> [[EV_p051_ptrng_09_001]]
+- `includes` -> [[EV_p052_2_4_1_4_post_processing_evaluation_001]]
+- `includes` -> [[EV_p052_ccn_ptrng_modelval_entropyvalidation_001]]
+- `includes` -> [[EV_p052_note_26_prediction_estimate_001]]
+- `includes` -> [[EV_p052_table_9_modeled_entropy_claim_notes_001]]
+- `includes` -> [[EV_p053_2_4_1_4_1_internal_random_numbers_entropy_001]]
+- `includes` -> [[EV_p053_note_27_ptg_2_2_001]]
+- `includes` -> [[EV_p053_note_28_post_processing_types_001]]
+- `includes` -> [[EV_p053_ptrng_10_001]]
+- `includes` -> [[EV_p053_table_10_internal_random_numbers_entropy_notes_001]]
+- `includes` -> [[EV_p054_note_29_algorithmic_post_processing_001]]
+- `includes` -> [[EV_p054_note_30_cryptographic_post_processing_001]]
+- `includes` -> [[EV_p055_2_4_1_4_2_post_processing_conformity_001]]
+- `includes` -> [[EV_p055_ccn_ptrng_conditioning_conformity_001]]
+- `includes` -> [[EV_p055_ccn_ptrng_conditioning_internalentropy_001]]
+- `includes` -> [[EV_p055_ptrng_11_001]]
+- `includes` -> [[EV_p056_2_4_1_5_1_online_test_001]]
+- `includes` -> [[EV_p056_2_4_1_5_health_testing_review_001]]
+- `includes` -> [[EV_p056_note_31_tailored_to_the_stochastic_model_001]]
+- `includes` -> [[EV_p056_ptrng_12_001]]
+- `includes` -> [[EV_p056_table_11_online_test_notes_001]]
+- `includes` -> [[EV_p057_note_32_performance_justification_001]]
+- `includes` -> [[EV_p057_note_33_testing_real_parameters_001]]
+- `includes` -> [[EV_p057_note_34_sufficiently_soon_001]]
+- `includes` -> [[EV_p058_2_4_1_5_2_total_failure_test_001]]
+- `includes` -> [[EV_p058_ccn_ptrng_health_onlinetest_001]]
+- `includes` -> [[EV_p058_note_35_immediate_detection_001]]
+- `includes` -> [[EV_p058_ptrng_13_001]]
+- `includes` -> [[EV_p058_table_12_total_failure_test_notes_001]]
+- `includes` -> [[EV_p059_2_4_1_5_3_start_up_test_001]]
+- `includes` -> [[EV_p059_ccn_ptrng_health_totalfailure_001]]
+- `includes` -> [[EV_p059_note_36_failure_modes_001]]
+- `includes` -> [[EV_p059_note_37_implementation_001]]
+- `includes` -> [[EV_p059_ptrng_14_001]]
+- `includes` -> [[EV_p060_ccn_ptrng_health_startup_001]]
+- `includes` -> [[EV_p060_note_38_warm_up_001]]
+- `includes` -> [[EV_p060_note_39_detection_objective_001]]
+- `includes` -> [[EV_p060_note_40_known_answer_test_001]]
+- `includes` -> [[EV_p060_table_13_start_up_test_notes_001]]
+- `includes` -> [[EV_p061_2_4_1_5_4_health_testing_alarms_001]]
+- `includes` -> [[EV_p061_ccn_ptrng_health_alarms_001]]
+- `includes` -> [[EV_p061_note_41_health_testing_alarms_001]]
+- `includes` -> [[EV_p061_ptrng_15_001]]
+- `includes` -> [[EV_p061_table_14_health_testing_alarms_notes_001]]
+- `includes` -> [[EV_p062_2_4_1_6_1_ais_31_test_suite_001]]
+- `includes` -> [[EV_p062_2_4_1_6_black_box_statistical_testing_001]]
+- `includes` -> [[EV_p062_note_42_validation_conditions_001]]
+- `includes` -> [[EV_p062_note_43_ais_31_test_suite_001]]
+- `includes` -> [[EV_p062_note_44_evaluation_rules_001]]
+- `includes` -> [[EV_p062_ptrng_16_001]]
+- `includes` -> [[EV_p062_table_15_ais_31_testing_notes_001]]
+- `includes` -> [[EV_p063_2_4_1_6_2_sp_800_90b_test_suite_001]]
+- `includes` -> [[EV_p063_ccn_ptrng_blackbox_ais31_001]]
+- `includes` -> [[EV_p063_ptrng_17_001]]
+- `includes` -> [[EV_p063_table_16_sp_800_90b_test_suite_notes_001]]
+- `includes` -> [[EV_p064_ccn_ptrng_blackbox_90b_001]]
+- `includes` -> [[EV_p064_note_45_block_assessment_001]]
+- `includes` -> [[EV_p064_note_46_restart_assessment_001]]
+- `includes` -> [[EV_p066_3_1_objective_001]]
+- `includes` -> [[EV_p066_3_2_ccn_hptrng_definition_001]]
+- `includes` -> [[EV_p066_3_hybrid_physical_true_random_number_generators_001]]
+- `includes` -> [[EV_p066_ccn_hptrng_001]]
+- `includes` -> [[EV_p066_figure_2_ccn_hptrng_design_scheme_001]]
+- `includes` -> [[EV_p067_3_3_inputs_001]]
+- `includes` -> [[EV_p067_i_hptrng_001]]
+- `includes` -> [[EV_p068_3_4_ccn_hptrng_evaluation_tasks_001]]
+- `includes` -> [[EV_p068_ccn_hptrng_design_001]]
+- `includes` -> [[EV_p068_ccn_hptrng_source_001]]
+- `includes` -> [[EV_p069_ccn_hptrng_postprocessing_001]]
+- `includes` -> [[EV_p069_table_17_evaluation_tests_defined_for_ccn_hptrng_requirements_001]]
+- `includes` -> [[EV_p070_3_4_1_1_1_composite_design_001]]
+- `includes` -> [[EV_p070_3_4_1_1_hptrng_design_001]]
+- `includes` -> [[EV_p070_3_4_1_evaluation_tests_definition_001]]
+- `includes` -> [[EV_p070_hptrng_01_001]]
+- `includes` -> [[EV_p070_note_47_integration_evidence_001]]
+- `includes` -> [[EV_p070_table_18_composite_design_notes_001]]
+- `includes` -> [[EV_p071_3_4_1_2_1_ptrng_evaluation_001]]
+- `includes` -> [[EV_p071_3_4_1_2_entropy_source_evaluation_001]]
+- `includes` -> [[EV_p071_ccn_hptrng_design_compositedesign_001]]
+- `includes` -> [[EV_p071_hptrng_02_001]]
+- `includes` -> [[EV_p071_note_48_inner_ptrng_health_001]]
+- `includes` -> [[EV_p071_table_19_ptrng_evaluation_notes_001]]
+- `includes` -> [[EV_p072_3_4_1_3_1_drng_evaluation_001]]
+- `includes` -> [[EV_p072_3_4_1_3_post_processing_evaluation_001]]
+- `includes` -> [[EV_p072_ccn_hptrng_source_ptrng_001]]
+- `includes` -> [[EV_p072_hptrng_03_001]]
+- `includes` -> [[EV_p073_3_4_1_3_2_entropy_injection_001]]
+- `includes` -> [[EV_p073_ccn_hptrng_postprocessing_drng_001]]
+- `includes` -> [[EV_p073_hptrng_04_001]]
+- `includes` -> [[EV_p073_note_49_compression_rate_001]]
+- `includes` -> [[EV_p073_table_20_entropy_injection_notes_001]]
+- `includes` -> [[EV_p074_ccn_hptrng_postprocessing_entropyinjection_001]]
+- `includes` -> [[EV_p074_note_50_reseeding_option_001]]
+- `includes` -> [[EV_p074_note_51_entropy_injection_justification_001]]
+- `includes` -> [[EV_p076_4_1_objective_001]]
+- `includes` -> [[EV_p076_4_2_ccn_nptrng_definition_001]]
+- `includes` -> [[EV_p076_4_non_physical_true_random_number_generators_001]]
+- `includes` -> [[EV_p076_ccn_nptrng_001]]
+- `includes` -> [[EV_p077_figure_3_ccn_nptrng_design_scheme_001]]
+- `includes` -> [[EV_p078_4_3_inputs_001]]
+- `includes` -> [[EV_p078_i_imp_np_001]]
+- `includes` -> [[EV_p078_i_tds_np_001]]
+- `includes` -> [[EV_p079_i_ent_001]]
+- `includes` -> [[EV_p079_i_ent_np_001]]
+- `includes` -> [[EV_p079_i_health_np_001]]
+- `includes` -> [[EV_p080_4_4_ccn_nptrng_evaluation_tasks_001]]
+- `includes` -> [[EV_p080_i_test_np_001]]
+- `includes` -> [[EV_p081_ccn_nptrng_blackbox_001]]
+- `includes` -> [[EV_p081_ccn_nptrng_design_001]]
+- `includes` -> [[EV_p081_ccn_nptrng_entropy_001]]
+- `includes` -> [[EV_p081_ccn_nptrng_health_001]]
+- `includes` -> [[EV_p082_table_21_evaluation_tests_defined_for_ccn_nptrng_requirements_001]]
+- `includes` -> [[EV_p083_4_4_1_1_1_noise_sources_001]]
+- `includes` -> [[EV_p083_4_4_1_1_design_review_001]]
+- `includes` -> [[EV_p083_4_4_1_evaluation_tests_definition_001]]
+- `includes` -> [[EV_p083_ccn_nptrng_design_sources_001]]
+- `includes` -> [[EV_p083_note_52_noise_source_conditions_001]]
+- `includes` -> [[EV_p083_nptrng_01_001]]
+- `includes` -> [[EV_p083_table_22_noise_sources_notes_001]]
+- `includes` -> [[EV_p084_4_4_1_1_2_entropy_pool_001]]
+- `includes` -> [[EV_p084_note_53_entropy_counter_001]]
+- `includes` -> [[EV_p084_nptrng_02_001]]
+- `includes` -> [[EV_p084_table_23_entropy_pool_notes_001]]
+- `includes` -> [[EV_p085_note_54_mixing_entropy_001]]
+- `includes` -> [[EV_p085_note_55_ntg_1_4_001]]
+- `includes` -> [[EV_p086_4_4_1_1_3_drng_component_001]]
+- `includes` -> [[EV_p086_ccn_nptrng_design_entropypool_001]]
+- `includes` -> [[EV_p086_note_56_fresh_entropy_001]]
+- `includes` -> [[EV_p086_nptrng_03_001]]
+- `includes` -> [[EV_p086_table_24_drng_component_notes_001]]
+- `includes` -> [[EV_p087_4_4_1_2_1_heuristic_analysis_001]]
+- `includes` -> [[EV_p087_4_4_1_2_entropy_estimation_001]]
+- `includes` -> [[EV_p087_ccn_nptrng_design_drng_001]]
+- `includes` -> [[EV_p087_note_57_unpredictability_justification_001]]
+- `includes` -> [[EV_p087_nptrng_04_001]]
+- `includes` -> [[EV_p087_table_25_heuristic_analysis_notes_001]]
+- `includes` -> [[EV_p088_ccn_nptrng_entropy_heuristicanalysis_001]]
+- `includes` -> [[EV_p088_jeproc_001]]
+- `includes` -> [[EV_p088_note_58_heuristic_estimate_001]]
+- `includes` -> [[EV_p088_note_59_rigor_requirement_001]]
+- `includes` -> [[EV_p089_4_4_1_2_2_internal_random_numbers_entropy_001]]
+- `includes` -> [[EV_p089_ccn_nptrng_entropy_internalentropy_001]]
+- `includes` -> [[EV_p089_note_60_entropy_content_001]]
+- `includes` -> [[EV_p089_nptrng_05_001]]
+- `includes` -> [[EV_p089_table_26_entropy_estimation_notes_001]]
+- `includes` -> [[EV_p090_4_4_1_3_1_continuous_tests_001]]
+- `includes` -> [[EV_p090_4_4_1_3_health_testing_review_001]]
+- `includes` -> [[EV_p090_note_61_continuous_tests_specifications_001]]
+- `includes` -> [[EV_p090_nptrng_06_001]]
+- `includes` -> [[EV_p090_table_27_continuous_test_notes_001]]
+- `includes` -> [[EV_p091_ccn_nptrng_health_continuoustest_001]]
+- `includes` -> [[EV_p091_note_62_failure_modes_001]]
+- `includes` -> [[EV_p091_note_63_performance_justification_np_001]]
+- `includes` -> [[EV_p092_4_4_1_3_2_start_up_test_001]]
+- `includes` -> [[EV_p092_note_64_detection_objective_001]]
+- `includes` -> [[EV_p092_note_65_start_up_test_specifications_001]]
+- `includes` -> [[EV_p092_nptrng_07_001]]
+- `includes` -> [[EV_p092_table_28_start_up_test_notes_001]]
+- `includes` -> [[EV_p093_4_4_1_3_3_health_testing_alarms_001]]
+- `includes` -> [[EV_p093_ccn_nptrng_health_startup_001]]
+- `includes` -> [[EV_p093_note_66_known_answer_test_001]]
+- `includes` -> [[EV_p093_note_67_health_testing_alarms_001]]
+- `includes` -> [[EV_p093_nptrng_08_001]]
+- `includes` -> [[EV_p093_table_29_health_testing_alarms_notes_001]]
+- `includes` -> [[EV_p094_4_4_1_4_1_sp_800_90b_test_suite_001]]
+- `includes` -> [[EV_p094_4_4_1_4_black_box_statistical_testing_001]]
+- `includes` -> [[EV_p094_ccn_nptrng_health_alarms_001]]
+- `includes` -> [[EV_p094_nptrng_09_001]]
+- `includes` -> [[EV_p095_note_68_block_assessment_001]]
+- `includes` -> [[EV_p095_note_69_restart_assessment_001]]
+- `includes` -> [[EV_p095_table_30_sp_800_90b_test_suite_notes_001]]
+- `includes` -> [[EV_p097_5_1_objective_001]]
+- `includes` -> [[EV_p097_5_2_ccn_drng_definition_001]]
+- `includes` -> [[EV_p097_5_deterministic_random_number_generators_001]]
+- `includes` -> [[EV_p097_ais_20_001]]
+- `includes` -> [[EV_p097_ccn_drng_001]]
+- `includes` -> [[EV_p097_figure_4_ccn_drng_design_scheme_001]]
+- `includes` -> [[EV_p098_5_3_inputs_001]]
+- `includes` -> [[EV_p098_i_vq_drng_001]]
+- `includes` -> [[EV_p099_5_4_ccn_drng_evaluation_tasks_001]]
+- `includes` -> [[EV_p099_i_90a_001]]
+- `includes` -> [[EV_p099_i_imp_drng_001]]
+- `includes` -> [[EV_p100_ccn_drng_algorithmic_001]]
+- `includes` -> [[EV_p100_ccn_drng_entropy_001]]
+- `includes` -> [[EV_p100_ccn_drng_implementation_001]]
+- `includes` -> [[EV_p102_5_4_1_1_1_cryptographic_evaluation_001]]
+- `includes` -> [[EV_p102_5_4_1_1_drng_implementation_001]]
+- `includes` -> [[EV_p102_5_4_1_evaluation_tests_definition_001]]
+- `includes` -> [[EV_p102_drng_01_001]]
+- `includes` -> [[EV_p102_table_31_evaluation_tests_defined_for_ccn_drng_requirements_001]]
+- `includes` -> [[EV_p102_table_32_cryptographic_evaluation_notes_001]]
+- `includes` -> [[EV_p103_5_4_1_2_1_entropy_source_verification_001]]
+- `includes` -> [[EV_p103_5_4_1_2_entropy_acquisition_evaluation_001]]
+- `includes` -> [[EV_p103_ccn_drng_entropy_source_001]]
+- `includes` -> [[EV_p103_ccn_drng_implementation_memec_001]]
+- `includes` -> [[EV_p103_drng_02_001]]
+- `includes` -> [[EV_p103_note_70_self_tests_001]]
+- `includes` -> [[EV_p104_5_4_1_2_2_seeding_procedure_001]]
+- `includes` -> [[EV_p104_drng_03_001]]
+- `includes` -> [[EV_p104_note_71_drg_3_4_001]]
+- `includes` -> [[EV_p104_note_72_seeding_evidence_001]]
+- `includes` -> [[EV_p104_table_33_seeding_procedure_notes_001]]
+- `includes` -> [[EV_p105_5_4_1_2_3_reseeding_procedure_001]]
+- `includes` -> [[EV_p105_ccn_drng_entropy_seeding_001]]
+- `includes` -> [[EV_p105_drng_04_001]]
+- `includes` -> [[EV_p105_note_73_reseeding_evidence_001]]
+- `includes` -> [[EV_p105_table_34_reseeding_procedure_notes_001]]
+- `includes` -> [[EV_p106_5_4_1_3_1_hash_based_drbgs_001]]
+- `includes` -> [[EV_p106_5_4_1_3_algorithmic_security_properties_001]]
+- `includes` -> [[EV_p106_ccn_drng_entropy_reseeding_001]]
+- `includes` -> [[EV_p107_5_4_1_3_2_drng_formal_model_001]]
+- `includes` -> [[EV_p107_ccn_drng_algorithmic_90a_001]]
+- `includes` -> [[EV_p107_drng_05_001]]
+- `includes` -> [[EV_p107_drng_06_001]]
+- `includes` -> [[EV_p107_note_74_algorithmic_structure_formal_model_001]]
+- `includes` -> [[EV_p107_table_35_drng_formal_model_notes_001]]
+- `includes` -> [[EV_p108_5_4_1_3_3_request_length_001]]
+- `includes` -> [[EV_p108_ccn_drng_algorithmic_formalmodel_001]]
+- `includes` -> [[EV_p108_note_75_seeding_and_reseeding_formal_model_001]]
+- `includes` -> [[EV_p108_note_76_parameters_001]]
+- `includes` -> [[EV_p108_note_77_link_to_implementation_001]]
+- `includes` -> [[EV_p109_5_4_1_3_4_effective_internal_state_001]]
+- `includes` -> [[EV_p109_ccn_drng_algorithmic_drg_3_2_001]]
+- `includes` -> [[EV_p109_drng_07_001]]
+- `includes` -> [[EV_p109_drng_08_001]]
+- `includes` -> [[EV_p109_note_78_request_counter_001]]
+- `includes` -> [[EV_p109_note_79_zeroize_non_output_bits_001]]
+- `includes` -> [[EV_p109_table_36_request_length_notes_001]]
+- `includes` -> [[EV_p109_table_37_effective_internal_state_notes_001]]
+- `includes` -> [[EV_p110_5_4_1_3_5_forward_secrecy_001]]
+- `includes` -> [[EV_p110_ccn_drng_algorithmic_drg_3_3_001]]
+- `includes` -> [[EV_p110_drng_09_001]]
+- `includes` -> [[EV_p110_note_80_attacker_assumption_1_001]]
+- `includes` -> [[EV_p110_note_81_algorithmic_properties_1_001]]
+- `includes` -> [[EV_p110_table_38_forward_secrecy_notes_001]]
+- `includes` -> [[EV_p111_5_4_1_3_6_backward_secrecy_001]]
+- `includes` -> [[EV_p111_ccn_drng_algorithmic_drg_3_5_001]]
+- `includes` -> [[EV_p111_drng_10_001]]
+- `includes` -> [[EV_p111_note_82_attacker_assumption_2_001]]
+- `includes` -> [[EV_p111_note_83_security_strength_001]]
+- `includes` -> [[EV_p111_table_39_backward_secrecy_notes_001]]
+- `includes` -> [[EV_p112_5_4_1_3_7_enhanced_backward_secrecy_001]]
+- `includes` -> [[EV_p112_ccn_drng_algorithmic_drg_3_6_001]]
+- `includes` -> [[EV_p112_drng_11_001]]
+- `includes` -> [[EV_p112_note_84_algorithmic_properties_2_001]]
+- `includes` -> [[EV_p112_note_85_attacker_assumption_3_001]]
+- `includes` -> [[EV_p112_table_40_enhanced_backward_secrecy_notes_001]]
+- `includes` -> [[EV_p113_5_4_1_3_8_additional_input_001]]
+- `includes` -> [[EV_p113_ccn_drng_algorithmic_drg_3_7_001]]
+- `includes` -> [[EV_p113_drng_12_001]]
+- `includes` -> [[EV_p113_note_86_one_way_function_001]]
+- `includes` -> [[EV_p114_5_4_1_3_10_statistical_inconspicuousness_001]]
+- `includes` -> [[EV_p114_5_4_1_3_9_drng_functions_001]]
+- `includes` -> [[EV_p114_ccn_drng_algorithmic_drg_3_8_001]]
+- `includes` -> [[EV_p114_ccn_drng_algorithmic_drg_3_9_001]]
+- `includes` -> [[EV_p114_drng_13_001]]
+- `includes` -> [[EV_p114_drng_14_001]]
+- `includes` -> [[EV_p114_note_87_justification_001]]
+- `includes` -> [[EV_p114_table_41_additional_input_notes_001]]
+- `includes` -> [[EV_p114_table_42_statistical_inconspicuousness_notes_001]]
+- `includes` -> [[EV_p115_5_4_1_3_11_security_strength_001]]
+- `includes` -> [[EV_p115_ccn_drng_algorithmic_drg_3_10_001]]
+- `includes` -> [[EV_p115_ccn_drng_algorithmic_securitystrength_001]]
+- `includes` -> [[EV_p115_drng_15_001]]
+- `includes` -> [[EV_p116_6_1_objective_001]]
+- `includes` -> [[EV_p116_6_2_ccn_edrng_definition_001]]
+- `includes` -> [[EV_p116_6_enhanced_deterministic_random_number_generators_001]]
+- `includes` -> [[EV_p116_ccn_edrng_001]]
+- `includes` -> [[EV_p116_figure_5_ccn_edrng_design_scheme_001]]
+- `includes` -> [[EV_p117_6_3_inputs_001]]
+- `includes` -> [[EV_p117_6_4_ccn_edrng_evaluation_tasks_001]]
+- `includes` -> [[EV_p117_ccn_edrng_entropy_001]]
+- `includes` -> [[EV_p117_ccn_edrng_implementation_001]]
+- `includes` -> [[EV_p118_ccn_edrng_algorithmic_001]]
+- `includes` -> [[EV_p119_table_43_evaluation_tests_defined_for_ccn_edrng_requirements_001]]
+- `includes` -> [[EV_p120_6_4_1_1_1_cryptographic_evaluation_001]]
+- `includes` -> [[EV_p120_6_4_1_1_edrng_implementation_001]]
+- `includes` -> [[EV_p120_6_4_1_evaluation_tests_definition_001]]
+- `includes` -> [[EV_p120_ccn_edrng_implementation_memec_001]]
+- `includes` -> [[EV_p120_ccn_stic_221_001]]
+- `includes` -> [[EV_p120_edrng_01_001]]
+- `includes` -> [[EV_p120_table_44_cryptographic_evaluation_notes_001]]
+- `includes` -> [[EV_p121_6_4_1_2_1_entropy_source_verification_001]]
+- `includes` -> [[EV_p121_6_4_1_2_2_seeding_procedure_001]]
+- `includes` -> [[EV_p121_6_4_1_2_entropy_acquisition_evaluation_001]]
+- `includes` -> [[EV_p121_ccn_edrng_entropy_seeding_001]]
+- `includes` -> [[EV_p121_ccn_edrng_entropy_source_001]]
+- `includes` -> [[EV_p121_edrng_02_001]]
+- `includes` -> [[EV_p121_edrng_03_001]]
+- `includes` -> [[EV_p121_table_45_seeding_procedure_notes_001]]
+- `includes` -> [[EV_p122_6_4_1_2_3_reseeding_procedure_001]]
+- `includes` -> [[EV_p122_6_4_1_3_algorithmic_security_properties_001]]
+- `includes` -> [[EV_p122_ccn_edrng_entropy_reseeding_001]]
+- `includes` -> [[EV_p122_edrng_04_001]]
+- `includes` -> [[EV_p122_table_46_reseeding_procedure_notes_001]]
+- `includes` -> [[EV_p123_6_4_1_3_1_hash_based_drbgs_001]]
+- `includes` -> [[EV_p123_ccn_edrng_algorithmic_90a_001]]
+- `includes` -> [[EV_p123_edrng_05_001]]
+- `includes` -> [[EV_p124_6_4_1_3_2_drng_formal_model_001]]
+- `includes` -> [[EV_p124_6_4_1_3_3_request_length_001]]
+- `includes` -> [[EV_p124_ccn_edrng_algorithmic_formalmodel_001]]
+- `includes` -> [[EV_p124_edrng_06_001]]
+- `includes` -> [[EV_p124_edrng_07_001]]
+- `includes` -> [[EV_p124_table_47_drng_formal_model_notes_001]]
+- `includes` -> [[EV_p125_6_4_1_3_4_effective_internal_state_001]]
+- `includes` -> [[EV_p125_6_4_1_3_5_forward_secrecy_001]]
+- `includes` -> [[EV_p125_ccn_edrng_algorithmic_drg_3_2_001]]
+- `includes` -> [[EV_p125_ccn_edrng_algorithmic_drg_3_3_001]]
+- `includes` -> [[EV_p125_edrng_08_001]]
+- `includes` -> [[EV_p125_table_48_request_length_notes_001]]
+- `includes` -> [[EV_p125_table_49_effective_internal_state_notes_001]]
+- `includes` -> [[EV_p126_6_4_1_3_6_backward_secrecy_001]]
+- `includes` -> [[EV_p126_ccn_edrng_algorithmic_drg_3_5_001]]
+- `includes` -> [[EV_p126_ccn_edrng_algorithmic_drg_3_6_001]]
+- `includes` -> [[EV_p126_edrng_09_001]]
+- `includes` -> [[EV_p126_edrng_10_001]]
+- `includes` -> [[EV_p126_table_50_forward_secrecy_notes_001]]
+- `includes` -> [[EV_p126_table_51_backward_secrecy_notes_001]]
+- `includes` -> [[EV_p127_6_4_1_3_7_enhanced_backward_secrecy_001]]
+- `includes` -> [[EV_p127_6_4_1_3_8_additional_input_001]]
+- `includes` -> [[EV_p127_ccn_edrng_algorithmic_drg_3_7_001]]
+- `includes` -> [[EV_p127_edrng_11_001]]
+- `includes` -> [[EV_p127_edrng_12_001]]
+- `includes` -> [[EV_p127_table_52_enhanced_backward_secrecy_notes_001]]
+- `includes` -> [[EV_p128_6_4_1_3_10_enhanced_forward_secrecy_001]]
+- `includes` -> [[EV_p128_6_4_1_3_9_drng_functions_001]]
+- `includes` -> [[EV_p128_ccn_edrng_algorithmic_drg_3_8_001]]
+- `includes` -> [[EV_p128_edrng_13_001]]
+- `includes` -> [[EV_p128_edrng_14_001]]
+- `includes` -> [[EV_p128_table_53_additional_input_notes_001]]
+- `includes` -> [[EV_p129_6_4_1_3_11_statistical_inconspicuousness_001]]
+- `includes` -> [[EV_p129_ccn_edrng_algorithmic_drg_4_10_001]]
+- `includes` -> [[EV_p129_edrng_15_001]]
+- `includes` -> [[EV_p129_note_88_drg_4_10_001]]
+- `includes` -> [[EV_p129_table_54_enhanced_forward_secrecy_notes_001]]
+- `includes` -> [[EV_p129_table_55_statistical_inconspicuousness_notes_001]]
+- `includes` -> [[EV_p130_6_4_1_3_12_security_strength_001]]
+- `includes` -> [[EV_p130_ccn_edrng_algorithmic_drg_3_10_001]]
+- `includes` -> [[EV_p130_ccn_edrng_algorithmic_security_strength_001]]
+- `includes` -> [[EV_p130_edrng_16_001]]
+- `includes` -> [[EV_p131_7_1_ccn_ptrng_evaluation_tasks_001]]
+- `includes` -> [[EV_p131_7_annex_a_traceability_of_evaluation_tasks_001]]
+- `includes` -> [[EV_p131_annex_a_traceability_of_evaluation_tasks_001]]
+- `includes` -> [[EV_p133_table_56_summary_of_ccn_ptrng_evaluation_tasks_001]]
+- `includes` -> [[EV_p134_7_2_ccn_hptrng_evaluation_tasks_001]]
+- `includes` -> [[EV_p134_table_57_summary_of_ccn_hptrng_evaluation_tasks_001]]
+- `includes` -> [[EV_p135_7_3_ccn_nptrng_evaluation_tasks_001]]
+- `includes` -> [[EV_p136_table_58_summary_of_ccn_nptrng_evaluation_tasks_001]]
+- `includes` -> [[EV_p137_7_4_ccn_drng_evaluation_tasks_001]]
+- `includes` -> [[EV_p138_table_59_summary_of_ccn_drng_evaluation_tasks_001]]
+- `includes` -> [[EV_p139_7_5_ccn_edrng_evaluation_tasks_001]]
+- `includes` -> [[EV_p140_table_60_summary_of_ccn_edrng_evaluation_tasks_001]]
+- `includes` -> [[EV_p141_8_references_001]]
+- `includes` -> [[EV_p141_ccn_mega_ev_001]]
+
+## Incoming edges
+- [[1_INTRODUCTION|1 INTRODUCTION]] -> `described_in`
+- [[1.1_OBJECTIVE|1.1 OBJECTIVE]] -> `described_in`
+- [[1.2_STRUCTURE_OF_THE_DOCUMENT|1.2 STRUCTURE OF THE DOCUMENT]] -> `described_in`
+- [[1.3_EVALUATION_PROCESS|1.3 EVALUATION PROCESS]] -> `described_in`
+- [[1.4_GLOSSARY|1.4 GLOSSARY]] -> `described_in`
+- [[2_PHYSICAL_TRUE_RANDOM_NUMBER_GENERATORS|2 PHYSICAL TRUE RANDOM NUMBER GENERATORS]] -> `described_in`
+- [[2.1_OBJECTIVE|2.1 OBJECTIVE]] -> `described_in`
+- [[2.2_CCN-PTRNG_DEFINITION|2.2 CCN-PTRNG DEFINITION]] -> `described_in`
+- [[2.3_INPUTS|2.3 INPUTS]] -> `described_in`
+- [[2.4_CCN-PTRNG_EVALUATION_TASKS|2.4 CCN-PTRNG EVALUATION TASKS]] -> `described_in`
+- [[2.4.1_EVALUATION_TESTS_DEFINITION|2.4.1 EVALUATION TESTS DEFINITION]] -> `described_in`
+- [[2.4.1.1_PTRNG_DESIGN|2.4.1.1 PTRNG DESIGN]] -> `described_in`
+- [[2.4.1.1.1_Functional_Design_Review|2.4.1.1.1 Functional Design Review]] -> `described_in`
+- [[2.4.1.1.2_Hardware_Design_Review|2.4.1.1.2 Hardware Design Review]] -> `described_in`
+- [[2.4.1.2_STOCHASTIC_MODEL_ANALYSIS|2.4.1.2 STOCHASTIC MODEL ANALYSIS]] -> `described_in`
+- [[2.4.1.2.1_Analog_Stochastic_Model|2.4.1.2.1 Analog Stochastic Model]] -> `described_in`
+- [[2.4.1.2.2_Digital_Stochastic_Model|2.4.1.2.2 Digital Stochastic Model]] -> `described_in`
+- [[2.4.1.2.3_Raw_Entropy_Estimation_Method|2.4.1.2.3 Raw Entropy Estimation Method]] -> `described_in`
+- [[2.4.1.2.4_Parameter_Sets_Definition|2.4.1.2.4 Parameter Sets Definition]] -> `described_in`
+- [[2.4.1.3_STOCHASTIC_MODEL_VALIDATION|2.4.1.3 STOCHASTIC MODEL VALIDATION]] -> `described_in`
+- [[2.4.1.3.1_Stochastic_Model_Assumptions_Validation|2.4.1.3.1 Stochastic Model Assumptions Validation]] -> `described_in`
+- [[2.4.1.3.2_Physical_Parameters_Estimation|2.4.1.3.2 Physical Parameters Estimation]] -> `described_in`
+- [[2.4.1.3.3_Modeled_Entropy_Claim|2.4.1.3.3 Modeled Entropy Claim]] -> `described_in`
+- [[2.4.1.4_POST-PROCESSING_EVALUATION|2.4.1.4 POST-PROCESSING EVALUATION]] -> `described_in`
+- [[2.4.1.4.1_Internal_Random_Numbers_Entropy|2.4.1.4.1 Internal Random Numbers Entropy]] -> `described_in`
+- [[2.4.1.4.2_Post-Processing_Conformity|2.4.1.4.2 Post-Processing Conformity]] -> `described_in`
+- [[2.4.1.5_HEALTH_TESTING_REVIEW|2.4.1.5 HEALTH TESTING REVIEW]] -> `described_in`
+- [[2.4.1.5.1_Online_Test|2.4.1.5.1 Online Test]] -> `described_in`
+- [[2.4.1.5.2_Total_Failure_Test|2.4.1.5.2 Total Failure Test]] -> `described_in`
+- [[2.4.1.5.3_Start-Up_Test|2.4.1.5.3 Start-Up Test]] -> `described_in`
+- [[2.4.1.5.4_Health_Testing_Alarms|2.4.1.5.4 Health Testing Alarms]] -> `described_in`
+- [[2.4.1.6_BLACK-BOX_STATISTICAL_TESTING|2.4.1.6 BLACK-BOX STATISTICAL TESTING]] -> `described_in`
+- [[2.4.1.6.1_AIS-31_Test_Suite|2.4.1.6.1 AIS-31 Test Suite]] -> `described_in`
+- [[2.4.1.6.2_SP_800-90B_Test_Suite|2.4.1.6.2 SP 800-90B Test Suite]] -> `described_in`
+- [[3_HYBRID_PHYSICAL_TRUE_RANDOM_NUMBER_GENERATORS|3 HYBRID PHYSICAL TRUE RANDOM NUMBER GENERATORS]] -> `described_in`
+- [[3.1_OBJECTIVE|3.1 OBJECTIVE]] -> `described_in`
+- [[3.2_CCN-HPTRNG_DEFINITION|3.2 CCN-HPTRNG DEFINITION]] -> `described_in`
+- [[3.3_INPUTS|3.3 INPUTS]] -> `described_in`
+- [[3.4_CCN-HPTRNG_EVALUATION_TASKS|3.4 CCN-HPTRNG EVALUATION TASKS]] -> `described_in`
+- [[3.4.1_EVALUATION_TESTS_DEFINITION|3.4.1 EVALUATION TESTS DEFINITION]] -> `described_in`
+- [[3.4.1.1_HPTRNG_DESIGN|3.4.1.1 HPTRNG DESIGN]] -> `described_in`
+- [[3.4.1.1.1_Composite_Design|3.4.1.1.1 Composite Design]] -> `described_in`
+- [[3.4.1.2_ENTROPY_SOURCE_EVALUATION|3.4.1.2 ENTROPY SOURCE EVALUATION]] -> `described_in`
+- [[3.4.1.2.1_PTRNG_Evaluation|3.4.1.2.1 PTRNG Evaluation]] -> `described_in`
+- [[3.4.1.3_POST-PROCESSING_EVALUATION|3.4.1.3 POST-PROCESSING EVALUATION]] -> `described_in`
+- [[3.4.1.3.1_DRNG_Evaluation|3.4.1.3.1 DRNG Evaluation]] -> `described_in`
+- [[3.4.1.3.2_Entropy_Injection|3.4.1.3.2 Entropy Injection]] -> `described_in`
+- [[4_NON-PHYSICAL_TRUE_RANDOM_NUMBER_GENERATORS|4 NON-PHYSICAL TRUE RANDOM NUMBER GENERATORS]] -> `described_in`
+- [[4.1_OBJECTIVE|4.1 OBJECTIVE]] -> `described_in`
+- [[4.2_CCN-NPTRNG_DEFINITION|4.2 CCN-NPTRNG DEFINITION]] -> `described_in`
+- [[4.3_INPUTS|4.3 INPUTS]] -> `described_in`
+- [[4.4_CCN-NPTRNG_EVALUATION_TASKS|4.4 CCN-NPTRNG EVALUATION TASKS]] -> `described_in`
+- [[4.4.1_EVALUATION_TESTS_DEFINITION|4.4.1 EVALUATION TESTS DEFINITION]] -> `described_in`
+- [[4.4.1.1_DESIGN_REVIEW|4.4.1.1 DESIGN REVIEW]] -> `described_in`
+- [[4.4.1.1.1_Noise_Sources|4.4.1.1.1 Noise Sources]] -> `described_in`
+- [[4.4.1.1.2_Entropy_Pool|4.4.1.1.2 Entropy Pool]] -> `described_in`
+- [[4.4.1.1.3_DRNG_Component|4.4.1.1.3 DRNG Component]] -> `described_in`
+- [[4.4.1.2_ENTROPY_ESTIMATION|4.4.1.2 ENTROPY ESTIMATION]] -> `described_in`
+- [[4.4.1.2.1_Heuristic_Analysis|4.4.1.2.1 Heuristic Analysis]] -> `described_in`
+- [[4.4.1.2.2_Internal_Random_Numbers_Entropy|4.4.1.2.2 Internal Random Numbers Entropy]] -> `described_in`
+- [[4.4.1.3_HEALTH_TESTING_REVIEW|4.4.1.3 HEALTH TESTING REVIEW]] -> `described_in`
+- [[4.4.1.3.1_Continuous_Tests|4.4.1.3.1 Continuous Tests]] -> `described_in`
+- [[4.4.1.3.2_Start-Up_Test|4.4.1.3.2 Start-Up Test]] -> `described_in`
+- [[4.4.1.3.3_Health_Testing_Alarms|4.4.1.3.3 Health Testing Alarms]] -> `described_in`
+- [[4.4.1.4_BLACK-BOX_STATISTICAL_TESTING|4.4.1.4 BLACK-BOX STATISTICAL TESTING]] -> `described_in`
+- [[4.4.1.4.1_SP_800-90B_Test_Suite|4.4.1.4.1 SP 800-90B Test Suite]] -> `described_in`
+- [[5_DETERMINISTIC_RANDOM_NUMBER_GENERATORS|5 DETERMINISTIC RANDOM NUMBER GENERATORS]] -> `described_in`
+- [[5.1_OBJECTIVE|5.1 OBJECTIVE]] -> `described_in`
+- [[5.2_CCN-DRNG_DEFINITION|5.2 CCN-DRNG DEFINITION]] -> `described_in`
+- [[5.3_INPUTS|5.3 INPUTS]] -> `described_in`
+- [[5.4_CCN-DRNG_EVALUATION_TASKS|5.4 CCN-DRNG EVALUATION TASKS]] -> `described_in`
+- [[5.4.1_EVALUATION_TESTS_DEFINITION|5.4.1 EVALUATION TESTS DEFINITION]] -> `described_in`
+- [[5.4.1.1_DRNG_IMPLEMENTATION|5.4.1.1 DRNG IMPLEMENTATION]] -> `described_in`
+- [[5.4.1.1.1_Cryptographic_Evaluation|5.4.1.1.1 Cryptographic Evaluation]] -> `described_in`
+- [[5.4.1.2_ENTROPY_ACQUISITION_EVALUATION|5.4.1.2 ENTROPY ACQUISITION EVALUATION]] -> `described_in`
+- [[5.4.1.2.1_Entropy_Source_Verification|5.4.1.2.1 Entropy Source Verification]] -> `described_in`
+- [[5.4.1.2.2_Seeding_Procedure|5.4.1.2.2 Seeding Procedure]] -> `described_in`
+- [[5.4.1.2.3_Reseeding_Procedure|5.4.1.2.3 Reseeding Procedure]] -> `described_in`
+- [[5.4.1.3_ALGORITHMIC_SECURITY_PROPERTIES|5.4.1.3 ALGORITHMIC SECURITY PROPERTIES]] -> `described_in`
+- [[5.4.1.3.1_Hash-Based_DRBGs|5.4.1.3.1 Hash-Based DRBGs]] -> `described_in`
+- [[5.4.1.3.10_Statistical_Inconspicuousness|5.4.1.3.10 Statistical Inconspicuousness]] -> `described_in`
+- [[5.4.1.3.11_Security_Strength|5.4.1.3.11 Security Strength]] -> `described_in`
+- [[5.4.1.3.2_DRNG_Formal_Model|5.4.1.3.2 DRNG Formal Model]] -> `described_in`
+- [[5.4.1.3.3_Request_Length|5.4.1.3.3 Request Length]] -> `described_in`
+- [[5.4.1.3.4_Effective_Internal_State|5.4.1.3.4 Effective Internal State]] -> `described_in`
+- [[5.4.1.3.5_Forward_Secrecy|5.4.1.3.5 Forward Secrecy]] -> `described_in`
+- [[5.4.1.3.6_Backward_Secrecy|5.4.1.3.6 Backward Secrecy]] -> `described_in`
+- [[5.4.1.3.7_Enhanced_Backward_Secrecy|5.4.1.3.7 Enhanced Backward Secrecy]] -> `described_in`
+- [[5.4.1.3.8_Additional_Input|5.4.1.3.8 Additional Input]] -> `described_in`
+- [[5.4.1.3.9_DRNG_Functions|5.4.1.3.9 DRNG Functions]] -> `described_in`
+- [[6_ENHANCED_DETERMINISTIC_RANDOM_NUMBER_GENERATORS|6 ENHANCED DETERMINISTIC RANDOM NUMBER GENERATORS]] -> `described_in`
+- [[6.1_OBJECTIVE|6.1 OBJECTIVE]] -> `described_in`
+- [[6.2_CCN-EDRNG_DEFINITION|6.2 CCN-EDRNG DEFINITION]] -> `described_in`
+- [[6.3_INPUTS|6.3 INPUTS]] -> `described_in`
+- [[6.4_CCN-EDRNG_EVALUATION_TASKS|6.4 CCN-EDRNG EVALUATION TASKS]] -> `described_in`
+- [[6.4.1_EVALUATION_TESTS_DEFINITION|6.4.1 EVALUATION TESTS DEFINITION]] -> `described_in`
+- [[6.4.1.1_EDRNG_IMPLEMENTATION|6.4.1.1 EDRNG IMPLEMENTATION]] -> `described_in`
+- [[6.4.1.1.1_Cryptographic_Evaluation|6.4.1.1.1 Cryptographic Evaluation]] -> `described_in`
+- [[6.4.1.2_ENTROPY_ACQUISITION_EVALUATION|6.4.1.2 ENTROPY ACQUISITION EVALUATION]] -> `described_in`
+- [[6.4.1.2.1_Entropy_Source_Verification|6.4.1.2.1 Entropy Source Verification]] -> `described_in`
+- [[6.4.1.2.2_Seeding_Procedure|6.4.1.2.2 Seeding Procedure]] -> `described_in`
+- [[6.4.1.2.3_Reseeding_Procedure|6.4.1.2.3 Reseeding Procedure]] -> `described_in`
+- [[6.4.1.3_ALGORITHMIC_SECURITY_PROPERTIES|6.4.1.3 ALGORITHMIC SECURITY PROPERTIES]] -> `described_in`
+- [[6.4.1.3.1_Hash-Based_DRBGs|6.4.1.3.1 Hash-Based DRBGs]] -> `described_in`
+- [[6.4.1.3.10_Enhanced_Forward_Secrecy|6.4.1.3.10 Enhanced Forward Secrecy]] -> `described_in`
+- [[6.4.1.3.11_Statistical_Inconspicuousness|6.4.1.3.11 Statistical Inconspicuousness]] -> `described_in`
+- [[6.4.1.3.12_Security_Strength|6.4.1.3.12 Security Strength]] -> `described_in`
+- [[6.4.1.3.2_DRNG_Formal_Model|6.4.1.3.2 DRNG Formal Model]] -> `described_in`
+- [[6.4.1.3.3_Request_Length|6.4.1.3.3 Request Length]] -> `described_in`
+- [[6.4.1.3.4_Effective_Internal_State|6.4.1.3.4 Effective Internal State]] -> `described_in`
+- [[6.4.1.3.5_Forward_Secrecy|6.4.1.3.5 Forward Secrecy]] -> `described_in`
+- [[6.4.1.3.6_Backward_Secrecy|6.4.1.3.6 Backward Secrecy]] -> `described_in`
+- [[6.4.1.3.7_Enhanced_Backward_Secrecy|6.4.1.3.7 Enhanced Backward Secrecy]] -> `described_in`
+- [[6.4.1.3.8_Additional_Input|6.4.1.3.8 Additional Input]] -> `described_in`
+- [[6.4.1.3.9_DRNG_Functions|6.4.1.3.9 DRNG Functions]] -> `described_in`
+- [[7_ANNEX_A_TRACEABILITY_OF_EVALUATION_TASKS|7 ANNEX A: TRACEABILITY OF EVALUATION TASKS]] -> `described_in`
+- [[7.1_CCN-PTRNG_EVALUATION_TASKS|7.1 CCN-PTRNG EVALUATION TASKS]] -> `described_in`
+- [[7.2_CCN-HPTRNG_EVALUATION_TASKS|7.2 CCN-HPTRNG EVALUATION TASKS]] -> `described_in`
+- [[7.3_CCN-NPTRNG_EVALUATION_TASKS|7.3 CCN-NPTRNG EVALUATION TASKS]] -> `described_in`
+- [[7.4_CCN-DRNG_EVALUATION_TASKS|7.4 CCN-DRNG EVALUATION TASKS]] -> `described_in`
+- [[7.5_CCN-EDRNG_EVALUATION_TASKS|7.5 CCN-EDRNG EVALUATION TASKS]] -> `described_in`
+- [[8_REFERENCES|8 REFERENCES]] -> `described_in`
+- [[MEGA]] -> `described_in`
+- [[EV_p001_mega_pdf_001]] -> `references`

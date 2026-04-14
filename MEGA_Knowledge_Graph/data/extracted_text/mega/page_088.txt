@@ -1,0 +1,54 @@
+        CCN-STIC-2110       Random Generators Evaluation Methodology v1.0 (MEGA)
+
+
+
+
+                 Note 57 [Unpredictability Justification]
+                           Demonstrate that, if the operational conditions are met, an external
+                            attacker shall not be able to significantly degrade the entropy of the
+                            NPTRNG.
+                           Consider realistic attack vectors, including the attacker’s ability to
+                            observe or influence the noise source.
+
+
+                 Note 58 [Heuristic Estimate]
+
+                 The heuristic analysis of the noise sources shall provide a conservative
+                                                                          ℎ𝑒𝑒𝑒𝑒𝑒𝑒𝑒𝑒𝑒𝑒𝑒𝑒𝑒𝑒𝑒𝑒
+                 estimate of the min-entropy per raw random number bit, ℎ𝑟𝑟𝑟𝑟𝑟𝑟             . It shall be
+                 supported by technical arguments and empirical evidence demonstrating that
+                 the estimated value does not overestimate the true entropy of the noise
+                 source.
+                 Additionally, the heuristic analysis and its associated entropy estimate shall
+                 serve as a basis for the design of the noise source, guiding the selection and
+                 tunning of entropy-relevant parameters.
+
+
+                 Note 59 [Rigor Requirement]
+
+                 In contrast to the stochastic modelling physical noise sources, the literature
+                 lacks formal foundations and broadly accepted examples for the heuristic
+                 analysis of non-physical noise sources.
+                 However, the heuristic analysis described in [JEPROC] for the CPU Jitter
+                 Entropy Library can be considered a benchmark for maturity, structure, and
+                 conservativeness in heuristic analysis.
+
+            •   The tester shall perform the following evaluation test:
+
+                 CCN-NPTRNG-ENTROPY/HeuristicAnalysis                                          Inputs
+
+                 Verify, using I_ENT_NP, that:
+                        -   A heuristic analysis for each noise source credited with
+                            entropy in the TOE is provided, from which a conservative
+                                       ℎ𝑒𝑒𝑒𝑒𝑒𝑒𝑒𝑒𝑒𝑒𝑒𝑒𝑒𝑒𝑒𝑒
+                            value for ℎ𝑟𝑟𝑟𝑟𝑟𝑟            is derived.
+                                                                                             I_ENT_NP
+                        -   The heuristic analysis complies with the specific notes
+                            listed in Table 25.
+                 In order to do so, the tester shall review the evidence provided in
+                 I_ENT_NP, verify the validity of the methods used to support the
+
+
+
+
+Centro Criptológico Nacional                                                                                88

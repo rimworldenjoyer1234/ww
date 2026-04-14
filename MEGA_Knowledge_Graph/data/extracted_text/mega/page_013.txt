@@ -1,0 +1,48 @@
+        CCN-STIC-2110    Random Generators Evaluation Methodology v1.0 (MEGA)
+
+
+
+
+           39. The parameters 𝑆𝑆, 𝑆𝑆𝑟𝑟𝑟𝑟𝑟𝑟 , 𝑅𝑅, 𝐴𝐴, 𝐼𝐼 are sets of possible values for different variables
+               or states and the parameters 𝜙𝜙, 𝜙𝜙𝑟𝑟𝑟𝑟𝑟𝑟 , 𝜙𝜙0 , 𝜓𝜓 are functions or mappings defining
+               the DRNG functioning.
+         Effective Internal State
+           40. The security-critical part of the internal state of a DRNG that an attacker does
+               not know and that he cannot determine or guess (with probability that is
+               significantly greater than indicated by its size, assuming optimal encoding) from
+               the knowledge of subsequences of internal random numbers.
+           41. This definition does not take an attacker with unlimited computational power
+               into account, because such an attacker could determine the entire internal state
+               by just knowing a few output numbers. Instead, this definition aims at
+               computational security.
+         Enhanced Backward Secrecy
+           42. In the context of the DRNG functionality classes, enhanced backward secrecy
+               ensures that knowledge about previous output values cannot be derived with
+               practical computational effort from the knowledge of the current internal state
+               of the DRNG. A DRNG that offers enhanced backward secrecy is more secure
+               than one that provides only backward secrecy and forward secrecy. These
+               properties aim to lessen the impact of a compromise of the internal state.
+           43. “Deriving knowledge” means gaining significant advantage over blind guessing.
+         Enhanced Forward Secrecy
+           44. In the context of the CCN-EDRNG functionality class, enhanced forward secrecy
+               ensures that knowledge about subsequent output values cannot be derived with
+               practical computational effort from the knowledge of the current internal state
+               of the EDRNG.
+           45. The enhanced forward secrecy requirement can only be achieved using fresh
+               entropy. Unlike forward secrecy and backward secrecy as well as enhanced
+               backward secrecy, enhanced forward secrecy rests entirely on the capability of
+               inserting as much entropy as is required to make the prediction of future outputs
+               infeasible.
+           46. This concept is conceptually similar to the prediction resistance concept from
+               employed by NIST.
+         Entropy Counter
+           47. In the context of the CCN-NPTRNG functionality class, the entropy counter is an
+               entropy pool component responsible for tracking the amount of entropy that
+               has been introduced into the entropy pool, as well as the amount that has been
+               extracted. The extracted amount corresponds to the number of internal random
+               number bits that have been output.
+
+
+
+
+Centro Criptológico Nacional                                                                                  13

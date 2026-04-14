@@ -1,0 +1,66 @@
+        CCN-STIC-2110    Random Generators Evaluation Methodology v1.0 (MEGA)
+
+
+
+
+                tests, and also the implementation-dependent tests, if applicable, according to
+                the TOE design.
+
+                  CCN-DRNG Evaluation                                                Test
+                                                      Evaluation Test
+                         Task                                                   Categorization
+
+                      CCN-DRNG-
+                   IMPLEMENTATION            CCN-DRNG-
+                                                                                 Mandatory
+                                             IMPLEMENTATION/MEMeC
+                 DRNG Implementation
+
+                                             CCN-DRNG-ENTROPY/Source             Mandatory
+                  CCN-DRNG-ENTROPY
+                   Entropy Acquisition       CCN-DRNG-ENTROPY/Seeding            Mandatory
+                       Evaluation
+                                             CCN-DRNG-ENTROPY/Reseeding          Mandatory
+
+                                             CCN-DRNG-ALGORITHMIC/90A             Impl-Dep
+
+                                             CCN-DRNG-
+                                                                                  Impl-Dep
+                                             ALGORITHMIC/FormalModel
+
+                                             CCN-DRNG-
+                                                                                  Impl-Dep
+                                             ALGORITHMIC/DRG.3.2
+
+                                             CCN-DRNG-
+                                                                                  Impl-Dep
+                                             ALGORITHMIC/DRG.3.3
+
+                                             CCN-DRNG-
+                         CCN-DRNG-                                                Impl-Dep
+                                             ALGORITHMIC/DRG.3.5
+                        ALGORITHMIC
+                   Algorithmic Security      CCN-DRNG-
+                                                                                  Impl-Dep
+                       Properties            ALGORITHMIC/DRG.3.6
+
+                                             CCN-DRNG-
+                                                                                  Impl-Dep
+                                             ALGORITHMIC/DRG.3.7
+
+                                             CCN-DRNG-
+                                                                                  Impl-Dep
+                                             ALGORITHMIC/DRG.3.8
+
+                                             CCN-DRNG-
+                                                                                  Impl-Dep
+                                             ALGORITHMIC/DRG.3.9
+
+                                             CCN-DRNG-
+                                                                                  Impl-Dep
+                                             ALGORITHMIC/DRG.3.10
+
+
+
+
+Centro Criptológico Nacional                                                                      10

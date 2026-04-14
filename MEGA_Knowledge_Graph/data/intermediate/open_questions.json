@@ -1,0 +1,8 @@
+[
+  "Input identifier 'I_ENT' appears inside the NPTRNG internal-entropy test but no explicit input heading was found; it may be a layout-truncated reference to I_ENT_NP.",
+  "EDRNG DRNG-functions evaluation uses the explicit test identifier 'CCN-DRNG-ALGORITHMIC/DRG.3.9' in section 6.4.1.3.9, while Annex A Table 60 lists 'CCN-EDRNG-ALGORITHMIC/DRG.3.9'.",
+  "Whether MEGA forward secrecy should be treated as stronger than or only adjacent to SP 800-90A prediction resistance remains intentionally unresolved.",
+  "Whether MEGA backward secrecy should be treated as stronger than or only adjacent to SP 800-90A backtracking resistance remains intentionally unresolved.",
+  "The MEGA output-function abstraction does not map one-to-one onto a single named SP 800-90A function and is left conservative in the crosswalk.",
+  "The MEGA post-processing component can be instantiated by a DRBG mechanism, but the documents do not justify a global equivalence claim."
+]

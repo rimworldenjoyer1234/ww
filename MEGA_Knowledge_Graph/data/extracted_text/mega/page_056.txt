@@ -1,0 +1,53 @@
+        CCN-STIC-2110       Random Generators Evaluation Methodology v1.0 (MEGA)
+
+
+
+
+                    CCN-PTRNG-CONDITIONING/Conformity                                              Inputs
+                    processing implementation as part of the CCN-PTRNG-
+                    DESIGN/HWDesign test.
+
+         2.4.1.5         HEALTH TESTING REVIEW
+
+           197. This topic defines the evaluation tests required to fulfill the CCN-PTRNG-HEALTH
+                evaluation task.
+
+         2.4.1.5.1 Online Test
+            •      The TOE shall [PTRNG.12] implement an Online Test that checks the quality of
+                   the raw random numbers while the RNG is in operation, detects non-tolerable
+                   entropy defects of the raw random numbers sufficiently soon and complies with
+                   the following specific notes:
+
+                                                        Online Test
+                                         CCN Class                        Notes
+                                                                         Note 31
+                                                                         Note 32
+                                        CCN-PTRNG
+                                                                         Note 33
+                                                                         Note 34
+
+                                              Table 11. Online Test – Notes
+
+                    Note 31 [Tailored to the Stochastic Model]
+
+                    The Online Test shall be tailored to the stochastic model. This means that it
+                    shall be designed to detect whether the values of the stochastic model
+                    parameters (the physical parameters {𝑝𝑝𝑖𝑖 }𝑛𝑛𝑖𝑖=1 and the design parameters
+                    {𝑞𝑞𝑖𝑖 }𝑚𝑚
+                           𝑖𝑖=1 , that should be fixed by design) are inside the set 𝐴𝐴𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔 while the TOE
+                    is in operation, or have deviated from it, thus generating non-tolerable
+                    entropy defects.
+                    In particular:
+                           The null hypothesis shall state that stochastic model parameters
+                            values lie within 𝐴𝐴𝑔𝑔𝑔𝑔𝑔𝑔𝑔𝑔 .
+                           The alternative hypothesis shall state that the stochastic model
+                            parameters values lie within 𝐴𝐴𝑏𝑏𝑏𝑏𝑏𝑏 .
+                           To decide between these hypotheses, the Online Test shall compute,
+                            for each window of 𝑚𝑚 consecutive raw random numbers, a test value
+                            𝑐𝑐 = 𝜉𝜉(𝑟𝑟1 , … , 𝑟𝑟ₘ) using a test function 𝜉𝜉 specifically adjusted to the
+                            stochastic model.
+
+
+
+
+Centro Criptológico Nacional                                                                                    56

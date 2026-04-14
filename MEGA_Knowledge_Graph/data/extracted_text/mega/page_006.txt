@@ -1,0 +1,26 @@
+        CCN-STIC-2110        Random Generators Evaluation Methodology v1.0 (MEGA)
+
+
+
+
+         Table 45. Seeding Procedure – Notes .......................................................................... 121
+         Table 46. Reseeding Procedure – Notes....................................................................... 122
+         Table 47. DRNG Formal Model – Notes........................................................................ 124
+         Table 48. Request Length – Notes ................................................................................ 125
+         Table 49. Effective Internal State – Notes .................................................................... 125
+         Table 50. Forward Secrecy – Notes .............................................................................. 126
+         Table 51. Backward Secrecy – Notes ............................................................................ 126
+         Table 52. Enhanced Backward Secrecy – Notes ........................................................... 127
+         Table 53. Additional Input – Notes ............................................................................... 128
+         Table 54. Enhanced Forward Secrecy – Notes ............................................................. 129
+         Table 55. Statistical Inconspicuousness – Notes .......................................................... 129
+         Table 56. Summary of CCN-PTRNG Evaluation Tasks ................................................... 133
+         Table 57. Summary of CCN-HPTRNG Evaluation Tasks ................................................ 134
+         Table 58. Summary of CCN-NPTRNG Evaluation Tasks ................................................ 136
+         Table 59. Summary of CCN-DRNG Evaluation Tasks .................................................... 138
+         Table 60. Summary of CCN-EDRNG Evaluation Tasks .................................................. 140
+
+
+
+
+Centro Criptológico Nacional                                                                                                      6

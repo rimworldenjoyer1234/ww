@@ -1,0 +1,49 @@
+        CCN-STIC-2110     Random Generators Evaluation Methodology v1.0 (MEGA)
+
+
+
+
+                   CCN-PTRNG Evaluation
+                                                                   Evaluation Test
+                          Task
+
+                        CCN-PTRNG-DESIGN          CCN-PTRNG-DESIGN/BlockDesign
+
+                          Design Review           CCN-PTRNG-DESIGN/HWDesign
+
+                                                  CCN-PTRNG-MODEL/AnalogModel
+
+                        CCN-PTRNG-MODEL           CCN-PTRNG-MODEL/DigitalModel
+
+                  Stochastic Model Analysis       CCN-PTRNG-MODEL/ModelEntropy
+
+                                                  CCN-PTRNG-MODEL/ParameterSets
+
+                                                  CCN-PTRNG-MODELVAL/Assumptions
+                   CCN-PTRNG-MODELVAL
+                         Stochastic Model         CCN-PTRNG-MODELVAL/ParameterEstimation
+                            Validation
+                                                  CCN-PTRNG-MODELVAL/EntropyValidation
+
+                           CCN-PTRNG-             CCN-PTRNG-CONDITIONING/InternalEntropy
+                          CONDITIONING
+                 Post-Processing Evaluation       CCN-PTRNG-CONDITIONING/Conformity
+
+                                                  CCN-PTRNG-HEALTH/OnlineTest
+
+                    CCN-PTRNG-HEALTH              CCN-PTRNG-HEALTH/TotalFailure
+
+                    Health Testing Review         CCN-PTRNG-HEALTH/StartUp
+
+                                                  CCN-PTRNG-HEALTH/Alarms
+
+                   CCN-PTRNG-BLACKBOX             CCN-PTRNG-BLACKBOX/AIS31
+
+                         Statistical Testing      CCN-PTRNG-BLACKBOX/90B
+
+                          Table 1. Evaluation Tests defined for CCN-PTRNG Requirements
+
+
+
+
+Centro Criptológico Nacional                                                               34

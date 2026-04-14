@@ -1,0 +1,48 @@
+        CCN-STIC-2110     Random Generators Evaluation Methodology v1.0 (MEGA)
+
+
+
+
+                component is employed; otherwise, they correspond to the raw random
+                numbers.
+           77. In the context of the CCN-HPTRNG and CCN-NPTRNG functionality classes,
+               internal random numbers coincide with the output of the CCN-DRNG post-
+               processing component.
+           78. In the context of the CCN-DRNG and CCN-EDRNG functionality classes, internal
+               random numbers refer to the numbers generated when the DRNG produces the
+               requested number of bits.
+         Internal State
+           79. In the context of the CCN-DRNG functionality class, internal state refers to the
+               collection of all secret and non-secret digitized information of a DRNG as stored
+               in memory at a given point in time.
+         Life Cycle of a DRNG Instance
+           80. The life cycle of a DRNG instance begins with the seeding procedure or the
+               reseeding procedure. It ends with the following reseeding procedure or when
+               the DRNG is uninstantiated. An externally triggered seeding procedure or
+               reseeding procedure starts a new life cycle.
+         Min-Entropy per Internal Random Number Bit
+           81. Quantifies the min-entropy associated with a single bit of the internal random
+               number.
+           82. It is assumed that each individual bit of the internal random number string
+               contains the same amount of min-entropy.
+         Min-Entropy per Raw Random Number Bit
+           83. This term quantifies the min-entropy associated with a single bit of the raw
+               random number.
+           84. It is assumed that each individual bit of the raw random number string contains
+               the same amount of min-entropy.
+         Mixing Function
+           85. This function takes raw random numbers as input and updates the entropy pool
+               when it is required. If the entropy pool coincides with the internal state, the
+               mixing function is functionally equivalent to the seed and reseed procedures of
+               the DRNG. This term is specific to the CCN-NPTRNG functionality class.
+         Noise Source
+           86. The component of a TRNG that implements the inherently non-deterministic,
+               entropy-producing process. The raw random numbers are the output of the
+               noise source.
+           87. This document distinguishes between two types of noise sources, depending on
+               the corresponding functionality class: physical noise sources, in the context of
+
+
+
+
+Centro Criptológico Nacional                                                                       17

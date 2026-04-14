@@ -1,0 +1,52 @@
+        CCN-STIC-2110   Random Generators Evaluation Methodology v1.0 (MEGA)
+
+
+
+
+                the CCN-PTRNG functionality class, and non-physical noise sources, in the
+                context of the CCN-NPTRNG functionality class.
+               a) Physical Noise Source: A physical noise source is a source of randomness that
+                  exploits physical phenomena (thermal noise, shot noise, jitter, metastability,
+                  radioactive decay, etc.) from dedicated hardware designs (using diodes, ring
+                  oscillators, etc.) or physical experiments to produce digitized random data.
+                   The noise source is composed of an Analog Noise Source in combination with
+                   a digitizer.
+               b) Non-Physical Noise Sources: A non-physical noise source is a source of
+                  randomness that leverages nondeterministic system behavior or external
+                  interactions, such as interrupt timings, user input events, or network activity,
+                  to generate digitized random data. Although these sources are not explicitly
+                  designed for randomness generation and lie outside the NPTRNG boundary,
+                  they are actively exploited by the NPTRNG to harvest entropy.
+                   A non-physical noise source is a source of randomness that leverages
+                   nondeterministic system behavior or external interactions, such as interrupt
+                   timings, user input events, or network activity, to generate digitized random
+                   data. Although these sources are not explicitly designed for randomness
+                   generation and lie outside the NPTRNG boundary, they are actively exploited
+                   by the NPTRNG to harvest entropy.
+                   Due to their complexity and dependence on external and often unpredictable
+                   factors, non-physical noise sources cannot typically be modeled with
+                   sufficient precision using formal stochastic models. As a result, designers shall
+                   rely on heuristic analysis to justify the unpredictability of their output and to
+                   derive a conservative lower bound on the available entropy.
+         Online Test
+           88. A statistical test applied to the raw random numbers (or to random data from
+               earlier stages of the generation process) while the PTRNG is in operation. Its
+               objective is to detect in a timely manner any unacceptable degradation of
+               entropy, typically caused by changes in the noise source behavior or in the
+               environmental conditions. Upon detecting such degradation, the system must
+               raise an alarm and prevent the output of insufficiently random data.
+           89. Online Test is tailored to the specific stochastic model of the PTRNG and
+               operates over fixed-size windows of consecutive random values. Due to the
+               finite sample size, these tests are subject to statistical limitations, such as false
+               positives (false alarms) and false negatives (silent failures). Therefore, the choice
+               of window size and decision thresholds must balance prompt detection with
+               statistical reliability.
+           90. The effectiveness of the Online Test is defined by its ability to distinguish
+               between normal operation (model parameters within acceptable bounds) and
+               degraded states (parameters outside of those bounds), and to do so early
+               enough to avoid the use of low-entropy outputs in cryptographic functions.
+
+
+
+
+Centro Criptológico Nacional                                                                           18

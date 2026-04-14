@@ -1,0 +1,50 @@
+        CCN-STIC-2110       Random Generators Evaluation Methodology v1.0 (MEGA)
+
+
+
+
+                 Note 67 [Health Testing Alarms]
+                 The TOE shall only permit the output of internal random numbers once a
+                 signal result of the Start-Up Test confirms that the test has been successfully
+                 passed.
+                 An alarm signal resulting from the continuous tests shall be raised to prevent
+                 the output of internal random numbers when:
+                           There is a significant decrease in the entropy of the generated random
+                            numbers. It shall be ensured that no internal random numbers with
+                            insufficient entropy are output.
+                           Noise source failures occur. Any internal random numbers that depend
+                            on any raw random number that has been generated after the total
+                            failure of the physical noise source shall be output.
+                 In any case, it shall be proven that the alarm logic for the Health Tests is
+                 correctly implemented and ensures the required blocking of internal random
+                 numbers as specified.
+
+            •   The tester shall perform the following evaluation test:
+
+                 CCN-NPTRNG-HEALTH/Alarms                                              Inputs
+
+                 Verify, using I_HEALTH_NP that alarm logic is implemented
+                 for the failure conditions detected by the Start-Up Test and
+                 continuous tests as specified.                                    I_HEALTH_NP
+                 Verify, using I_HEALTH_NP, the requirements expressed in
+                 the note listed in Table 29.
+
+         4.4.1.4 BLACK-BOX STATISTICAL TESTING
+
+           261. This topic defines the evaluation tests required to fulfill the CCN-NPTRNG-
+                BLACKBOX evaluation task.
+           262. These tests apply the standard black-box statistical test suites defined in [SP 800-
+                90B]. It shall be noted that the results obtained in this task serve merely as a
+                sanity check, since black-box statistical tests alone can only be considered a
+                necessary, but not sufficient, condition for the satisfactory evaluation of an
+                entropy source.
+
+         4.4.1.4.1 SP 800-90B Test Suite
+            •   The TOE shall [NPTRNG.09] generate raw random numbers and internal random
+                numbers that pass the entropy estimation and statistical testing procedures
+                described in [SP 800-90B] and follow the specific notes below:
+
+
+
+
+Centro Criptológico Nacional                                                                           94

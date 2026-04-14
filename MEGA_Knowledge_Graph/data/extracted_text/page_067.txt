@@ -1,0 +1,50 @@
+        CCN-STIC-2110    Random Generators Evaluation Methodology v1.0 (MEGA)
+
+
+
+
+           207. The goal of this functionality class is to ensure computational security in addition
+                to the information-theoretical security provided by its physical noise source (as
+                in CCN-PTRNG). This is achieved through the following requirements:
+                    -   Using a stateful cryptographic post-processing component compliant to
+                        CCN-DRNG class, as opposed to the (optional) simple algorithmic post-
+                        processing used in CCN-PTRNG functionality class. The DRNG post-
+                        processing component may be viewed as an additional security anchor for
+                        a situation where the entropy from the noise source per output bit is
+                        smaller than assumed.
+                    -   Data compression to increase entropy per bit. The CCN-HPTRNG class
+                        requires that 𝑐𝑐𝑟𝑟𝑟𝑟𝑟𝑟𝑟𝑟 > 1. Unlike in CCN-EDRNG, the cryptographic post-
+                        processing in CCN-HPTRNG cannot extend its input data, its role is strictly
+                        to enhance the quality of the already present entropy.
+
+         3.3       INPUTS
+           208. In order to simplify the revision of the documentation and reduce the evaluation
+                effort, this section defines the set of Inputs that the vendor shall provide for the
+                evaluation of a Hybrid Physical True Random Number Generator (HPTRNG)
+                according to the present methodology.
+           209. The amount of evidence required to support the evaluation of a CCN-HPTRNG is
+                significantly reduced compared to other classes, as most of the evaluation relies
+                on the existing evaluations of the underlying CCN-PTRNG and CCN-DRNG
+                components. Nonetheless, to structure the evidence relevant to the composite
+                design, this methodology defines a single specific Input.
+           210. Given the challenges associated with evaluating HPTRNGs, the tester may
+                request additional evidence. In such cases, the vendor shall supply these
+                supplementary materials.
+           211. Some requirements of this functionality class must be demonstrated in the
+                context of the evaluations of the CCN-PTRNG and CCN-DRNG components that
+                form part of the TOE. Therefore, the evidence related to such requirements shall
+                be provided within the corresponding Inputs of the evaluations of the CCN-
+                PTRNG and CCN-DRNG integrated into the TOE. In particular:
+               -    The evidence required to demonstrate compliance with [HPTRNG.02] and its
+                    associated specific note shall be included in the I_HEALTH input of the internal
+                    CCN-PTRNG evaluation, as defined in Section 2.3 “Inputs”.
+               -    The evidence required to demonstrate compliance with [HPTRNG.03] and its
+                    associated specific notes shall be included in the I_VQ_DRNG (or I_90A) input
+                    of the evaluation of the CCN-DRNG implemented by the TOE, as defined in
+                    Section 5.3 “Inputs”.
+           I_HPTRNG: Composite Design Evidence
+
+
+
+
+Centro Criptológico Nacional                                                                           67

@@ -1,0 +1,215 @@
+{
+  "main": {
+    "id": "8e0f39f2ec549ca7",
+    "type": "split",
+    "children": [
+      {
+        "id": "568d4fc6f7038925",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "4182a20a45303b74",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "MEGA_Knowledge_Graph/vault/05_Inputs/I_HEALTH.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "I_HEALTH"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "bc9c27e50edd15d1",
+    "type": "split",
+    "children": [
+      {
+        "id": "1e0c76bad19392bf",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c7e8defd4e29167a",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "b266cb5cef2d0763",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "sp800",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "01b999afa60e6bca",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "b4a143bf7007ef42",
+    "type": "split",
+    "children": [
+      {
+        "id": "35f852f5157ad219",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "8f736268bbb83354",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "mega.pdf",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for mega"
+            }
+          },
+          {
+            "id": "ab99dc1dd9da6cad",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "mega.pdf",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from mega"
+            }
+          },
+          {
+            "id": "9cd978402cab6af9",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "545939f95992d8f4",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "bc5b95999288758d",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "mega.pdf",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of mega"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "4182a20a45303b74",
+  "lastOpenFiles": [
+    "MEGA_Knowledge_Graph/vault/09_Standards_and_References/SP_800-90A.md",
+    "09_Standards_and_References/SP_800-90A/SP_800-90A.md",
+    "09_Standards_and_References/SP_800-90A",
+    "09_Standards_and_References",
+    "MEGA_Knowledge_Graph/scripts/__pycache__/build_graph.cpython-314.pyc.140618661620144",
+    "MEGA_Knowledge_Graph/scripts/__pycache__/build_obsidian_vault.cpython-314.pyc.139755856934592",
+    "MEGA_Knowledge_Graph/scripts/validate_graph.py",
+    "MEGA_Knowledge_Graph/scripts/__pycache__/build_obsidian_vault.cpython-314.pyc.139743802504896",
+    "MEGA_Knowledge_Graph/data/intermediate/sp80090a_crosswalk_report.md",
+    "MEGA_Knowledge_Graph/data/intermediate/sp80090a_integration_report.md",
+    "MEGA_Knowledge_Graph/data/extracted_text/sp80090a/manifest.json",
+    "MEGA_Knowledge_Graph/data/extracted_text/sp80090a/plain_text.txt",
+    "MEGA_Knowledge_Graph/data/extracted_text/sp80090a/plain_text_with_breaks.txt",
+    "MEGA_Knowledge_Graph/data/extracted_text/sp80090a/pages.json",
+    "MEGA_Knowledge_Graph/README.md",
+    "MEGA_Knowledge_Graph/data/intermediate/sp80090b_integration_report.md",
+    "MEGA_Knowledge_Graph/vault/02_Functionality_Classes/CCN-PTRNG.md",
+    "MEGA_Knowledge_Graph/vault/01_Methodology/2.2_CCN-PTRNG_DEFINITION.md",
+    "MEGA_Knowledge_Graph/graph/ontology.md",
+    "MEGA_Knowledge_Graph/data/intermediate/connectivity_report.md",
+    "MEGA_Knowledge_Graph/vault/12_Evidence/EV_p095_table_30_sp_800_90b_test_suite_notes_001.md",
+    "MEGA_Knowledge_Graph/vault/01_Methodology/MEGA_Source_Document.md",
+    "MEGA_Knowledge_Graph/vault/11_Tables_and_Figures/Table_40_Enhanced_Backward_Secrecy_Notes.md",
+    "MEGA_Knowledge_Graph/graph/relation_types.md",
+    "PROMPT_MEGA_KG.md"
+  ]
+}

@@ -1,0 +1,50 @@
+        CCN-STIC-2110        Random Generators Evaluation Methodology v1.0 (MEGA)
+
+
+
+
+                 CCN-NPTRNG-DESIGN/Sources                                                 Inputs
+                        -    Verify that the TOE complies with the specific notes listed
+                             in Table 22.
+
+
+         4.4.1.1.2 Entropy Pool
+            •   The TOE shall [NPTRNG.02]:
+                   -        Implement an entropy pool and an entropy counter that tracks the
+                            estimated amount of entropy currently stored in the entropy pool.
+                   -        Comply with the specific notes listed in the table below:
+
+                                                        Entropy Pool
+                                         CCN Class                     Notes
+                                                                       Note 53
+                                       CCN-NPTRNG                      Note 54
+                                                                       Note 55
+
+                                              Table 23. Entropy Pool – Notes
+
+                 Note 53 [Entropy Counter]
+
+                 The entropy counter, which can be implicit or explicit, shall comply with the
+                 following conditions:
+                            It shall be initialized to zero.
+                            It shall be incremented by the estimated amount of entropy
+                             contributed by each block of raw random numbers mixed into the
+                             entropy pool.
+                            It shall be decremented by the number of bits extracted from the pool
+                             as internal random numbers.
+                            Its updates shall be consistent with the behavior of the mixing
+                             function.
+                            Its value shall never exceed the maximum amount of entropy that the
+                             pool can store, determined by the data size of the entropy pool.
+                            Most importantly, the TOE shall never output more internal random
+                             number bits than indicated by the current value of the entropy
+                             counter.
+                 Note: Any entropy estimation for the raw random numbers shall be derived
+                 from structured heuristic analysis of the noise sources, that have been
+                 successfully verified by the CCN-NPTRNG-ENTROPY/HeuristicAnalysis
+                 evaluation test.
+
+
+
+
+Centro Criptológico Nacional                                                                         84

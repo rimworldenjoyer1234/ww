@@ -1,0 +1,36 @@
+        CCN-STIC-2110    Random Generators Evaluation Methodology v1.0 (MEGA)
+
+
+
+
+         8   REFERENCES
+
+          [CCN-MEGA-EV]             CCN-MEGA Evidence Matrix v1.0. July 2025.
+
+
+          [CCN-MEMeC]               CCN Cryptographic Mechanisms Evaluation Methodology
+                                    v2.0. June 2025.
+          [CCN-STIC-221]            CCN. Guía de Mecanismos Criptográficos autorizados por el
+                                    CCN v2.1. October 2024.
+          [FCRNG]                   BSI. A Proposal for Functionality Classes for Random Number
+                                    Generators, version v3.0, 2024.
+          [JEPROC]                  Jitter Entropy Library v3.4.0–v3.6.12 Entropy Source
+                                    Opportunistically Essentially-IID Heuristic Assessment
+                                    Procedure, Version 1.01, KeyPair Consulting Inc., 31 March
+                                    2025
+          [SP 800-90A]              NIST. Recommendation for Random Number Generation
+                                    Using Deterministic Random Bit Generators. National
+                                    Institute of Standard and Technology, Special Publication, SP
+                                    800-90A, Rev. 1, 2015.
+          [SP 800-90B]              NIST. Recommendation for the Entropy Sources Used for
+                                    Random Bit Generation. National Institute of Standards and
+                                    Technology, Special Publication SP 800-90B, January 2018.
+          [SP 800-90C]              NIST. Recommendation for Random Bit Generator
+                                    Constructions. National Institute of Standards and
+                                    Technology, Special Publication SP 800-90C, Fourth Draft,
+                                    2024.
+
+
+
+
+Centro Criptológico Nacional                                                                        14

@@ -1,0 +1,59 @@
+                                                                                             NIST SP 800-90B                                                          RECOMMENDATION FOR THE ENTROPY SOURCES
+                                                                                                                                                                              USED FOR RANDOM BIT GENERATION
+
+                                                                                             Example: If the dataset is S = (0, 1, 1, 2, 0, 1, 2, 2, 0, 1, 0, 1, 1, 0, 2, 2, 1, 0, 2, 1), with L = 20, the
+                                                                                             most common value is 1, with 𝑝𝑝̂ = 0.4. 𝑝𝑝𝑢𝑢 = 0.4 + 2.576√0.012 = 0.6895. The min-entropy
+                                                                                             estimate is −log2 (0.6822) = 0.5363.
+
+                                                                                             6.3.2    The Collision Estimate
+
+                                                                                             The collision estimate, proposed by Hagerty and Draper [HD12], measures the mean number of
+                                                                                             samples to the first collision in a dataset, where a collision is any repeated value. The goal of the
+                                                                                             method is to estimate the probability of the most-likely output value, based on the collision times.
+                                                                                             The method will produce a low entropy estimate for noise sources that have considerable bias
+                                                                                             toward a particular output or value (i.e., the mean time until a collision is relatively short), while
+                                                                                             producing a higher entropy estimate for a longer mean time to collision.
+
+
+
+
+This publication is available free of charge from: https://doi.org/10.6028/NIST.SP.800-90B
+                                                                                             This entropy estimation method is only applied to binary inputs.
+
+                                                                                             Given the input S = (s1, …, sL), where si ϵ A = {0,1},
+
+                                                                                                 1. Set v = 0, index =1.
+                                                                                                 2. Beginning with sindex, step through the input until any observed value is repeated; i.e., find
+                                                                                                    the smallest j such that si = sj, for some i with index ≤ 𝑖𝑖 < 𝑗𝑗.
+                                                                                                 3. Set v = v + 1, tv = j – index + 1 and index = j + 1.
+                                                                                                 4. Repeat steps 2-3 until the end of the dataset is reached.
+                                                                                                 5. Calculate the sample mean 𝑋𝑋�, and the sample standard deviation 𝜎𝜎�, of ti as
+                                                                                                                                     1
+                                                                                                                               𝑋𝑋� = 𝑣𝑣 ∑𝑣𝑣𝑖𝑖=1 𝑡𝑡𝑖𝑖 , 𝜎𝜎� = �𝑣𝑣−1
+                                                                                                                                                                1
+                                                                                                                                                                   ∑𝑣𝑣𝑖𝑖=1(𝑡𝑡𝑖𝑖 − 𝑋𝑋�)2 .
+
+
+                                                                                                 6. Compute the lower-bound of the confidence interval for the mean, based on a normal
+                                                                                                    distribution with a confidence level of 99 %,
+
+                                                                                                                                               � = 𝑋𝑋� − 2.576 𝜎𝜎� .
+                                                                                                                                              𝑋𝑋′
+                                                                                                                                                              √𝑣𝑣
+                                                                                                 7.   Using a binary search, solve for the parameter p, such that
+
+                                                                                                                 � = 𝑝𝑝𝑞𝑞 −2 �1 + 1 (𝑝𝑝−1 − 𝑞𝑞 −1 )� 𝐹𝐹(𝑞𝑞) − 𝑝𝑝𝑞𝑞 −1 1 (𝑝𝑝−1 − 𝑞𝑞 −1 ).
+                                                                                                                𝑋𝑋′
+                                                                                                                                  2                                   2
+
+                                                                                                      where
+
+                                                                                                                                                   𝑞𝑞 = 1 − 𝑝𝑝,
+
+                                                                                                                                                      𝑝𝑝 ≥ 𝑞𝑞,
+
+                                                                                                                                        𝐹𝐹(1⁄𝑧𝑧) = Γ(3, 𝑧𝑧)𝑧𝑧 −3 𝑒𝑒 𝑧𝑧 ,
+
+
+
+                                                                                                                                                          42

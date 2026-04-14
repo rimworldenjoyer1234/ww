@@ -1,0 +1,53 @@
+        CCN-STIC-2110   Random Generators Evaluation Methodology v1.0 (MEGA)
+
+
+
+
+                 Note 49 [Compression Rate]
+                 DRNG’s internal state can only retain 256 bits of entropy, no more than 256
+                 bits may be output after each reseeding.
+                 Note: If the above conditions are met, the internal random numbers of the
+                 TOE can be assumed to have a min-entropy of at least 0.98 bits per bit, as
+                 guaranteed by the inner CCN-PTRNG component.
+                 However, if a higher min-entropy claim is desired for the internal random
+                 numbers, it shall be shown that the DRNG performs effective compression up
+                 to the claimed level. For this, the DRNG shall be modeled as a composition of
+                 random mappings, and the results described in Section 4.4.2 of [FCRNG] for
+                 random mappings shall be employed to support the entropy claim.
+
+
+                 Note 50 [Reseeding Option]
+
+                 If the reseeding procedure is used to incorporate the intermediate random
+                 numbers, the state transition function of the DRNG shall be applied after the
+                 last internal random number has been generated. When the PTRNG starts, the
+                 internal state of the DRNG (used as the cryptographic post-processing
+                 component) has not yet received any entropy from the intermediate random
+                 numbers. Thus, only during start-up may a seeding procedure be used instead
+                 of a reseeding procedure.
+
+
+                 Note 51 [Entropy Injection Justification]
+
+                 The requirements defined in [HPTRNG.04] and the associated previous notes
+                 shall be justified in the context of the seeding and reseeding procedures
+                 and/or the additional input mechanism of the DRNG component used by the
+                 TOE.
+                 Accordingly, during the evaluation of the DRNG as a CCN-DRNG in accordance
+                 with the present methodology, the vendor shall provide the necessary
+                 evidence that the DRNG complies with these requirements, and the tester
+                 shall verify such compliance within the scope of the DRNG evaluation.
+
+            •   The tester shall perform the following evaluation test:
+
+                 CCN-HPTRNG-POSTPROCESSING/EntropyInjection                         Inputs
+
+                 Verify that the TOE inputs its intermediate random numbers      I_VQ_DRNG
+                 into the DRNG post-processing component via seeding (at            I_90A
+                 instantiation) and via reseeding and/or additional input for
+                                                                                I_IMP_DRNG
+
+
+
+
+Centro Criptológico Nacional                                                                     74

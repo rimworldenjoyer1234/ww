@@ -1,0 +1,53 @@
+        CCN-STIC-2110    Random Generators Evaluation Methodology v1.0 (MEGA)
+
+
+
+
+                    provided by at least 240 bits of min-entropy—through its state transition
+                    function.
+               -    Any fresh entropy—i.e., the seed material used in the reseeding process and
+                    the high-entropy additional input—inserted into the DRNG must be provided
+                    by a validated CCN-PTRNG.
+
+         6.3       INPUTS
+           309. For EDRNGs, the evidence to be provided shall consist of the same inputs defined
+                for DRNGs (I_IMP_DRNG and either I_VQ_DRNG or I_90A) supplemented with
+                the specific evidence required to demonstrate compliance with the enhanced
+                forward secrecy requirement [EDRNG.14]. This includes a clear description of the
+                mechanism used to inject fresh entropy and justification that it guarantees at
+                least 240 bits of min-entropy when required, in accordance with the applicable
+                reseeding or additional input procedures.
+
+         6.4       CCN-EDRNG EVALUATION TASKS
+           310. This section defines the specific requirements for Enhanced Deterministic
+                Random Number Generators, as established by CCN, which must be successfully
+                evaluated for the TOE generator to be recognized as a CCN-EDRNG approved
+                RNG.
+           311. The following list of evaluation tasks related to the CCN-EDRNG requirements
+                have been defined:
+
+                        CCN-EDRNG
+                                                      CCN-EDRNG-IMPLEMENTATION
+                     EVALUATION TASK
+
+                   The tester shall. verify, using I_VQ_DRNG (or I_90A), that the TOE has been
+                   successfully evaluated against the [CCN-MEMeC] methodology at level CL2 or
+                   CL3.
+                   This task ensures that the TOE is correctly implemented, corresponds to its
+                   declared design, and complies with the applicable CCN cryptographic
+                   requirements.
+
+
+
+                        CCN-EDRNG
+                                                           CCN-EDRNG-ENTROPY
+                     EVALUATION TASK
+
+                   The tester shall review I_VQ_DRNG (or I_90A), to verify that the TOE obtains
+                   its seed material from a PTRNG that belongs to either CCN-PTRNG class or CCN-
+                   HPTRNG class.
+
+
+
+
+Centro Criptológico Nacional                                                                       11

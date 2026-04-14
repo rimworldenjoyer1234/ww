@@ -1,0 +1,15 @@
+        CCN-STIC-2110   Random Generators Evaluation Methodology v1.0 (MEGA)
+
+
+
+
+                 CCN-PTRNG-BLACKBOX/90B                                             Inputs
+                 Compare (using I_VAL, I_IRN and I_TEST) the min-entropy per bit
+                 estimation values produced by NIST estimators with the values of
+                  𝑚𝑚𝑚𝑚𝑚𝑚𝑚𝑚𝑚𝑚
+                 ℎ𝑟𝑟𝑟𝑟𝑟𝑟     and ℎ𝑖𝑖𝑖𝑖𝑖𝑖 as a sanity check.
+
+
+
+
+Centro Criptológico Nacional                                                                 65

@@ -1,0 +1,50 @@
+        CCN-STIC-2110     Random Generators Evaluation Methodology v1.0 (MEGA)
+
+
+
+
+         7.4    CCN-DRNG EVALUATION TASKS
+           334. The following table summarizes the evaluation tasks to be performed for TOEs
+                belonging to the CCN-DRNG functionality class:
+
+                                     Summary of CCN-DRNG Evaluation Tasks
+                   Evaluation Task                         Evaluation Test Code
+                                CCN-DRNG-IMPLEMENTATION/MEMeC
+                    CCN-DRNG-
+                                Notes
+                 IMPLEMENTATION
+                                Note 70 [Self-Tests]
+                                         CCN-DRNG-ENTROPY/Source
+                                         CCN-DRNG-ENTROPY/Seeding
+                                         Notes
+                                         Note 71 [DRG.3.4]
+                        CCN-DRNG-
+                                         Note 72 [Seeding Evidence]
+                         ENTROPY
+                                         CCN-DRNG-ENTROPY/Reseeding
+                                         Notes
+                                         Note 71 [DRG.3.4]
+                                         Note 73 [Reseeding Evidence]
+                                         CCN-DRNG-ALGORITHMIC/90A
+                                         CCN-DRNG-ALGORITHMIC/FormalModel
+                                         Notes
+                                         Note 74 [Algorithmic Structure Formal Model]
+                                         Note 75 [Seeding and Reseeding Formal Model]
+                                         Note 76 [Parameters]
+                                         Note 77 [Link to Implementation]
+                                         CCN-DRNG-ALGORITHMIC/DRG.3.2
+                    CCN-DRNG-            Notes
+                   ALGORITHMIC           Note 78 [Request Counter]
+                                         Note 79 [Zeroize Non-Output Bits]
+                                         CCN-DRNG-ALGORITHMIC/DRG.3.3
+                                         Notes
+                                         Note 80 [Attacker Assumption.1]
+                                         CCN-DRNG-ALGORITHMIC/DRG.3.5
+                                         Notes
+                                         Note 81 [Algorithmic Properties.1]
+                                         Note 82 [Attacker Assumption.2]
+
+
+
+
+Centro Criptológico Nacional                                                                   13

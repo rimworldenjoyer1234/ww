@@ -1,0 +1,51 @@
+        CCN-STIC-2110   Random Generators Evaluation Methodology v1.0 (MEGA)
+
+
+
+
+         7.5    CCN-EDRNG EVALUATION TASKS
+           335. The following table summarizes the evaluation tasks to be performed for TOEs
+                belonging to the CCN-EDRNG functionality class:
+
+                                   Summary of CCN-EDRNG Evaluation Tasks
+                   Evaluation Task                       Evaluation Test Code
+                                CCN-EDRNG-IMPLEMENTATION/MEMeC
+                   CCN-EDRNG-
+                                Notes
+                 IMPLEMENTATION
+                                Note 70 [Self-Tests]
+                                       CCN-EDRNG-ENTROPY/Source
+                                       CCN-EDRNG-ENTROPY/Seeding
+                                       Notes
+                    CCN-EDRNG-
+                                       Note 72 [Seeding Evidence]
+                     ENTROPY
+                                       CCN-EDRNG-ENTROPY/Reseeding
+                                       Notes
+                                       Note 73 [Reseeding Evidence]
+                                       CCN-EDRNG-ALGORITHMIC/90A
+                                       CCN-EDRNG-ALGORITHMIC/FormalModel
+                                       Notes
+                                       Note 74 [Algorithmic Structure Formal Model]
+                                       Note 75 [Seeding and Reseeding Formal Model]
+                                       Note 76 [Parameters]
+                                       Note 77 [Link to Implementation]
+                                       CCN-EDRNG-ALGORITHMIC/DRG.3.2
+                                       Notes
+                    CCN-EDRNG-
+                                       Note 78 [Request Counter]
+                   ALGORITHMIC
+                                       Note 79 [Zeroize Non-Output Bits]
+                                       CCN-EDRNG-ALGORITHMIC/DRG.3.3
+                                       Notes
+                                       Note 80 [Attacker Assumption.1]
+                                       CCN-EDRNG-ALGORITHMIC/DRG.3.5
+                                       Notes
+                                       Note 81 [Algorithmic Properties.1]
+                                       Note 82 [Attacker Assumption.2]
+                                       Note 83 [Security Strength]
+
+
+
+
+Centro Criptológico Nacional                                                                   13

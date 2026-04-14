@@ -1,0 +1,56 @@
+        CCN-STIC-2110      Random Generators Evaluation Methodology v1.0 (MEGA)
+
+
+
+
+                     CCN-DRNG Evaluation                                                  Test
+                                                         Evaluation Test
+                            Task                                                     Categorization
+
+                                               CCN-DRNG-
+                                                                                       Mandatory
+                                               ALGORITHMIC/SecurityStrength
+
+                          Table 31. Evaluation Tests defined for CCN-DRNG Requirements
+
+         5.4.1         EVALUATION TESTS DEFINITION
+
+           287. This subsection defines the specific evaluation tests for Deterministic Random
+                Number Generators, as established by CCN, which must be performed by the
+                tester to complete the evaluation tasks in accordance with the specific CCN-
+                DRNG requirements.
+
+         5.4.1.1         DRNG IMPLEMENTATION
+
+           288. This topic defines the evaluation tests required to fulfill the CCN-DRNG-
+                IMPLEMENTATION evaluation task.
+           289. A Deterministic Random Number Generator (DRNG) is, by design, an algorithmic
+                construction that derives its security properties from the those of the
+                cryptographic mechanisms it employs. As such, both its design and
+                implementation must be understood and evaluated as cryptographic
+                mechanisms.
+           290. For this reason, the design and implementation of TOEs belonging to the CCN-
+                DRNG functionality class shall be evaluated following the [CCN-MEMeC]
+                methodology. Its use provides assurance that the TOE implementation
+                corresponds to the declared design, that the cryptographic mechanisms
+                employed and their parametrization are recommended according to [CCN-STIC-
+                221] and that the associated CCN cryptographic requirements are enforced. This
+                implies the secure management of the DRNG´s internal state and the correct
+                implementation of self-tests.
+
+         5.4.1.1.1 Cryptographic Evaluation
+            •      The TOE shall [DRNG.01] be evaluated in accordance with the Cryptographic
+                   Mechanisms Evaluation Methodology ([CCN-MEMeC]) at evaluation level CL2 or
+                   CL3 and, in the context of this evaluation, comply with the specific note listed in
+                   the table below:
+
+                                              Cryptographic Evaluation
+                                           CCN Class               Notes
+                                           CCN-DRNG               Note 70
+
+                                     Table 32. Cryptographic Evaluation – Notes
+
+
+
+
+Centro Criptológico Nacional                                                                             10

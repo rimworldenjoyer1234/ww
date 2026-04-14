@@ -1,0 +1,52 @@
+        CCN-STIC-2110       Random Generators Evaluation Methodology v1.0 (MEGA)
+
+
+
+
+                 CCN-EDRNG-ALGORITHMIC/DRG.3.6                                          Inputs
+                        -   The TOE complies with the specific notes listed in Table
+                            51.
+
+
+         6.4.1.3.7 Enhanced Backward Secrecy
+           •    The TOE shall [EDRNG.11] provide enhanced backward secrecy on the
+                granularity level of internal random numbers, and comply with the specific notes
+                listed in the table below:
+               Alternatively, provide enhanced backward secrecy on the granularity level of
+                requests, provided that the requests meet the condition of conceptual atomicity.
+
+                                             Enhanced Backward Secrecy
+                                            CCN Class              Notes
+                                                                  Note 81
+                                                                  Note 83
+                                           CCN-EDRNG              Note 84
+                                                                  Note 85
+                                                                  Note 86
+
+                                    Table 52. Enhanced Backward Secrecy – Notes
+            •   The tester shall perform the following evaluation test:
+
+                 CCN-EDRNG-ALGORITHMIC/DRG.3.7                                         Inputs
+
+                 Review I_VQ_DRNG and perform a source code review (using
+                 I_IMP_DRNG) to verify that:
+                        -   The TOE provides enhanced backward secrecy on the
+                            granularity level of internal random numbers.
+                                                                                      I_VQ_DRNG
+                        -   The TOE complies with the specific notes listed in Table I_IMP_DRNG
+                            52.
+                 Note: For the analysis of enhanced backward secrecy, the
+                 tester shall not only consider the formal model, but also the
+                 TOE implementation.
+
+
+         6.4.1.3.8 Additional Input
+            •   If additional input is permitted, the TOE shall [EDRNG.12] accept additional input
+                that does not weaken the strength of the EDRNG even if an attacker is able to
+                control the additional input, and comply with the specific note listed in the table
+                below:
+
+
+
+
+Centro Criptológico Nacional                                                                          12

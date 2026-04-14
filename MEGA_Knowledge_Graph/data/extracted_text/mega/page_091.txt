@@ -1,0 +1,52 @@
+        CCN-STIC-2110       Random Generators Evaluation Methodology v1.0 (MEGA)
+
+
+
+
+                 Note 61 [Continuous Tests Specifications]
+                 In addition, the selected continuous tests shall comply with the requirements
+                 specified in Section 4.3 from [SP 800-90B].
+
+
+                 Note 62 [Failure Modes]
+
+                 The design of the implemented continuous tests shall be justified by a detailed
+                 study of all possible noise source failure modes. This study shall identify
+                 technically plausible failure scenarios, describe their impact on the raw
+                 random numbers and explain how each scenario is reliably detected by the
+                 tests.
+                 This study shall be based on (or be part of) the heuristic analysis of the noise
+                 sources evaluated by the CCN-NPTRNG-ENTROPY/HeuristicAnalysis
+                 evaluation test.
+
+
+                 Note 63 [Performance Justification - NP]
+
+                 Continuous tests shall be effective in the sense that they reliably detect any
+                 non-tolerable degradation of entropy or a catastrophic failure and do so early
+                 enough to prevent the generation of excessive weak internal random
+                 numbers.
+                 For each implemented continuous test:
+                           Reasonable false alarm and silent failures probabilities shall be
+                            selected, denoted by 𝛼𝛼 and 𝛽𝛽, respectively, based on the details of the
+                            TOE and its consuming application. In any case, the false alarm
+                            probability shall be between 2−20 and 2−40
+                           Cutoff values shall be derived from 𝛼𝛼 and the min-entropy per raw
+                                                           ℎ𝑒𝑒𝑒𝑒𝑒𝑒𝑒𝑒𝑒𝑒𝑒𝑒𝑒𝑒𝑒𝑒
+                            random number bit estimate, ℎ𝑟𝑟𝑟𝑟𝑟𝑟              .
+
+            •   The tester shall perform the following evaluation test:
+
+                 CCN-NPTRNG-HEALTH/ContinuousTest                                         Inputs
+
+                 Review I_HEALTH_NP and verify that:
+                        -   The TOE implements continuous tests that check the
+                            quality of the raw random numbers while the TOE is I_HEALTH_NP
+                            in operation aiming to detect entropy degradation
+                            and catastrophic failures in its underlying noise
+                            sources.
+
+
+
+
+Centro Criptológico Nacional                                                                            91

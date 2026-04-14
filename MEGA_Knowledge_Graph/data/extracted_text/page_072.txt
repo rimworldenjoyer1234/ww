@@ -1,0 +1,53 @@
+        CCN-STIC-2110        Random Generators Evaluation Methodology v1.0 (MEGA)
+
+
+
+
+                    Note 48 [Inner PTRNG Health]
+                        -     Alternatively, if intermediate random numbers are available and -
+                              taking into account the role of the DRNG’s effective internal state - the
+                              TOE shall output at most t′ bits, where t′ is the amount of entropy
+                              remaining in the DRNG’s internal state prior to failure.
+                    This note shall be evaluated (and the vendor shall provide evidence for it) in
+                    the context of the CCN-PTRNG-HEALTH evaluation task of the inner PTRNG
+                    employed by the TOE.
+
+            •      The tester shall perform the following evaluation test:
+
+                    CCN-HPTRNG-SOURCE/PTRNG                                                 Inputs
+
+                    Verify that the implemented internal PTRNG is compliant with
+                    the CCN-PTRNG functionality class. Both of the following
+                    options are valid for this verification:
+                        -     Perform an evaluation in accordance with the present
+                                                                                            I_TDS
+                              methodology to verify compliance with the
+                              corresponding requirements of the CCN-PTRNG                   I_IMP
+                              functionality class.                                           I_SM
+                        -     Verify that the TOE incorporates an internal PTRNG            I_VAL
+                              that has been previously certified as CCN-PTRNG. In
+                              this case, verify that the PTRNG has been configured in        I_IRN
+                              accordance with the methods, parameters and                 I_HEALTH
+                              requirements established in its secure usage
+                                                                                            I_TEST
+                              procedures and user guidance documentation.
+                    In addition, verify, in the context of the evaluation of the inner
+                    PTRNG, that the TOE complies with the specific note listed in
+                    Table 19.
+
+         3.4.1.3            POST-PROCESSING EVALUATION
+
+           221. This topic defines the evaluation tests required to fulfill the CCN-HPTRNG-
+                POSTPROCESSING evaluation task.
+
+         3.4.1.3.1 DRNG Evaluation
+            •      The TOE shall [HPTRNG.03] employ a DRNG that is algorithmically compliant to
+                   the CCN-DRNG functionality class acting as its post-processing component which
+                   takes the intermediate random numbers as input and outputs the internal
+                   random numbers.
+            •      The tester shall perform the following evaluation test:
+
+
+
+
+Centro Criptológico Nacional                                                                              72

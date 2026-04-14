@@ -1,0 +1,66 @@
+---
+id: evidence-sp90a-mechanism-hmac-drbg
+title: EV_90A_p008_hmac_drbg_001
+type: evidence_chunk
+source_document: SP 800-90A Rev. 1
+source_file: NIST.SP.800-90Ar1.pdf
+page_start: 8
+page_end: 8
+section_refs:
+  - 10.1.2 HMAC_DRBG
+requirement_ids: []
+task_ids: []
+test_ids: []
+note_ids: []
+aliases: []
+tags:
+  - 90A
+  - evidence_chunk
+status: grounded
+needs_review: false
+explicit_relations_verified: true
+extraction_confidence: high
+referenced_entities:
+  - HMAC_DRBG
+---
+
+# EV_90A_p008_hmac_drbg_001
+
+## Evidence text
+10.1.2 HMAC_DRBG
+
+HMAC_DRBG uses multiple occurrences of an approved keyed hash function, which is based on an approved hash function. This DRBG mechanism uses the HMAC_DRBG_Update function specified in Section 10.1.2.2 and the HMAC function within the HMAC_DRBG_Update function as the derivation function during instantiation and reseeding. The same hash function shall be used throughout an HMAC_DRBG instantiation. The hash function used shall meet or exceed the security strength required by the consuming application for DRBG output (see [SP 800-57]). Figure 9 depicts the HMAC_DRBG in three stages. HMAC_DRBG is specified using an internal function (HMAC_DRBG_Update). This function is called during the HMAC_DRBG instantiate, generate and reseed algorithms to adjust the internal state when new entropy or additional input is provided, as well as to update the internal state after pseudorandom bits are generated. The operations in the top portion of the figure are only performed if the additional input is not null. Figure 10 depicts the HMAC_DRBG_Update function. 10.1.2.1 HMAC_DRBG Internal State
+
+The internal state for HMAC_DRBG consists of: 1. The working_state: a. The value V of outlen bits, which is updated each time another outlen bits of output are produced (where outlen is specified in Table 2 of Section 10.1). b. The outlen-bit Key, which is updated at least once each time that the DRBG mechanism
+
+generates pseudorandom bits. Figure 9: HMAC_DRBG Generate Function c. A counter (reseed_counter) that indicates the number of requests for pseudorandom bits since instantiation or reseeding. 2. Administrative information: a. The security_strength of the DRBG instantiation. b. A prediction_resistance_flag that indicates whether or not a prediction resistance capability is required for the DRBG instantiation. The values of V and Key are the critical values of the internal state upon which the security of this DRBG mechanism depends (i.e., V and Key are the “secret values”
+
+## Role in Source Document
+This evidence chunk is grounded in SP 800-90A Rev. 1 and traced to 10.1.2 HMAC_DRBG. It supports [[HMAC_DRBG]].
+
+## Relations
+- Parent: [[10.1.2_HMAC_DRBG|10.1.2 HMAC_DRBG]], [[09_Standards_and_References/SP_800-90A/SP_800-90A|SP 800-90A]]
+- Children: None recorded.
+- Related concepts: [[HMAC_DRBG]]
+- Required by: None recorded.
+- Inputs: None recorded.
+- Tasks: None recorded.
+- Tests: None recorded.
+- Standards: None recorded.
+- Evidence: None recorded.
+
+## Evidence
+- Supported entities: [[HMAC_DRBG]]
+
+## Notes
+- Status: `grounded`
+- Needs review: `false`
+- Explicit relations verified: `true`
+
+## Outgoing edges
+- `references` -> [[HMAC_DRBG]]
+
+## Incoming edges
+- [[HMAC_DRBG]] -> `evidenced_by`
+- [[10.1.2_HMAC_DRBG|10.1.2 HMAC_DRBG]] -> `includes`
+- [[09_Standards_and_References/SP_800-90A/SP_800-90A|SP 800-90A]] -> `includes`

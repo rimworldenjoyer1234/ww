@@ -1,0 +1,52 @@
+        CCN-STIC-2110       Random Generators Evaluation Methodology v1.0 (MEGA)
+
+
+
+
+                 Note 30 [Cryptographic Post-Processing]
+                                                                        ℎ𝑜𝑜𝑜𝑜𝑜𝑜
+                                                            ℎ𝑖𝑖𝑖𝑖𝑖𝑖 =
+                                                                        𝑛𝑛𝑜𝑜𝑜𝑜𝑜𝑜
+                                where ℎ𝑜𝑜𝑜𝑜𝑜𝑜 is the min-entropy of the output as computed by the
+                                Output_Entropy() function defined in [SP 800-90B], and 𝑛𝑛𝑜𝑜𝑜𝑜𝑜𝑜 is the
+                                bit length of the internal random numbers, as defined in the same
+                                specification.
+                 In any case, the above-mentioned methods can be applied provided that the
+                 cryptographic construction can be successfully evaluated under the [CCN-
+                 MEMeC] evaluation framework.
+                 Note: The tester shall accept that the post-processing function qualifies as
+                 cryptographic. For instance, constructions such as LFSRs shall not be
+                 considered cryptographic.
+
+            •   The tester shall perform the following evaluation test:
+
+                 CCN-PTRNG-CONDITIONING/InternalEntropy                                      Inputs
+
+                 Verify, using I_IRN, that:
+                        -   The TOE generates internal random numbers for which the
+                            min-entropy per bit, is greater than or equal to 0.98.
+                        -   The TOE complies with the specific notes listed in Table 10.      I_IRN
+                 In order to do so, the tester shall review the evidence provided in
+                 I_IRN, verify the validity of the methods used to support the
+                 justification, and reproduce the results by applying those
+                 methods.
+
+
+         2.4.1.4.2 Post-Processing Conformity
+            •   The TOE shall [PTRNG.11] implement the post-processing function in a faithful
+                and verifiable manner, corresponding to the declared design.
+            •   The tester shall perform the following evaluation test:
+
+                 CCN-PTRNG-CONDITIONING/Conformity                                           Inputs
+
+                 In the case of cryptographic post-processing algorithms, the tester
+                                                                                              I_IRN
+                 shall ensure that a [CCN-MEMeC] evaluation at level CL2 or CL3
+                 has been successfully performed.                                             I_TDS
+                 In the case of non-cryptographic post-processing algorithms. The            I_IMP
+                 tester shall perform a focused source code review of the post-
+
+
+
+
+Centro Criptológico Nacional                                                                             55

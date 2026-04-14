@@ -1,0 +1,12 @@
+{
+  "key": "sp80090b",
+  "source_document": "SP 800-90B",
+  "source_file": "NIST.SP.800-90B.pdf",
+  "base_dir": "data/extracted_text/sp80090b",
+  "page_count": 84,
+  "pages_path": "data/extracted_text/sp80090b/pages.json",
+  "layout_text_with_breaks": "data/extracted_text/sp80090b/layout_text_with_breaks.txt",
+  "layout_text": "data/extracted_text/sp80090b/layout_text.txt",
+  "plain_text_with_breaks": "data/extracted_text/sp80090b/plain_text_with_breaks.txt",
+  "plain_text": "data/extracted_text/sp80090b/plain_text.txt"
+}

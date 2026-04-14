@@ -1,0 +1,55 @@
+        CCN-STIC-2110     Random Generators Evaluation Methodology v1.0 (MEGA)
+
+
+
+
+                      CCN-EDRNG
+                                                            CCN-EDRNG-ENTROPY
+                   EVALUATION TASK
+                 The tester shall also verify that the seeding and, if implemented, the reseeding
+                 procedures are sufficient to ensure that the resulting internal state contains at
+                 least 240 bits of min-entropy.
+
+
+
+                      CCN-EDRNG
+                                                          CCN-EDRNG-ALGORITHMIC
+                   EVALUATION TASK
+
+                 The tester shall:
+                    -      Review the formal model of the TOE provided in I_VQ_DRNG and
+                           (using I_IMP_DRNG) that it is aligned to the TOE implementation. In
+                           addition, verify that it is properly employed to justify the algorithmic
+                           security properties required for CCN-EDRNG.
+                    -      If the TOE implements Hash_DRBG or HMAC_DRBG, review I_90A to
+                           verify that the implementation complies with the applicable
+                           requirements in [SP 800-90A]; if compliance is confirmed, the previous
+                           requirement is considered fulfilled.
+                    -      In all cases, the tester shall verify that appropriate evidence supports
+                           the claimed security strength.
+
+           312. For the correct completion of the evaluation tasks, each one has been divided
+                into a set of evaluation tests. The tester shall perform the associated mandatory
+                tests, and also the implementation-dependent tests, if applicable, according to
+                the TOE design.
+
+                     CCN-EDRNG                                                          Test
+                                                     Evaluation Test
+                   Evaluation Task                                                 Categorization
+
+                    CCN-EDRNG-
+                 IMPLEMENTATION CCN-EDRNG-
+                                                                                      Mandatory
+                      EDRNG      IMPLEMENTATION/MEMeC
+                  Implementation
+
+                    CCN-EDRNG-           CCN-EDRNG-ENTROPY/Source                     Mandatory
+                     ENTROPY
+                         Entropy         CCN-EDRNG-ENTROPY/Seeding                    Mandatory
+                        Acquisition
+                        Evaluation       CCN-EDRNG-ENTROPY/Reseeding                  Mandatory
+
+
+
+
+Centro Criptológico Nacional                                                                          11

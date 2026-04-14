@@ -1,0 +1,35 @@
+        CCN-STIC-2110   Random Generators Evaluation Methodology v1.0 (MEGA)
+
+
+
+
+         9   ABBREVIATIONS
+         CCN            Centro Criptológico Nacional
+         CL2            MEMEC Certification Level 2
+         CL3            MEMEC Certification Level 3
+         CPU            Central Processing Unit
+         DRBG           Deterministic Random Bit Generator
+         DRNG           Deterministic Random Number Generator
+         HDL            Hardware Description Language
+         I_HEALTH       Health Testing Evidence
+         IID            Independent and Identically Distributed
+         I_IMP          Implementation Evidence
+         I_IRN          Output Entropy and Post-Processing Justification
+         I_SM           Stochastic Model
+         I_TDS          Technical Design Specification
+         I_TEST         Black-Box Testing Evidence
+         I_VAL          Stochastic Model Validation Report
+         KAT            Known Answer Test
+         LFSR           Linear Feedback Shift Register
+         NPTRNG         Non-Physical True Random Number Generator
+         PTRNG          Physical True Random Number Generator
+         RNG            Random Number Generator
+         RSA            Rivest-Shamir-Adleman Mechanism
+         SSP            Sensitive Security Parameter
+         TOE            Target Of Evaluation
+         TRNG           True Random Number Generator
+
+
+
+
+Centro Criptológico Nacional                                                   14

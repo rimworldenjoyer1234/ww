@@ -1,0 +1,53 @@
+        CCN-STIC-2110        Random Generators Evaluation Methodology v1.0 (MEGA)
+
+
+
+
+                 CCN-DRNG-ALGORITHMIC/DRG.3.6                                           Inputs
+
+                 Review I_VQ_DRNG to verify that:
+                        -    The TOE provides backward secrecy on the granularity
+                             level of internal random numbers.                    I_VQ_DRNG
+                        -    The TOE complies with the specific notes listed in Table
+                             39.
+
+
+         5.4.1.3.7 Enhanced Backward Secrecy
+           •    The TOE shall [DRNG.11] provide enhanced backward secrecy on the granularity
+                level of internal random numbers, and comply with the specific notes listed in
+                the table below:
+                   -        Alternatively, provide enhanced backward secrecy on the granularity
+                            level of requests, provided that the requests meet the condition of
+                            conceptual atomicity.
+
+                                              Enhanced Backward Secrecy
+                                             CCN Class              Notes
+                                                                   Note 83
+                                                                   Note 84
+                                             CCN-DRNG
+                                                                   Note 85
+                                                                   Note 86
+
+                                     Table 40. Enhanced Backward Secrecy – Notes
+
+                 Note 84 [Algorithmic Properties.2]
+
+                 Enhanced backward secrecy is an algorithmic property, as forward and
+                 backward secrecy properties, it shall be guaranteed by the algorithmic
+                 properties of the DRNG. It shall not be compensated for or supported by
+                 technical security measures that (are claimed to) prevent the internal state
+                 from being compromised or modified.
+
+
+                 Note 85 [Attacker Assumption.3]
+
+                 When providing enhanced backward secrecy property, it shall be assumed
+                 that an attacker knows the current internal state of the DRNG (after the
+                 request is performed) and (if relevant) the last additional input.
+                 In contrast to forward secrecy and backward secrecy, the size of the effective
+                 internal state is not relevant for enhanced backward secrecy—assuming that
+
+
+
+
+Centro Criptológico Nacional                                                                      11

@@ -1,0 +1,70 @@
+                                                                                             NIST SP 800-90B                                                                        RECOMMENDATION FOR THE ENTROPY SOURCES
+                                                                                                                                                                                            USED FOR RANDOM BIT GENERATION
+
+                                                                                             P either corresponds to the exact expected work, measured in bits, needed to perform the optimum
+                                                                                             guessing attack or over-estimates this work by at most one bit.
+                                                                                                                                                            1               1
+                                                                                             In order to prove the claim that 𝑊𝑊𝑘𝑘 (𝑃𝑃) ≥ 2𝑝𝑝 + 2, for 1 ≤ k ≤ M, rewrite the expected work per
+                                                                                                                                                                1
+                                                                                             success as
+
+                                                                                                                        1 + (1 − 𝑝𝑝1 ) + (1 − 𝑝𝑝1 − 𝑝𝑝2 ) + ⋯ + (1 − 𝑝𝑝1 − 𝑝𝑝2 − ⋯ − 𝑝𝑝𝑘𝑘−1 )
+                                                                                                          𝑊𝑊𝑘𝑘 (𝑃𝑃) =                                                                         .
+                                                                                                                                                 𝑝𝑝1 + 𝑝𝑝2 + ⋯ + 𝑝𝑝𝑘𝑘
+
+                                                                                             Consider an alternative probability distribution on a set of M possibilities 𝑃𝑃′ =
+                                                                                                                                                          1
+                                                                                             {𝑝𝑝1 , 𝑝𝑝1 , … , 𝑝𝑝1 , 𝑟𝑟, 0, … ,0}, where 𝑝𝑝1 occurs 𝑡𝑡 = � � times and 𝑟𝑟 = 1 − 𝑡𝑡𝑝𝑝1. It is straightforward to
+                                                                                                                                                         𝑝𝑝
+
+
+
+
+This publication is available free of charge from: https://doi.org/10.6028/NIST.SP.800-90B
+                                                                                                                                                                        1
+                                                                                             see that 𝑊𝑊𝑘𝑘 (𝑃𝑃) ≥ 𝑊𝑊𝑘𝑘 (𝑃𝑃′ ), since each term in the numerator of 𝑊𝑊𝑘𝑘 (𝑃𝑃) is at least as large as the
+                                                                                             corresponding term in 𝑊𝑊𝑘𝑘 (𝑃𝑃′ ), and the denominator of 𝑊𝑊𝑘𝑘 (𝑃𝑃′ ) is at least as large as the
+                                                                                             denominator of 𝑊𝑊𝑘𝑘 (𝑃𝑃).
+                                                                                                                                      1        1
+                                                                                             Now to show that 𝑊𝑊𝑘𝑘 (𝑃𝑃′) ≥ 2𝑝𝑝 + 2. Based on the above formula for 𝑊𝑊𝑘𝑘 (𝑃𝑃), for 1 ≤ k ≤ t + 1,
+                                                                                                                                          1
+                                                                                             the numerator of 𝑊𝑊𝑘𝑘 (𝑃𝑃′ ) can be written as
+                                                                                                                          𝑘𝑘−1                           𝑘𝑘(𝑘𝑘 − 1)               1 𝑘𝑘 − 1
+                                                                                                                    �            (1 − 𝑖𝑖𝑝𝑝1 ) = 𝑘𝑘 −                𝑝𝑝1 = 𝑘𝑘𝑝𝑝1 � −        �.
+                                                                                                                          𝑖𝑖=0                                2                  𝑝𝑝1   2
+
+                                                                                             Consider the following two cases where 1 ≤ k ≤ t and k = t + 1. These are the only cases to check,
+                                                                                             since if M > t + 1, then 𝑊𝑊𝑘𝑘 (𝑃𝑃′ ) = 𝑊𝑊𝑡𝑡+1 (𝑃𝑃′ ) for k > t + 1, because the remaining probabilities are
+                                                                                                                                                 1
+                                                                                             all zero. Furthermore, r = 0 if and only if 𝑝𝑝 is an integer, and when this happens, only the first
+                                                                                                                                                         1
+                                                                                             case needs to be addressed since 𝑊𝑊𝑡𝑡+1 (𝑃𝑃′ ) = 𝑊𝑊𝑡𝑡 (𝑃𝑃′ ).
+
+                                                                                             For 1 ≤ k ≤ t, the denominator of 𝑊𝑊𝑘𝑘 (𝑃𝑃′ ) = 𝑘𝑘𝑝𝑝1. Then,
+                                                                                                                                                    1        𝑘𝑘−1
+                                                                                                                                              𝑘𝑘𝑝𝑝1 �𝑝𝑝 −           2
+                                                                                                                                                                        �          1 𝑘𝑘 − 1
+                                                                                                                          𝑊𝑊𝑘𝑘 (𝑃𝑃′ ) =              1
+                                                                                                                                                                                =     −     ,
+                                                                                                                                                    𝑘𝑘𝑝𝑝1                         𝑝𝑝1    2
+                                                                                                                                                                                    1 1 1
+                                                                                                                                                                                ≥     − �� � − 1� ,
+                                                                                                                                                                                   𝑝𝑝1 2 𝑝𝑝1
+                                                                                                                                                                                   1 1 1
+                                                                                                                                                                                ≥ − � − 1� ,
+                                                                                                                                                                                  𝑝𝑝1 2 𝑝𝑝1
+                                                                                                                                                                                    1   1
+                                                                                                                                                                                ≥      + .
+                                                                                                                                                                                  2𝑝𝑝1 2
+                                                                                                                                                                                        1     1
+                                                                                             For k = t +1, the denominator of 𝑊𝑊𝑘𝑘 (𝑃𝑃′ ) is tp1+r =1. Let x =𝑝𝑝 − �𝑝𝑝 �, so 0 ≤ x < 1. This implies
+                                                                                                                                                                                         1     1
+
+
+
+
+                                                                                                                                               1 𝑘𝑘 − 1       1            1 1 1
+                                                                                                                 𝑊𝑊𝑘𝑘 (𝑃𝑃′ ) = 𝑘𝑘𝑝𝑝1 �            −    � = �� � + 1� 𝑝𝑝1 � − � �� ,
+                                                                                                                                              𝑝𝑝1   2        𝑝𝑝1          𝑝𝑝1 2 𝑝𝑝1
+
+                                                                                                                                                                    70

@@ -1,0 +1,51 @@
+        CCN-STIC-2110       Random Generators Evaluation Methodology v1.0 (MEGA)
+
+
+
+
+                 Note 11 [Digitization Function]
+                 so that,
+                                                                          (𝑘𝑘)
+                                                         𝑅𝑅𝑖𝑖 = 𝑓𝑓dig �𝑋𝑋𝑖𝑖 , {𝑞𝑞𝑗𝑗 }�
+                 where:
+                           The “design parameters”, {𝑞𝑞𝑖𝑖 }𝑚𝑚
+                                                             𝑖𝑖=1 ⊆ 𝒬𝒬 , are related to the concrete
+                            design of the noise source (e.g., sampling rates, comparator
+                            thresholds, digitizer resolution) and shall:
+                            o Be adjustable in the design phase of the noise source.
+                            o Not be manipulable by the attacker.
+                           𝑅𝑅𝑖𝑖 ∈ ℛ are the raw random numbers, and ℛ is the raw random
+                            number alphabet (raw random numbers can consist of single bits, ℓ-
+                            bit vectors, or even integers).
+                 All the listed elements shall be clearly identified and defined.
+
+
+                 Note 12 [Digital Stochastic Model Definition]
+
+                 The Digital Stochastic Model shall be defined as the composition of the Analog
+                 Stochastic Model (see Note 9) and the digitization function (see Note 11) and
+                 models the raw random numbers generation process.
+                 Formally:
+                                                                                                      (𝑘𝑘)
+                             𝐷𝐷(𝑝𝑝1 , … , 𝑝𝑝𝑛𝑛 , 𝑞𝑞1 , … , 𝑞𝑞𝑚𝑚 ) ≔ {𝑅𝑅𝑖𝑖 }𝑖𝑖∈𝑁𝑁 with 𝑅𝑅𝑖𝑖 = 𝑓𝑓dig �𝑋𝑋𝑖𝑖 , {𝑞𝑞𝑗𝑗 }�
+                 The Digital Stochastic Model shall model the sequence of raw random
+                 numbers as a discrete-time stochastic process, obtained by respecting the
+                 formulation of the Analog Stochastic Model—potentially defined over a
+                 continuous time domain—and by applying the digitization function as defined.
+
+
+                 Note 13 [Auxiliary Processes]
+
+                 The Digital Stochastic Model – and, in particular, the digitization function –
+                 may internally rely on intermediate stochastic processes, beyond the primary
+                 physical process {𝑋𝑋𝑡𝑡 }𝑡𝑡∈𝑇𝑇 , to formally structure the transformation leading to
+                 the raw random numbers {𝑅𝑅𝑖𝑖 }𝑖𝑖∈𝑁𝑁 stochastic process.
+                 These auxiliary stochastic processes, (e.g., {𝑍𝑍𝑡𝑡 }𝑡𝑡∈𝑇𝑇 , {𝑊𝑊𝑡𝑡 }𝑡𝑡∈𝑇𝑇 ) may not
+                       correspond to directly measurable quantities, but may serve to define
+                       a logical chain of transformations with clearer formalism and enabling
+                       the proper application of probability theory.
+
+
+
+
+Centro Criptológico Nacional                                                                                          42

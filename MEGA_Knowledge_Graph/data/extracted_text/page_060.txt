@@ -1,0 +1,54 @@
+        CCN-STIC-2110   Random Generators Evaluation Methodology v1.0 (MEGA)
+
+
+
+
+                                                 Start-Up Test
+                                    CCN Class                      Notes
+                                                                 Note 38
+                                   CCN-PTRNG                     Note 39
+                                                                 Note 40
+
+                                        Table 13. Start-Up Test – Notes
+
+                 Note 38 [Warm-Up]
+
+                 If the noise source requires a warm-up period after powering up, the Start-Up
+                 Test shall be applied after the warm-up period.
+
+
+                 Note 39 [Detection Objective]
+
+                 The Start-Up Test shall cover detection of a total failure and severe statistical
+                 weaknesses. A reasonable approach is to apply the Online Test and the Total
+                 Failure Test with (possible) adjusted evaluation rules suitable for start-up
+                 conditions. In this case, those adjustments shall be justified in line with the
+                 nature of the tests.
+                 If alternative test methods are used, they shall meet equivalent requirements
+                 for failure detection and statistical weakness coverage as the Online Test and
+                 the Total Failure Test.
+
+
+                 Note 40 [Known Answer Test]
+
+                 The Start-Up Test shall include a Known Answer Test (KAT) for each
+                 deterministic component of the PTRNG.
+
+            •   The tester shall perform the following evaluation test:
+
+                 CCN-PTRNG-HEALTH/StartUp                                                Inputs
+
+                 Verify, using I_HEALTH, that the PTRNG does not output any
+                 internal random number until the Start-Up Test has passed with
+                 success.
+                 Verify that the evidence presented in I_HEALTH demonstrates the
+                                                                                   I_HEALTH
+                 compliance of the Start-Up Test with the specific notes listed in
+                 Table 13.
+                 If deemed necessary, perform additional independent checks or
+                 simulations to confirm the claimed detection performance.
+
+
+
+
+Centro Criptológico Nacional                                                                         60
